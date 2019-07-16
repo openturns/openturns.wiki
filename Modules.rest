@@ -2,7 +2,7 @@
 Modules
 =======
 
-- [http://openturns.github.io/otagrum/master/ otagrum] : create a distribution from a Bayesian Network using [http://agrum.gitlab.io/ aGrUM]
+- `otagrum <http://openturns.github.io/otagrum/master/>_` : create a distribution from a Bayesian Network using [http://agrum.gitlab.io/ aGrUM]
 - [https://github.com/openturns/otdistfunc otdistfunc] : distributes the evaluation of a Python function on several cores or on remote processors (or both)
 - [https://github.com/openturns/otfftw otfftw] : Fast Fourier Transform algorithm (e.g. for stochastic processes) using [http://www.fftw.org/ fftw]
 - [http://openturns.github.io/otfmi/master/ otfmi] : FMI models manipulation using [https://pypi.python.org/pypi/PyFMI PyFMI]
