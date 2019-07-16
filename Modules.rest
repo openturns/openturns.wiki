@@ -4,7 +4,7 @@ Modules
 
 - `otagrum <http://openturns.github.io/otagrum/master/>`_ : create a distribution from a Bayesian Network using `aGrUM <http://agrum.gitlab.io/>`_
 - `otfftw <https://github.com/openturns/otfftw>`_ : Fast Fourier Transform algorithm (e.g. for stochastic processes) using `FFTW <http://www.fftw.org/>`_
-- `otfmi <http://openturns.github.io/otfmi/master/>`_ : FMI models manipulation using `PyFMI <https://pypi.python.org/pypi/PyFMI>_`
+- `otfmi <http://openturns.github.io/otfmi/master/>`_ : FMI models manipulation using `PyFMI <https://pypi.python.org/pypi/PyFMI>`_
 - `otmixmod <https://github.com/openturns/otmixmod>`_ : build mixtures of a multivariate Normal distribution from a sample
 - `otmorris <http://openturns.github.io/otmorris/master/>`_ : Morris screening method module
 - `otpmml <https://github.com/openturns/otpmml>`_ : manages PMML files for meta-modeling exchanges
@@ -16,7 +16,7 @@ Modules
 
 Installation
 ============
-The easiest way to install openturns and all its modules is from [https://github.com/openturns/otconda otconda]
+- The easiest way to install openturns and all its modules is from `otconda <https://github.com/openturns/otconda>`_
 
 - From an existing conda installation:
 {{{
@@ -24,15 +24,14 @@ conda config --add channels conda-forge
 conda install otrobopt
 }}}
 
-- On Linux, you can install modules either from our [http://trac.openturns.org/wiki/HowToInstallDebianPackage Debian] or [http://trac.openturns.org/wiki/HowToInstallRPMPackage RPM] repositories.
+- On Linux, you can install modules either from our Debian or RPM repositories, see `instructions <http://openturns.github.io/openturns/latest/install.html#debian-ubuntu>`_
 
 - On Linux, from sources:
-1. You will need to install the development packages first, see [wiki:HowToInstallFromSource here] for the required dependencies
+1. You will need to install the development packages first, check the required `dependencies <http://openturns.github.io/openturns/latest/developer_guide/architecture.html#dependencies>`_
 
-2. Launch installation, for example the robopt module:
-{{{
-git clone https://github.com/openturns/otrobopt.git
-cd otrobopt
-cmake -DCMAKE_INSTALL_PREFIX=~/.local .
-make install
-}}}
+2. Launch installation, for example the robopt module::
+
+    git clone https://github.com/openturns/otrobopt.git
+    cd otrobopt
+    cmake -DCMAKE_INSTALL_PREFIX=~/.local .
+    make install
