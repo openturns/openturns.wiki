@@ -18,11 +18,10 @@ Installation
 ============
 - The easiest way to install openturns and all its modules is from `otconda <https://github.com/openturns/otconda>`_
 
-- From an existing conda installation:
-{{{
-conda config --add channels conda-forge
-conda install otrobopt
-}}}
+- From an existing conda installation::
+
+    conda config --add channels conda-forge
+    conda install otrobopt
 
 - On Linux, you can install modules either from our Debian or RPM repositories, see `instructions <http://openturns.github.io/openturns/latest/install.html#debian-ubuntu>`_
 
