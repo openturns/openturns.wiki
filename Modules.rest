@@ -2,19 +2,17 @@
 Modules
 =======
 
-- `otagrum <http://openturns.github.io/otagrum/master/>`_ : create a distribution from a Bayesian Network using [http://agrum.gitlab.io/ aGrUM]
-- [https://github.com/openturns/otdistfunc otdistfunc] : distributes the evaluation of a Python function on several cores or on remote processors (or both)
-- [https://github.com/openturns/otfftw otfftw] : Fast Fourier Transform algorithm (e.g. for stochastic processes) using [http://www.fftw.org/ fftw]
-- [http://openturns.github.io/otfmi/master/ otfmi] : FMI models manipulation using [https://pypi.python.org/pypi/PyFMI PyFMI]
-- [https://github.com/openturns/oticp oticp] : manages the Integral Compound Poisson distribution, i.e. the sum of N independent random variables, where N is Poisson distributed and X are discrete random variables.
-- [https://github.com/openturns/otmixmod otmixmod] : build mixtures of a multivariate Normal distribution from a sample
-- [http://openturns.github.io/otmorris/master/ otmorris] : Morris screening method module
-- [https://github.com/openturns/otpmml otpmml] : manages PMML files for meta-modeling exchanges
-- [http://openturns.github.io/otpod/master/ otpod]: A module to build Probability of Detection for Non Destructive Testing
-- [http://openturns.github.io/otrobopt/master/ otrobopt]: robust optimization
-- [http://openturns.github.io/otsubsetinverse/master/ otsubsetinverse]: inverse subset simulation
-- [http://openturns.github.io/otsvm/master/ otsvm] : Support Vector regression and classification with [http://www.csie.ntu.edu.tw/~cjlin/libsvm/ libsvm]
-- [http://openturns.github.io/otwrapy/master/ otwrapy] : Python wrapper tools
+- `otagrum <http://openturns.github.io/otagrum/master/>`_ : create a distribution from a Bayesian Network using `aGrUM <http://agrum.gitlab.io/>`_
+- `otfftw <https://github.com/openturns/otfftw>`_ : Fast Fourier Transform algorithm (e.g. for stochastic processes) using `FFTW <http://www.fftw.org/>`_
+- `otfmi <http://openturns.github.io/otfmi/master/>`_ : FMI models manipulation using `PyFMI <https://pypi.python.org/pypi/PyFMI>_`
+- `otmixmod <https://github.com/openturns/otmixmod>`_ : build mixtures of a multivariate Normal distribution from a sample
+- `otmorris <http://openturns.github.io/otmorris/master/>`_ : Morris screening method module
+- `otpmml <https://github.com/openturns/otpmml>`_ : manages PMML files for meta-modeling exchanges
+- `otpod <http://openturns.github.io/otpod/master/>`_: A module to build Probability of Detection for Non Destructive Testing
+- `otrobopt <http://openturns.github.io/otrobopt/master/>`_: robust optimization
+- `otsubsetinverse <http://openturns.github.io/otsubsetinverse/master/>`_: inverse subset simulation
+- `otsvm <http://openturns.github.io/otsvm/master/>`_ : Support Vector regression and classification with `libsvm <http://www.csie.ntu.edu.tw/~cjlin/libsvm/>`_
+- `otwrapy <http://openturns.github.io/otwrapy/master/>`_ : Python wrapper tools
 
 Installation
 ============
