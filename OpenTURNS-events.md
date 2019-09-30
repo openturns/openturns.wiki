@@ -15,21 +15,21 @@
 
 2018:
 * SIAM-UQ 2018
-  * Slides: https://github.com/openturns/openturns.github.io/blob/master/presentation/master/siamuq-2018-OpenTURNS.pdf
+  * [Slides](https://github.com/openturns/openturns.github.io/blob/master/presentation/master/siamuq-2018-OpenTURNS.pdf)
 * OpenTURNS user's Day 2018
-  * Slides: http://trac.openturns.org/blog/OpenTURNS_Users_Day_11
+  * [Slides](http://trac.openturns.org/blog/OpenTURNS_Users_Day_11)
 
 2017:
 * Uncecomp 2017
-  * Paper: https://github.com/openturns/openturns.github.io/blob/master/presentation/master/uncecomp-2017-article-OpenTURNS.pdf
-  * Slides: https://github.com/openturns/openturns.github.io/blob/master/presentation/master/uncecomp-2017-slides-OpenTURNS.pdf
+  * [Article](https://github.com/openturns/openturns.github.io/blob/master/presentation/master/uncecomp-2017-article-OpenTURNS.pdf)
+  * [Slides](https://github.com/openturns/openturns.github.io/blob/master/presentation/master/uncecomp-2017-slides-OpenTURNS.pdf)
 * OpenTURNS user's Day 2017
-  * Slides: http://trac.openturns.org/blog/10th%20users%20day%20slides
+  * [Slides](http://trac.openturns.org/blog/10th%20users%20day%20slides)
 * EuroScipy 2017
-  * https://github.com/openturns/openturns.github.io/blob/master/presentation/master/euroscipy-2017.pdf
+  * [Slides](https://github.com/openturns/openturns.github.io/blob/master/presentation/master/euroscipy-2017.pdf)
 
 2016:
 * SIAM-UQ 2016
-  * Slides: https://github.com/openturns/openturns.github.io/blob/master/presentation/master/siamuq-2016-OpenTURNS.pdf
+  * [Slides](https://github.com/openturns/openturns.github.io/blob/master/presentation/master/siamuq-2016-OpenTURNS.pdf)
 * OpenTURNS user's Day 2016
-  * Slides: http://trac.openturns.org/blog/OpenTURNS_Users_Day_%239
+  * [Slides](http://trac.openturns.org/blog/OpenTURNS_Users_Day_%239)
