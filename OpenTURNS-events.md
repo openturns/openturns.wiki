@@ -15,6 +15,7 @@
 
 2018:
 * SIAM-UQ 2018
+  * Slides: https://github.com/openturns/openturns.github.io/blob/master/presentation/master/siamuq-2018-OpenTURNS.pdf
 * OpenTURNS user's Day 2018
   * Slides: http://trac.openturns.org/blog/OpenTURNS_Users_Day_11
 
