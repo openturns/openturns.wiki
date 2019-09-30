@@ -9,8 +9,8 @@
 
 2019:
 * Uncecomp 2019
-** Article: https://github.com/openturns/openturns.github.io/blob/master/presentation/master/uncecomp-2019-article-OpenTURNS.pdf
-** Slides: https://github.com/openturns/openturns.github.io/blob/master/presentation/master/uncecomp-2019-slides-OpenTURNS.pdf
+  * Article: https://github.com/openturns/openturns.github.io/blob/master/presentation/master/uncecomp-2019-article-OpenTURNS.pdf
+  * Slides: https://github.com/openturns/openturns.github.io/blob/master/presentation/master/uncecomp-2019-slides-OpenTURNS.pdf
 * OpenTURNS user's Day 2019
 
 2018:
@@ -19,8 +19,8 @@
 
 2017:
 * Uncecomp 2017
-** Paper: https://github.com/openturns/openturns.github.io/blob/master/presentation/master/uncecomp-2017-article-OpenTURNS.pdf
-** Slides: https://github.com/openturns/openturns.github.io/blob/master/presentation/master/uncecomp-2017-slides-OpenTURNS.pdf
+  * Paper: https://github.com/openturns/openturns.github.io/blob/master/presentation/master/uncecomp-2017-article-OpenTURNS.pdf
+  * Slides: https://github.com/openturns/openturns.github.io/blob/master/presentation/master/uncecomp-2017-slides-OpenTURNS.pdf
 * OpenTURNS user's Day 2017
 
 2016:
