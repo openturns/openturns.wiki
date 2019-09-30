@@ -1,15 +1,14 @@
-h1. OpenTURNS events
+# OpenTURNS events
 
-h2. Upcoming events
+## Upcoming events
 
 * [[PRACE Training June 2020]]
 * [[SIAM UQ 2020]]
 
-h2. Past events
+## Past events
 
 2019:
 * Uncecomp 2019
-* PRACE Training 2019
 * OpenTURNS user's Day 2019
 
 2018:
