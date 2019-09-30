@@ -11,7 +11,7 @@
 * Uncecomp 2019
   * [Article](https://github.com/openturns/openturns.github.io/blob/master/presentation/master/uncecomp-2019-article-OpenTURNS.pdf)
   * [Slides](https://github.com/openturns/openturns.github.io/blob/master/presentation/master/uncecomp-2019-slides-OpenTURNS.pdf)
-* OpenTURNS user's Day 2019
+* OpenTURNS user's Day 2019 : TODO
 * PRACE Training Programme 2019 : TODO
 
 **2018**:
@@ -19,7 +19,6 @@
   * [Slides](https://github.com/openturns/openturns.github.io/blob/master/presentation/master/siamuq-2018-OpenTURNS.pdf)
 * OpenTURNS user's Day 2018
   * [Slides](http://trac.openturns.org/blog/OpenTURNS_Users_Day_11)
-* PRACE Training Programme 2018 : TODO
 
 **2017**:
 * Uncecomp 2017
