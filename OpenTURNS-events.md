@@ -13,6 +13,8 @@
   * [Slides](https://github.com/openturns/openturns.github.io/blob/master/presentation/master/uncecomp-2019-slides-OpenTURNS.pdf)
 * OpenTURNS user's Day 2019 : TODO
 * PRACE Training Programme 2019 : TODO
+* OpenTURNS developer training : TODO
+* OpenTURNS ITECH training : TODO
 
 **2018**:
 * SIAM-UQ 2018
