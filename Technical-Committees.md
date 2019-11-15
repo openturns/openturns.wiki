@@ -13,6 +13,7 @@ The goal of this page is to manage the dates of these meetings.
 * Comité Technique #4 : Vendredi 10 mai 2019
 * Comité Technique #3 : Jeudi 15 avril 2019
 * Comité Technique #2 : Jeudi 21 mars 2019
+* Comité Technique dédié : Lundi 11 février 2019 sur la gestion des paramètres 
 * Comité Technique #1 : Lundi 14 Janvier 2019
 
 
