@@ -1,8 +1,8 @@
-PRACE HPC and Uncertainty Treatment - Examples with OpenTURNS and Uranie 
+# PRACE HPC and Uncertainty Treatment - Examples with OpenTURNS and Uranie 
 
-Partnership for Advanced Computing in Europe (PRACE)
+**Partnership for Advanced Computing in Europe (PRACE)**
 
-OpenTURNS  Consortium and CEA
+**OpenTURNS  Consortium and CEA**
 
 ![](https://events.prace-ri.eu/static/custom/files/logo_indico_prace.png)
 
