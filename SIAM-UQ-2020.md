@@ -15,7 +15,8 @@ OpenTURNS is an open source library for uncertainty propagation by probabilistic
 
 **The goal of this minisymposium is to gather the OpenTURNS community and get an overview of the trends within the software, the associated research topics and its industrial uses.**
 
-Four talks will be presented
+Four talks will be presented:
+
 * Overview of OpenTURNS, its new features and its graphical user interface. Michaël Baudin, Thibault Delage, Anne Dutfoy, Anthony Geay, Ovidiu Mircescu, Aurélie Ladier, Julien Schueller and Antoine Dumas.  Institution : EDF and Phiméca Engineering. France
 * Uncertainties in Civil Engineering: a FE-model calibration process for Cultural Heritage applications. Vladimir Cerisano Kovačević, Michele Betti. Kobe Innovation Engineering and University of Florence. Italy
 * Using OpenTURNS for surrogate modeling in the context of uncertainty reduction and data assimilation for 1D and 2D hydrodynamics. S. Ricci, M. De Lozzo, S. El Garroussi, N. Goutal, D. Lucor, I. Mirouze. CERFACS, IRT, EDF, LIMSI. France
