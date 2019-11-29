@@ -1,6 +1,6 @@
 # OpenTURNS is at SIAM UQ 2020
 
-At the upcoming SIAM UQ conference 2020 https://siam-uq20.ma.tum.de, held at Garching/Munich, Germany, March 24-27 2020, we are organising a minisymposium with the title "The OpenTURNS software for Uncertainty Quantification".
+At the upcoming SIAM UQ conference 2020 https://siam-uq20.ma.tum.de, held at Garching/Munich, Germany, March 24-27 2020, we are organising a minisymposium : *The OpenTURNS software for Uncertainty Quantification*.
 
 ![](https://siam-uq20.ma.tum.de/_Resources/Persistent/d3ffec8a5583fd67af45a3d6172aedd4ca442a99/Titelfoto-02.jpg)
 
