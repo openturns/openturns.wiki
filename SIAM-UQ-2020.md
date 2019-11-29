@@ -13,7 +13,7 @@ OpenTURNS is an open source library for uncertainty propagation by probabilistic
 * Michaël Baudin, EDF R&D, 6, quai Watier, 78401, Chatou Cedex - France, michael.baudin@edf.fr
 * Thibault Delage, EDF R&D, 6, quai Watier, 78401, Chatou Cedex - France, thibault.delage@edf.fr	
 
-*The goal of this minisymposium is to gather the OpenTURNS community and get an overview of the trends within the software, the associated research topics and its industrial uses.*
+**The goal of this minisymposium is to gather the OpenTURNS community and get an overview of the trends within the software, the associated research topics and its industrial uses.**
 
 Four talks will be presented
 * Overview of OpenTURNS, its new features and its graphical user interface. Michaël Baudin, Thibault Delage, Anne Dutfoy, Anthony Geay, Ovidiu Mircescu, Aurélie Ladier, Julien Schueller and Antoine Dumas.  Institution : EDF and Phiméca Engineering. France
