@@ -4,6 +4,10 @@ Partnership for Advanced Computing in Europe (PRACE)
 
 OpenTURNS  Consortium and CEA
 
+![](https://events.prace-ri.eu/static/custom/files/logo_indico_prace.png)
+
+![](https://github.com/openturns/openturns.github.io/blob/master/openturns/master/_static/logo-openturns-wo-bg.png)
+
 Cette formation, donnée dans le cadre du projet européen PRACE, propose de former les stagiaires à propager des incertitudes dans un code de calcul, selon une méthodologie en 4 étapes reconnue par la Communauté Incertitudes : spécification du problème, quantification des incertitudes, propagation, analyse de sensibilité. 
 L’étape de Spécification apprend au stagiaire à délimiter son problème d’incertitudes (incertitudes d’entrée, grandeur d’intérêt) et à en comprendre les caractéristiques (temps CPU d’évaluation de la fonction, gradients, …). L’étape de Quantification apprend à modéliser un vecteur de variables aléatoire par une loi de probabilité, définie par jugement d’expert ou par estimation à partir de données. L’étape de Propagation propage les incertitudes d’entrée jusqu’à la grandeur d’intérêt définie dans l’étape de Spécification. L’étape d’analyse de sensibilité permet de comprendre l’impact relatif des incertitudes d’entrée sur l’évaluation de la grandeur d’intérêt. 
 La formation aborde aussi les aspects Optimisation et calibration de code, qui permet d’ajuster la loi d’une entrée aléatoire à partir de données d’une grandeur de sortie.
