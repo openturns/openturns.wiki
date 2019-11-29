@@ -12,9 +12,9 @@ OpenTURNS is an open source library for uncertainty propagation by probabilistic
 
 Four talks will be presented:
 
-* Overview of OpenTURNS, its new features and its graphical user interface. Michaël Baudin, Thibault Delage, Anne Dutfoy, Anthony Geay, Ovidiu Mircescu, Aurélie Ladier, Julien Schueller and Antoine Dumas.  Institution : EDF and Phiméca Engineering. France
-* Uncertainties in Civil Engineering: a FE-model calibration process for Cultural Heritage applications. Vladimir Cerisano Kovačević, Michele Betti. Kobe Innovation Engineering and University of Florence. Italy
-* Using OpenTURNS for surrogate modeling in the context of uncertainty reduction and data assimilation for 1D and 2D hydrodynamics. S. Ricci, M. De Lozzo, S. El Garroussi, N. Goutal, D. Lucor, I. Mirouze. CERFACS, IRT, EDF, LIMSI. France
-* Generating random waveforms for stochastic tsunami computations using OpenTURNS. Luca Arpaia, Jeremy Rohmer, Anne Lemoine and Rodrigo Pedreros. BRGM. France
+* *Overview of OpenTURNS, its new features and its graphical user interface.* Michaël Baudin, Thibault Delage, Anne Dutfoy, Anthony Geay, Ovidiu Mircescu, Aurélie Ladier, Julien Schueller and Antoine Dumas.  Institution : EDF and Phiméca Engineering. France
+* *Uncertainties in Civil Engineering: a FE-model calibration process for Cultural Heritage applications.* Vladimir Cerisano Kovačević, Michele Betti. Kobe Innovation Engineering and University of Florence. Italy
+* *Using OpenTURNS for surrogate modeling in the context of uncertainty reduction and data assimilation for 1D and 2D hydrodynamics.* S. Ricci, M. De Lozzo, S. El Garroussi, N. Goutal, D. Lucor, I. Mirouze. CERFACS, IRT, EDF, LIMSI. France
+* *Generating random waveforms for stochastic tsunami computations using OpenTURNS.* Luca Arpaia, Jeremy Rohmer, Anne Lemoine and Rodrigo Pedreros. BRGM. France
 
 Organizers : Michaël Baudin and Thibault Delage, EDF R&D, 6, quai Watier, 78401, Chatou Cedex - France, michael.baudin@edf.fr, thibault.delage@edf.fr
