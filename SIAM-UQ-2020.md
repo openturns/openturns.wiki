@@ -7,16 +7,17 @@ https://siam-uq20.ma.tum.de
 OpenTURNS is an open source library for uncertainty propagation by probabilistic methods. Developed by a partnership of five industrial companies (EDF, Airbus, Phimeca, IMACS and ONERA), it benefits from a strong practical feedback. Classical algorithms of UQ are available: central dispersion, probability of exceedance, sensitivity analysis, metamodels and stochastic processes. Developed in C++, OpenTURNS is also available as a Python module and has gained maturity thanks to more than 10 years of development. The goal of this minisymposium is to gather the OpenTURNS community and get an overview of the trends within the software, the associated research topics and its industrial uses.
 
 Organizers
+
 * Michaël Baudin, EDF R&D, 6, quai Watier, 78401, Chatou Cedex - France, michael.baudin@edf.fr
 * Thibault Delage, EDF R&D, 6, quai Watier, 78401, Chatou Cedex - France, thibault.delage@edf.fr	
 
 ## Overview of OpenTURNS, its new features and its graphical user interface
 
-•	Authors : Michaël Baudin, Thibault Delage, Anne Dutfoy, Anthony Geay, Ovidiu Mircescu, Aurélie Ladier, Julien Schueller and Antoine Dumas.
-•	Institution : EDF
-•	Country : France
-•	Email : michael.baudin@edf.fr, thibault.delage@edf.fr, anne.dutfoy@edf.fr, anthony.geay@edf.fr, ovidiu.mircescu@edf.fr, ladier@phimeca.com, schueller@phimeca.com, dumas@phimeca.com
-•	Speaker : Michaël Baudin
+* Authors : Michaël Baudin, Thibault Delage, Anne Dutfoy, Anthony Geay, Ovidiu Mircescu, Aurélie Ladier, Julien Schueller and Antoine Dumas.
+ * Institution : EDF
+ * Country : France
+ * Email : michael.baudin@edf.fr, thibault.delage@edf.fr, anne.dutfoy@edf.fr, anthony.geay@edf.fr, ovidiu.mircescu@edf.fr, ladier@phimeca.com, schueller@phimeca.com, dumas@phimeca.com
+ * Speaker : Michaël Baudin
 
 ### Summary
 
@@ -24,11 +25,11 @@ The statistical characterization of the output of a system subject to uncertain 
 
 ## Uncertainties in Civil Engineering: a FE-model calibration process for Cultural Heritage applications
 
-•	Authors : Vladimir Cerisano Kovačević, Michele Betti
-•	Institution : Kobe Innovation Engineering and University of Florence
-•	Country : Italy
-•	Email : vladimir.kovacevic@kobe-ie.com, michele.betti@unifi.it
-•	Speaker : Vladimir Kovacevic
+ * Authors : Vladimir Cerisano Kovačević, Michele Betti
+ * Institution : Kobe Innovation Engineering and University of Florence
+ * Country : Italy
+ * Email : vladimir.kovacevic@kobe-ie.com, michele.betti@unifi.it
+ * Speaker : Vladimir Kovacevic
 
 ### Summary
 
@@ -36,11 +37,11 @@ Since the assessment of the vulnerability of existing and/or historical structur
 
 ## Using OpenTURNS for surrogate modeling in the context of uncertainty reduction and data assimilation for 1D and 2D hydrodynamics
 
-•	Authors : S. Ricci (CECI, CERFACS/CNRS-5318), M. De Lozzo (IRT), S. El Garroussi (CECI, CERFACS/CNRS-5318), N. Goutal (EDF-LNHE, LHSV), D. Lucor (LIMSI), I. Mirouze (CECI, CERFACS/CNRS-5318)
-•	Institution : CERFACS, IRT, EDF, LIMSI
-•	Country : France
-•	Email : ricci@cerfacs.fr, matthias.delozzo@irt-saintexupery.com, Siham.ElGarroussi@cerfacs.fr, nicole.goutal@edf.fr, didier.lucor@limsi.fr, mirouze@cerfacs.fr
-•	Speaker : Sophie Ricci
+ * Authors : S. Ricci (CECI, CERFACS/CNRS-5318), M. De Lozzo (IRT), S. El Garroussi (CECI, CERFACS/CNRS-5318), N. Goutal (EDF-LNHE, LHSV), D. Lucor (LIMSI), I. Mirouze (CECI, CERFACS/CNRS-5318)
+ * Institution : CERFACS, IRT, EDF, LIMSI
+ * Country : France
+ * Email : ricci@cerfacs.fr, matthias.delozzo@irt-saintexupery.com, Siham.ElGarroussi@cerfacs.fr, nicole.goutal@edf.fr, didier.lucor@limsi.fr, mirouze@cerfacs.fr
+ * Speaker : Sophie Ricci
 
 ### Summary
 
@@ -48,11 +49,11 @@ River hydraulic models are used for environmental risk assessment associated to 
 
 ## Generating random waveforms for stochastic tsunami computations using OpenTURNS
 
-•	Authors : Luca Arpaia, Jeremy Rohmer, Anne Lemoine and Rodrigo Pedreros
-•	Institution : BRGM
-•	Country : FRANCE
-•	Email : l.arpaia@brgm.fr; J.Rohmer@brgm.fr, a.lemoine@brgm.fr, r.pedreros@brgm.fr
-•	Speaker : Luca Arpaia
+ * Authors : Luca Arpaia, Jeremy Rohmer, Anne Lemoine and Rodrigo Pedreros
+ * Institution : BRGM
+ * Country : FRANCE
+ * Email : l.arpaia@brgm.fr; J.Rohmer@brgm.fr, a.lemoine@brgm.fr, r.pedreros@brgm.fr
+ * Speaker : Luca Arpaia
 
 ### Summary
 
