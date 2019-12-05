@@ -3,7 +3,7 @@
 ## Upcoming events
 
 * [[PRACE Training June 2020]]
-* [[SIAM UQ 2020]]
+* [[OpenTURNS is at SIAM UQ 2020]]
 
 ## Past events
 
