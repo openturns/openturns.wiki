@@ -4,6 +4,8 @@
 
 **OpenTURNS  Consortium and CEA**
 
+11 – 13 mai 2020, Maison de la Simulation, plateau de Saclay
+
 ![](https://events.prace-ri.eu/static/custom/files/logo_indico_prace.png)
 
 ![](https://github.com/openturns/openturns.github.io/blob/master/openturns/master/_static/logo-openturns-wo-bg.png)
