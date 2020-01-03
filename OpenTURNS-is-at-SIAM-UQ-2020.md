@@ -2,8 +2,6 @@
 
 At the upcoming SIAM UQ conference 2020 https://siam-uq20.ma.tum.de, held at Garching/Munich, Germany, March 24-27 2020, we are organising a minisymposium : *The OpenTURNS software for Uncertainty Quantification*.
 
-![](https://siam-uq20.ma.tum.de/_Resources/Persistent/d3ffec8a5583fd67af45a3d6172aedd4ca442a99/Titelfoto-02.jpg)
-
 ![](https://github.com/openturns/openturns.github.io/blob/master/openturns/master/_static/logo-openturns-wo-bg.png)
 
 OpenTURNS is an open source library for uncertainty propagation by probabilistic methods. Developed by a partnership of five industrial companies (EDF, Airbus, Phimeca, IMACS and ONERA), it benefits from a strong practical feedback. Classical algorithms of UQ are available: central dispersion, probability of exceedance, sensitivity analysis, metamodels and stochastic processes. Developed in C++, OpenTURNS is also available as a Python module and has gained maturity thanks to more than 10 years of development. The goal of this minisymposium is to gather the OpenTURNS community and get an overview of the trends within the software, the associated research topics and its industrial uses.
