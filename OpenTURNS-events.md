@@ -44,7 +44,15 @@
 
 **2014**:
 * OpenTURNS user's Day 2014
-  * [Slides Part 1](http://trac.openturns.org/attachment/blog/Slides%20JU%20OT%207/Slides_JU_OT_7_part1.zip)
-  * [Slides Part 2](http://trac.openturns.org/attachment/blog/Slides%20JU%20OT%207/Slides_JU_OT_7_part2.zip)
+  * [Slides](http://trac.openturns.org/blog/Slides%20JU%20OT%207)
+
+**2013**:
+* OpenTURNS user's Day 2013
+  * [Slides](http://trac.openturns.org/blog/6th_UD_slides)
+
+**2012**:
+* OpenTURNS user's Day 2012
+  * [Slides](http://trac.openturns.org/blog/Slides%20of%20the%20fifth%20OpenTURNS%20User's%20day)
+
 
 
