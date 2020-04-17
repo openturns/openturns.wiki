@@ -54,5 +54,9 @@
 * OpenTURNS user's Day 2012
   * [Slides](http://trac.openturns.org/blog/Slides%20of%20the%20fifth%20OpenTURNS%20User's%20day)
 
+**2011**:
+* OpenTURNS user's Day 2011
+  * [Slides](http://trac.openturns.org/blog/Fourth%20OpenTURNS%20Users%20Day%20slides)
+
 
 
