@@ -39,7 +39,7 @@
   * [Slides](http://trac.openturns.org/blog/OpenTURNS_Users_Day_%239)
 
 **2015**:
-* OpenTURNS user's Day 2014
+* OpenTURNS user's Day 2015
   * [Slides](http://trac.openturns.org/blog/8th%20users%20day%20slides)
 
 **2014**:
