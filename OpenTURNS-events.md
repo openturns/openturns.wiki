@@ -37,3 +37,8 @@
   * [Slides](https://github.com/openturns/openturns.github.io/blob/master/presentation/master/siamuq-2016-OpenTURNS.pdf)
 * OpenTURNS user's Day 2016
   * [Slides](http://trac.openturns.org/blog/OpenTURNS_Users_Day_%239)
+
+**2014**:
+* OpenTURNS user's Day 2014
+  * [Slides Part 1](http://trac.openturns.org/attachment/blog/Slides%20JU%20OT%207/Slides_JU_OT_7_part1.zip)
+
