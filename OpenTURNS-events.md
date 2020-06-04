@@ -1,7 +1,7 @@
 # OpenTURNS events
 
 ## Upcoming events
-
+* [[User day #13 2020]]
 * [[PRACE Training June 2020]]
 * [[OpenTURNS is at SIAM UQ 2020]]
 * [[OpenTURNS Sprint 2020]]
