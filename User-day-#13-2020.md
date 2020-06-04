@@ -1,4 +1,4 @@
-This year user day is split into 2 sessions:
+This year the user day is split into 2 online sessions:
 * session 1: friday 5 june 9h30-12h30 [via Microsoft Teams]( https://teams.microsoft.com/l/meetup-join/19%3ameeting_NmY4MTM4YmUtMjBmYy00YjNlLWFjZmEtNmYwYjZkZjY3NTMx%40thread.v2/0?context=%7b%22Tid%22%3a%22e73f2749-5d5a-47ab-b8b8-be9afcc9410e%22%2c%22Oid%22%3a%22f6847a5f-01ed-45ca-8955-48f618ab72e6%22%7d)
 
 * session 2: friday 19 june de 9h30-12h30
