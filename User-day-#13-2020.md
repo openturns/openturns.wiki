@@ -17,3 +17,4 @@ Program session 2:
 * 11h-11h30: "Understanding and improvement of ingot manufacturing process using a numerical sensitivity analysis", Ch. Demay (EDF)
 * 11h30-12h: "Uncertainty quantification in hydraulics: overview of EDF applications", C. Goeury, F. Zaoui (EDF)
  
+Slides: https://github.com/openturns/presentation
