@@ -30,6 +30,7 @@
   * [Slides](http://trac.openturns.org/blog/10th%20users%20day%20slides)
 * EuroScipy 2017
   * [Slides](https://github.com/openturns/openturns.github.io/blob/master/presentation/master/euroscipy-2017.pdf)
+  * [Vidéo](https://youtu.be/mxRhgEAypzE)
 
 **2016**:
 * SIAM-UQ 2016
