@@ -1,4 +1,5 @@
-Most our speakers will speak french, but at least the slides will be in english:
+Most our presentations will be spoken in french, but at least the slides will be in english:
+
 https://github.com/openturns/presentation#openturns-presentations
 
 This year the user day is split into 2 online sessions:
