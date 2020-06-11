@@ -5,7 +5,7 @@ This year the user day is split into 2 online sessions:
  
 Program session 1:
 * 9h30 - 10h30: "Kriging algorithm with categorical variables", O. Roustant (INSA Toulouse)
-* 10h30-11h: "New features of OpenTURNS", R. Lebrun (Airbus), J. Schueller (PhiMeca)
+* 10h30-11h: "New features of OpenTURNS", R. Lebrun (Airbus), J. Schueller (Phimeca)
 * 11h-11h30: "Probabilistic analyses of a spatial vehicle equipment bay", A. Dumas (PhiMeca)
 * 11h30-12h: "Uncertainties in civil engineering: A FE-model calibration process for cultural heritage applications", VC. Kovacevic (Kobe Innovation Engineering), M. Betti (University of Florence)
  
