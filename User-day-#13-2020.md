@@ -1,3 +1,6 @@
+Most our speakers will speak french, but at least the slides will be in english:
+https://github.com/openturns/presentation#openturns-presentations
+
 This year the user day is split into 2 online sessions:
 * session 1: friday 5 june 9h30-12h30 CEST [via Microsoft Teams]( https://teams.microsoft.com/l/meetup-join/19%3ameeting_NmY4MTM4YmUtMjBmYy00YjNlLWFjZmEtNmYwYjZkZjY3NTMx%40thread.v2/0?context=%7b%22Tid%22%3a%22e73f2749-5d5a-47ab-b8b8-be9afcc9410e%22%2c%22Oid%22%3a%22f6847a5f-01ed-45ca-8955-48f618ab72e6%22%7d) ;|
 
@@ -17,4 +20,3 @@ Program session 2:
 * 11h-11h30: "Understanding and improvement of ingot manufacturing process using a numerical sensitivity analysis", Ch. Demay (EDF)
 * 11h30-12h: "Uncertainty quantification in hydraulics: overview of EDF applications", C. Goeury, F. Zaoui (EDF)
  
-Slides: https://github.com/openturns/presentation#openturns-presentations
