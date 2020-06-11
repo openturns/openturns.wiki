@@ -1,4 +1,4 @@
-Most our presentations will be spoken in french, but at least the slides will be in english:
+Expected most presentations to be spoken in french, but at least the slides will be in english:
 
 https://github.com/openturns/presentation#openturns-presentations
 
