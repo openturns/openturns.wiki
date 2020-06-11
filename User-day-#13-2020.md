@@ -11,7 +11,7 @@ Program session 1:
  
  
 Program session 2:
-* 9h30 - 10h: "New features of Persalys', M. Baudin (EDF), J. Schueller (Phimeca)
+* 9h30 - 10h: "New features of Persalys', M. Baudin (EDF), A. Dumas (Phimeca)
 * 10h-10h30: "Gaussian process approximation of a multidisciplinary system and sensitivity analysis to model uncertainty", S. Dubreuil (ONERA)
 * 10h30-11h: "Immersive and interactive scientific visualisation with Skyreal linked to OpenTURNS", H. Falgarone (Skyreal)
 * 11h-11h30: "Understanding and improvement of ingot manufacturing process using a numerical sensitivity analysis", Ch. Demay (EDF)
