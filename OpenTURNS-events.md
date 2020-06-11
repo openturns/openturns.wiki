@@ -11,10 +11,15 @@
 * Uncecomp 2019
   * [Article](https://github.com/openturns/openturns.github.io/blob/master/presentation/master/uncecomp-2019-article-OpenTURNS.pdf)
   * [Slides](https://github.com/openturns/openturns.github.io/blob/master/presentation/master/uncecomp-2019-slides-OpenTURNS.pdf)
-* OpenTURNS user's Day 2019 : TODO
-* PRACE Training Programme 2019 : TODO
-* OpenTURNS developer training : TODO
-* OpenTURNS ITECH training : TODO
+* OpenTURNS user's Day 2019: TODO
+* OpenTURNS developer training
+  - [Agenda](https://github.com/openturns/openturns.github.io/blob/master/presentation/master/agenda.pdf)
+  - [Uncertainties](https://github.com/openturns/openturns.github.io/blob/master/presentation/master/uncertainties.pdf)
+  - [Overview](https://github.com/openturns/openturns.github.io/blob/master/presentation/master/overview.pdf)
+  - [Architecture](https://github.com/openturns/openturns.github.io/blob/master/presentation/master/architecture.pdf)
+  - [Library developement](https://github.com/openturns/openturns.github.io/blob/master/presentation/master/library_development.pdf)
+  - [Module development](https://github.com/openturns/openturns.github.io/blob/master/presentation/master/module_development.pdf)
+  - [TPs](https://github.com/openturns/openturns.github.io/blob/master/presentation/master/tps.pdf)
 
 **2018**:
 * SIAM-UQ 2018
