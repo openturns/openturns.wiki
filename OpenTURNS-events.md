@@ -11,7 +11,8 @@
 * Uncecomp 2019
   * [Article](https://github.com/openturns/openturns.github.io/blob/master/presentation/master/uncecomp-2019-article-OpenTURNS.pdf)
   * [Slides](https://github.com/openturns/openturns.github.io/blob/master/presentation/master/uncecomp-2019-slides-OpenTURNS.pdf)
-* OpenTURNS user's Day 2019: TODO
+* OpenTURNS user's Day 2019: 
+  * [New features in Persalys](https://github.com/openturns/presentation/blob/master/ud2019persalys/journee_OT_2019_06_07_Phimeca.pdf)
 * OpenTURNS developer training
   - [Agenda](https://github.com/openturns/openturns.github.io/blob/master/presentation/master/agenda.pdf)
   - [Uncertainties](https://github.com/openturns/openturns.github.io/blob/master/presentation/master/uncertainties.pdf)
