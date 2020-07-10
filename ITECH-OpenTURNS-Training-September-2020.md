@@ -8,9 +8,13 @@ L'objectif de la formation est d'apprendre à manipuler la plate-forme OpenTURNS
 
 Profils stagiaires: Ingénieurs amenés à réaliser des études de traitement des incertitudes.
 
-La formation 2020 aura lieu du 7 au 9 Septembre 2020. Elle aura lieu via TEAMS.
+La formation 2020 aura lieu du 7 au 9 Septembre 2020. Elle aura lieu via TEAMS. La langue de la formation est le Français.
 
 L'équipe pédagogique est constituée de Anne DUTFOY, Michaël BAUDIN,  Mathieu COUPLET, Anne DUTFOY, Thibault DELAGE, Chu MAI, Ovidiu MIRCESCU.
+
+Les inscriptions sont à réaliser auprès de Corinne Tripet (ITECH) 
+* Corinne.tripet@edf.fr
+* 01 78 19 40 32. 
 
 ## PROGRAMME 
 
