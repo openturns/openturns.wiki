@@ -1,4 +1,4 @@
-# Formation ITECH - Incertitudes – Module Mise  en  œuvre : Logiciel OpenTURNS» (ARN4888)
+# Formation ITECH - Incertitudes – Module Mise  en  œuvre : Logiciel OpenTURNS» - Session Septembre 2020
 
 ## Présentation
 
