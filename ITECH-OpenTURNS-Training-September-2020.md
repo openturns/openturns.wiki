@@ -22,19 +22,19 @@ L'équipe pédagogique est constituée de Anne DUTFOY, Michaël BAUDIN,  Mathieu
 * Site web et Documentation 
 * Point / Sample, RandomVector
 * TP OpenTURNS (1) : Cas d’étude Poutre en flexion
-** Principaux concepts OpenTURNS (1/2)
-** Ex1-3 : Modélisation probabiliste
+  * Principaux concepts OpenTURNS (1/2)
+  * Ex1-3 : Modélisation probabiliste
 * Principaux concepts OpenTURNS (2/2)
 * TP OpenTURNS (2) : Cas d’étude Poutre en flexion :
-** Etude en tendance centrale (cumul quadratique, Monte Carlo)
-** Probabilité d’un événement rare par Monte Carlo
+  * Etude en tendance centrale (cumul quadratique, Monte Carlo)
+  * Probabilité d’un événement rare par Monte Carlo
 
 ### Jour 2
 
 * TP OpenTURNS (3):
-** Ex7-8 : Etude statistique de données : reconstruction paramétrique et non paramétrique
-** Ex9 : Modélisation de la dépendance par une copule
-** Ex10 :Sauvegarde/Charge d’une étude
+  * Ex7-8 : Etude statistique de données : reconstruction paramétrique et non paramétrique
+  * Ex9 : Modélisation de la dépendance par une copule
+  * Ex10 :Sauvegarde/Charge d’une étude
 * Analyse de sensibilité par échantillonnage
 * Présentation du programme du partenariat
 
@@ -57,6 +57,3 @@ L'équipe pédagogique est constituée de Anne DUTFOY, Michaël BAUDIN,  Mathieu
 * TP Persalys (7) : cas Crue
 * Salomé : OpenTURNS et le HPC sous Salomé
 * Synthèse de fin du stage 
-
-
-
