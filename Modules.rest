@@ -34,3 +34,16 @@ Installation
     cd otrobopt
     cmake -DCMAKE_INSTALL_PREFIX=~/.local .
     make install
+
+Other modules
+-------------
+- `otbenchmark <https://github.com/mbaudin47/otbenchmark>`_ : benchmark problems for sensitivity analysis
+- `othdrplot <https://github.com/mbaudin47/othdrplot>`_ : high density region algorithm for functional outlier detection
+
+Installation
+============
+
+Some of these modules are available on pip:
+
+    pip install otbenchmark
+    pip install othdrplot 
