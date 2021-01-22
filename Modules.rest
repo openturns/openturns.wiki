@@ -38,7 +38,9 @@ Installation
 Other modules
 -------------
 - `otbenchmark <https://github.com/mbaudin47/otbenchmark>`_ : benchmark problems for sensitivity analysis
-- `othdrplot <https://github.com/mbaudin47/othdrplot>`_ : high density region algorithm for functional outlier detection
+- `othdrplot <https://github.com/mbaudin47/othdrplot>`_: high density region algorithm for functional outlier detection
+- `otsurrogate <https://github.com/mbaudin47/otsurrogate>`_: surrogate metamodels
+- `otsklearn <https://github.com/openturns/otsklearn>`_: OT metamodels with the scikit-learn estimator API (fit/predict)
 
 Installation
 ============
