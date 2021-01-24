@@ -42,6 +42,7 @@ Other modules
 - `otsurrogate <https://github.com/mbaudin47/otsurrogate>`_: surrogate metamodels
 - `otsklearn <https://github.com/openturns/otsklearn>`_: metamodels with the scikit-learn estimator API (fit/predict)
 - `utusecases <https://github.com/mbaudin47/otusecases>`_: use cases suitable for OpenTURNS (functions and datasets)
+- `otmarkov <https://github.com/mbaudin47/otmarkov>`_: simulates Markov chains (experimental)
 
 Installation
 ============
