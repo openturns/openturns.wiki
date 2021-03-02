@@ -5,6 +5,10 @@ In this page, we present a list of research papers which mentions the use of the
 These papers were found on the following sources:
 * https://scholar.google.fr/scholar?start=10&q=openturns&hl=fr&as_sdt=0,5&as_ylo=2018
 
+## 2021
+
+* "Numerical issues in maximum likelihood parameter estimation for Gaussian process regression." Subhasish Basak, Sébastien Petit, Julien Bect, Emmanuel Vazquez. https://deepai.org/publication/numerical-issues-in-maximum-likelihood-parameter-estimation-for-gaussian-process-regression
+
 ## 2019
 
 * "On The Use Of Ensembles Of Metamodels For Estimation Of The Failure Probability". Chahrazed Amrane, Pierre Beaurepaire, Jean-Marc Bourinet, Nicolas Gayton. Uncecomp 2019. 
