@@ -9,6 +9,9 @@ These papers were found on the following sources:
 
 * "On The Use Of Ensembles Of Metamodels For Estimation Of The Failure Probability". Chahrazed Amrane, Pierre Beaurepaire, Jean-Marc Bourinet, Nicolas Gayton. Uncecomp 2019. 
 
+* Sustainable and Safe Dams Around the World – Tournier, Bennett & Bibeau (Eds). 2019 Canadian Dam Association, ISBN 978-0-367-33422-2. Global sensitivity analysis in the design of rockfill dams. R. Das & A. Soulaïmani. École de technologie supérieure, Montreal, Quebec, Canada
+https://www.researchgate.net/publication/343961474_Global_sensitivity_analysis_in_the_design_of_rockfill_dams_Symposium_of_the_International_Commission_on_Large_Dams_ICOLD_2019
+
 ## 2018
 
 * "A comparison of methods for uncertainty and sensitivity analysis applied to the energy performance of new commercial buildings." Energy and Buildings, Volume 166, 1 May 2018, Pages 489-504. Lisa Rivalin, Pascal Stabat, Dominique Marchio, Marcello Caciolo, Frédéric Hopquin
@@ -95,3 +98,6 @@ http://ibpsa.fr/jdownloads/Conferences_et_Congres/IBPSA_France/2014_conferenceIB
 * "Python in Opera FEA. Arturas Venskus, Danail Vassilev, Alex Coleman." http://operafea.com/wp-content/uploads/2014/08/6_Venskus_CTS_Python_OperaEUGM2014.pdf
 
 * "Statistical identication of geometric parameters for high speed train catenary". Olivier VO VAN, Etienne BALMES, Jean-Pierre MASSAT. International Conference on Noise and Vibration. Engineering, Belgium, 2014-09-15 - Proceedings ISMA - 2014. http://sam.ensam.eu/bitstream/handle/10985/8596/PIMM_ISMA_2014_Balmes_oscar.pdf
+
+* Une surface de réponse à base de polynômes de chaos pour l'analyse des incertitudes à l'échelle du bâtiment. May 2014. Conference: IBPSA France 2014At: Arras. Rania Merheb, Rania Merheb, Laurent Mora, Laurent Mora, Elena Palomo. 
+https://www.researchgate.net/publication/327884272_Une_surface_de_reponse_a_base_de_polynomes_de_chaos_pour_l%27analyse_des_incertitudes_a_l%27echelle_du_batiment
