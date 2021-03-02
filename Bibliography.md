@@ -9,7 +9,7 @@ These papers were found on the following sources:
 
 * "On The Use Of Ensembles Of Metamodels For Estimation Of The Failure Probability". Chahrazed Amrane, Pierre Beaurepaire, Jean-Marc Bourinet, Nicolas Gayton. Uncecomp 2019. 
 
-* Sustainable and Safe Dams Around the World – Tournier, Bennett & Bibeau (Eds). 2019 Canadian Dam Association, ISBN 978-0-367-33422-2. Global sensitivity analysis in the design of rockfill dams. R. Das & A. Soulaïmani. École de technologie supérieure, Montreal, Quebec, Canada
+* "Sustainable and Safe Dams Around the World" Tournier, Bennett & Bibeau (Eds). 2019 Canadian Dam Association, ISBN 978-0-367-33422-2. Global sensitivity analysis in the design of rockfill dams. R. Das & A. Soulaïmani. École de technologie supérieure, Montreal, Quebec, Canada
 https://www.researchgate.net/publication/343961474_Global_sensitivity_analysis_in_the_design_of_rockfill_dams_Symposium_of_the_International_Commission_on_Large_Dams_ICOLD_2019
 
 ## 2018
