@@ -65,58 +65,33 @@ https://www.e3s-conferences.org/articles/e3sconf/abs/2016/02/e3sconf_flood2016_0
 
 http://lejournaldeleco.fr/openturns-a-10-ans-phimeca-dresse-un-bilan-lors-dune-journee-speciale-le-24-septembre-2015-a-chatou-78/
 
-* "Une réelle maîtrise des incertitudes de modélisation. Réalisation de nombreuses campagnes de mesure sur divers types de bâtiment pour qualifier les modèles. Framework probabiliste pour le traitement des incertitudes et utilisation des techniques les plus modernes pour le calibrage des modèles. Depuis sa création en 2009 Solamen s'investit pleinement dans l'étude de la précision des modèles de simulation et dans le développement de techniques de calibrage. En partenariat avec les principaux organismes de recherche en énergétique du bâtiment nous avons travaillé pendant 4 ans sur ces thématiques dans le cadre d'un projet de l'Agence Nationale de la Recherche."
+* "Une réelle maîtrise des incertitudes de modélisation. Réalisation de nombreuses campagnes de mesure sur divers types de bâtiment pour qualifier les modèles.". http://www.solamen.fr/inno.html
 
-http://www.solamen.fr/inno.html
+* "Uncertainty analyses involve the propagation of uncertainty in model parameters and model structure to obtain confidence statements for the estimate of risk and to identify the model components of dominant importance.". http://risk-engineering.org/sensitivity-analysis/
 
-* "Uncertainty analyses involve the propagation of uncertainty in model parameters and model structure to obtain confidence statements for the estimate of risk and to identify the model components of dominant importance. [...] When risk estimates are used for decision-making, sensitivity analysis allows the identification of those uncertain input parameters whose uncertainty has the greatest impact on model output uncertainty."
+* "Int J Environ Res Public Health. 2015 Jun; 12(6): 5934–5953. Study of the Influence of the Orientation of a 50-Hz Magnetic Field on Fetal Exposure Using Polynomial Chaos Decomposition. Ilaria Liorni, Marta Parazzini, Serena Fiocchi and Paolo Ravazzani". http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4483680/
 
-http://risk-engineering.org/sensitivity-analysis/
+* "Méthode d’optimisation de systèmes constructifs bois adaptés aux bâtiments à très hautes performances énergétiques associant thermique et mécanique à des critères de faisabilité industrielle. Stéphanie Armand Decker, Philippe Galimard, Amadou Ndiaye, Alain Sempey, Thomas Garnesson, Marie Pauly, Jérôme Lopez,  Philipe Lagière, Frédéric Bos". http://rugc15.sciencesconf.org/55112/document
 
-* "xlwings doesn't recognize imported module openturns. I set up a spreadsheet tool with Python scripts using xlwings. So far so good and everything works fine, I'm running it from Anaconda using Spyder. I can run the script from Excel (using the VBA connection) and from Python, both are working fine."
+* "Polynomial Chaos Based Uncertainty Quantification. Lecture 4: Bayesian Inference – UQ Software. Bert Debusschere". http://www.scorec.rpi.edu/~shephard/UQ-notes/Debusschere_RPI_UQ_Lec4.pdf
 
-http://stackoverflow.com/questions/31321569/xlwings-doesnt-recognize-imported-module-openturns
-
-* "Int J Environ Res Public Health. 2015 Jun; 12(6): 5934–5953. Study of the Influence of the Orientation of a 50-Hz Magnetic Field on Fetal Exposure Using Polynomial Chaos Decomposition. Ilaria Liorni, Marta Parazzini, Serena Fiocchi and Paolo Ravazzani"
-
-http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4483680/
-
-* "Méthode d’optimisation de systèmes constructifs bois adaptés aux bâtiments à très hautes performances énergétiques associant thermique et mécanique à des critères de faisabilité industrielle. Stéphanie Armand Decker, Philippe Galimard, Amadou Ndiaye, Alain Sempey, Thomas Garnesson, Marie Pauly, Jérôme Lopez,  Philipe Lagière, Frédéric Bos"
-
-http://rugc15.sciencesconf.org/55112/document
-
-* "Polynomial Chaos Based Uncertainty Quantification. Lecture 4: Bayesian Inference – UQ Software. Bert Debusschere"
-
-http://www.scorec.rpi.edu/~shephard/UQ-notes/Debusschere_RPI_UQ_Lec4.pdf
-
-* "Chaospy: An open source tool for designing methods of uncertainty quantification. Jonathan Feinberg, Hans Petter Langtangen"
-
-http://www.sciencedirect.com/science/article/pii/S1877750315300119
+* "Chaospy: An open source tool for designing methods of uncertainty quantification. Jonathan Feinberg, Hans Petter Langtangen". http://www.sciencedirect.com/science/article/pii/S1877750315300119
 
 ## 2014
 
-* Probabilistic approaches to compute uncertainty intervals and sensitivity factors of ultrasonic simulations of a weld inspection
-Ultrasonics, Volume 54, Issue 4, April 2014, Pages 1037-1046
-F. Rupin, G. Blatman, S. Lacaze, T. Fouquet, B. Chassignole
+* "Probabilistic approaches to compute uncertainty intervals and sensitivity factors of ultrasonic simulations of a weld inspection." Ultrasonics, Volume 54, Issue 4, April 2014, Pages 1037-1046. F. Rupin, G. Blatman, S. Lacaze, T. Fouquet, B. Chassignole
 
-* Probabilistic safety analysis for urgent situations following the accidental release of a pollutant in the atmosphere
-Atmospheric Environment, Volume 96, October 2014, Pages 1-10
-P. Armand, F. Brocheton, D. Poulet, F. Vendel, T. Yalamas
+* "Probabilistic safety analysis for urgent situations following the accidental release of a pollutant in the atmosphere". Atmospheric Environment, Volume 96, October 2014, Pages 1-10. P. Armand, F. Brocheton, D. Poulet, F. Vendel, T. Yalamas
 
-* Automating building energy system modeling and analysis: An approach based on SysML and model transformations
-Automation in Construction, Volume 41, May 2014, Pages 119-138. Sean Hay Kim
+* "Automating building energy system modeling and analysis: An approach based on SysML and model transformations". Automation in Construction, Volume 41, May 2014, Pages 119-138. Sean Hay Kim
 
 * "Une surface de réponse à base de polynômes de chaos pour l’analyse des incertitudes à l’échelle du bâtiment. Rania MERHEB, Laurent MORA, Elena PALOMO. I2M, dépt TREFLE- UMR CNRS 5295. Esplanade des Arts et Métiers 33405 Talence Cedex"
 http://ibpsa.fr/jdownloads/Conferences_et_Congres/IBPSA_France/2014_conferenceIBPSA/Articles/merheb-1138.pdf
 
-* UQLAB: a framework for Uncertainty Quantification in MATLAB. Stefano Marelli, and Bruno Sudret. Chair of Risk, Safety and Uncertainty Quantification, Institute of Structural Engineering, ETH Zurich Stefano-Franscini-Platz 5, CH-8093 Zürich, Switzerland."
-http://e-collection.library.ethz.ch/eserv/eth:47200/eth-47200-01.pdf
+* "UQLAB: a framework for Uncertainty Quantification in MATLAB. Stefano Marelli, and Bruno Sudret." Chair of Risk, Safety and Uncertainty Quantification, Institute of Structural Engineering, ETH Zurich Stefano-Franscini-Platz 5, CH-8093 Zürich, Switzerland. http://e-collection.library.ethz.ch/eserv/eth:47200/eth-47200-01.pdf
 
-* "Third Int. Conf. on Physics and Technology of Reactors and Applications 2014. Tetouan, Morocco, May 12-14, 2014. DRAGON5 and DONJON5, the contribution of École Polytechnique de Montréal to the SALOME platform. Alain Hébert. École Polytechnique de Montréal, Institut de Génie Nucléaire, P.O. Box 6079, Station “Centre-Ville”, Montréal, Q. C., Canada. "
-http://www.polymtl.ca/merlin/downloads/hebert_phytra3_paper.pdf
+* "Third Int. Conf. on Physics and Technology of Reactors and Applications 2014. Tetouan, Morocco, May 12-14, 2014. DRAGON5 and DONJON5, the contribution of École Polytechnique de Montréal to the SALOME platform. Alain Hébert. École Polytechnique de Montréal, Institut de Génie Nucléaire, P.O. Box 6079, Station “Centre-Ville”, Montréal, Q. C., Canada." http://www.polymtl.ca/merlin/downloads/hebert_phytra3_paper.pdf
 
-* "Python in Opera FEA. Arturas Venskus, Danail Vassilev, Alex Coleman."
-http://operafea.com/wp-content/uploads/2014/08/6_Venskus_CTS_Python_OperaEUGM2014.pdf
+* "Python in Opera FEA. Arturas Venskus, Danail Vassilev, Alex Coleman." http://operafea.com/wp-content/uploads/2014/08/6_Venskus_CTS_Python_OperaEUGM2014.pdf
 
-* Olivier VO VAN, Etienne BALMES, Jean-Pierre MASSAT - Statistical identication of geometric parameters for high speed train catenary - In: International Conference on Noise and Vibration. Engineering, Belgium, 2014-09-15 - Proceedings ISMA - 2014"
-http://sam.ensam.eu/bitstream/handle/10985/8596/PIMM_ISMA_2014_Balmes_oscar.pdf
+* "Statistical identication of geometric parameters for high speed train catenary". Olivier VO VAN, Etienne BALMES, Jean-Pierre MASSAT. International Conference on Noise and Vibration. Engineering, Belgium, 2014-09-15 - Proceedings ISMA - 2014. http://sam.ensam.eu/bitstream/handle/10985/8596/PIMM_ISMA_2014_Balmes_oscar.pdf
