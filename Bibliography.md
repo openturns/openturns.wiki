@@ -12,6 +12,8 @@ These papers were found on the following sources:
 * "Sustainable and Safe Dams Around the World" Tournier, Bennett & Bibeau (Eds). 2019 Canadian Dam Association, ISBN 978-0-367-33422-2. Global sensitivity analysis in the design of rockfill dams. R. Das & A. Soulaïmani. École de technologie supérieure, Montreal, Quebec, Canada
 https://www.researchgate.net/publication/343961474_Global_sensitivity_analysis_in_the_design_of_rockfill_dams_Symposium_of_the_International_Commission_on_Large_Dams_ICOLD_2019
 
+* "Armor stone displacements at German inland waterways: An approach to schedule inspections coupling reliability analysis with Markov chains." Sorgatz, Julia & Kayser, Jan & Schüttrumpf, Holger. (2019). 10.3850/9789811127250-toc. https://www.researchgate.net/publication/337922483_Armor_stone_displacements_at_German_inland_waterways_An_approach_to_schedule_inspections_coupling_reliability_analysis_with_Markov_chains
+
 ## 2018
 
 * "A comparison of methods for uncertainty and sensitivity analysis applied to the energy performance of new commercial buildings." Energy and Buildings, Volume 166, 1 May 2018, Pages 489-504. Lisa Rivalin, Pascal Stabat, Dominique Marchio, Marcello Caciolo, Frédéric Hopquin
