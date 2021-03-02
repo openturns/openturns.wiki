@@ -7,70 +7,56 @@ These papers were found on the following sources:
 
 ## 2019
 
-* ON THE USE OF ENSEMBLES OF METAMODELS FOR ESTIMATION OF THE FAILURE PROBABILITY. Chahrazed Amrane, Pierre Beaurepaire, Jean-Marc Bourinet, Nicolas Gayton. Uncecomp 2019. 
+* "On The Use Of Ensembles Of Metamodels For Estimation Of The Failure Probability". Chahrazed Amrane, Pierre Beaurepaire, Jean-Marc Bourinet, Nicolas Gayton. Uncecomp 2019. 
 
 ## 2018
 
-* A comparison of methods for uncertainty and sensitivity analysis applied to the energy performance of new commercial buildings. Energy and Buildings, Volume 166, 1 May 2018, Pages 489-504. Lisa Rivalin, Pascal Stabat, Dominique Marchio, Marcello Caciolo, Frédéric Hopquin
+* "A comparison of methods for uncertainty and sensitivity analysis applied to the energy performance of new commercial buildings." Energy and Buildings, Volume 166, 1 May 2018, Pages 489-504. Lisa Rivalin, Pascal Stabat, Dominique Marchio, Marcello Caciolo, Frédéric Hopquin
 
-* Uncertainty propagation through an aeroelastic wind turbine model using polynomial surrogates. Renewable Energy, Volume 119, April 2018, Pages 910-922
+* "Uncertainty propagation through an aeroelastic wind turbine model using polynomial surrogates." Renewable Energy, Volume 119, April 2018, Pages 910-922
 Juan Pablo Murcia, Pierre-Elouan Réthoré, Nikolay Dimitrov, Anand Natarajan, Taeseong Kim
 
-* Probabilistic stability analysis of an earth dam by Stochastic Finite Element Method based on field data. Computers and Geotechnics, Volume 101, September 2018, Pages 34-47. A. Mouyeaux, C. Carvajal, P. Bressolette, L. Peyras, C. Bacconnet
+* "Probabilistic stability analysis of an earth dam by Stochastic Finite Element Method based on field data." Computers and Geotechnics, Volume 101, September 2018, Pages 34-47. A. Mouyeaux, C. Carvajal, P. Bressolette, L. Peyras, C. Bacconnet
 
-* The Journal of Open Source Software. BATMAN: Statistical analysis for expensive computer codes made easy. Pamphile T. Roy, Sophie Ricci, Romain Dupuis, Robin Campet, Jean-Christophe Jouhaud, Cyril Fournier. https://joss.theoj.org/papers/a1c4bddc33a1d8ab55fce1a3596196d8
+* "The Journal of Open Source Software. BATMAN: Statistical analysis for expensive computer codes made easy." Pamphile T. Roy, Sophie Ricci, Romain Dupuis, Robin Campet, Jean-Christophe Jouhaud, Cyril Fournier. https://joss.theoj.org/papers/a1c4bddc33a1d8ab55fce1a3596196d8
 
-* Comparison of Polynomial Chaos and Gaussian Process surrogates for uncertainty quantification and correlation estimation of spatially distributed open-channel. PT Roy, N El Moçayd, S Ricci, JC Jouhaud… - Research and Risk, 2018 - Springer
+* "Comparison of Polynomial Chaos and Gaussian Process surrogates for uncertainty quantification and correlation estimation of spatially distributed open-channel." PT Roy, N El Moçayd, S Ricci, JC Jouhaud… - Research and Risk, 2018 - Springer
 
-* In-situ structural evaluation during the fibre deposition process of composite manufacturing. F Heinecke, T Wille - CEAS Aeronautical Journal, 2018 - Springer. https://rd.springer.com/article/10.1007/s13272-018-0284-5
+* "In-situ structural evaluation during the fibre deposition process of composite manufacturing." F Heinecke, T Wille - CEAS Aeronautical Journal, 2018 - Springer. https://rd.springer.com/article/10.1007/s13272-018-0284-5
 
-* Polynomial Surrogates for Open-Channel Flows in Random Steady State. Environmental Modeling & Assessment. June 2018, Volume 23, Issue 3, pp 309–331. https://doi.org/10.1007/s10666-017-9582-2
+* "Polynomial Surrogates for Open-Channel Flows in Random Steady State." Environmental Modeling & Assessment. June 2018, Volume 23, Issue 3, pp 309–331. https://doi.org/10.1007/s10666-017-9582-2
 
-* Uncertainty Quantification for River Flow Simulation Applied to a Real Test Case: The Garonne Valley. N Goutal, C Goeury, R Ata, S Ricci, N El Mocayd
-Advances in Hydroinformatics pp 169-187. 2018 - Springer. https://rd.springer.com/chapter/10.1007/978-981-10-7218-5_12
+* "Uncertainty Quantification for River Flow Simulation Applied to a Real Test Case: The Garonne Valley." N Goutal, C Goeury, R Ata, S Ricci, N El Mocayd. Advances in Hydroinformatics pp 169-187. 2018 - Springer. https://rd.springer.com/chapter/10.1007/978-981-10-7218-5_12
 
-* Navigability Evaluation at a Confluence with Bathymetric Variability. Viard T.F., Sécher M., Goeury C., Barate R. (2018). In: Gourbesville P., Cunge J., Caignaert G. (eds). Advances in Hydroinformatics. Springer Water. Springer, Singapore
+* "Navigability Evaluation at a Confluence with Bathymetric Variability." Viard T.F., Sécher M., Goeury C., Barate R. (2018). In: Gourbesville P., Cunge J., Caignaert G. (eds). Advances in Hydroinformatics. Springer Water. Springer, Singapore
 
-* 2018 AIAA/ASCE/AHS/ASC Structures, Structural Dynamics, and Materials Conference. GEMS: A Python Library for Automation of Multidisciplinary Design Optimization Process Generation. Francois Gallard; Charlie Vanaret; Damien Guenot; Vincent Gachelin; Rémi Lafage; Benoit Pauwels; Pierre-Jean Barjhoux; Anne Gazaix. https://doi.org/10.2514/6.2018-0657
+* "GEMS: A Python Library for Automation of Multidisciplinary Design Optimization Process Generation." (2018) AIAA/ASCE/AHS/ASC Structures, Structural Dynamics, and Materials Conference. Francois Gallard; Charlie Vanaret; Damien Guenot; Vincent Gachelin; Rémi Lafage; Benoit Pauwels; Pierre-Jean Barjhoux; Anne Gazaix. https://doi.org/10.2514/6.2018-0657
 
-* Validation of numerical models by statistics. M Couplet - gdr-mascotnum.fr
+* "Validation of numerical models by statistics." M Couplet - gdr-mascotnum.fr
 
-* Symposium on Uncertainty Quantification in Computational Geosciences. 15 to 17 January 2018, Orleans, FR. Applicative, methodological and software contributions to uncertainty quantification for environmental modeling. Matthias De Lozzo, Sophie Ricci, Mélanie C. Rochoux, Pamphile T. Roy, Paul Mycek,Vanessya Laborie, Anne-Laure Tiberi-Wadier, N. Frebourg, C. Lamotte, G. Rea
+* "Applicative, methodological and software contributions to uncertainty quantification for environmental modeling." Symposium on Uncertainty Quantification in Computational Geosciences. 15 to 17 January 2018, Orleans, FR. Matthias De Lozzo, Sophie Ricci, Mélanie C. Rochoux, Pamphile T. Roy, Paul Mycek,Vanessya Laborie, Anne-Laure Tiberi-Wadier, N. Frebourg, C. Lamotte, G. Rea
 http://www.brgm.eu/sites/default/files/program-poster_uq-symposium.pdf
 
-* Shapley effects for sensitivity analysis with dependent inputs: bootstrap and kriging-based algorithms. Nazih Benoumechiara and Kevin Elie-Dit-Cosaque
-https://arxiv.org/abs/1801.03300
+* "Shapley effects for sensitivity analysis with dependent inputs: bootstrap and kriging-based algorithms." Nazih Benoumechiara and Kevin Elie-Dit-Cosaque. https://arxiv.org/abs/1801.03300
 
 ## 2017
 
-* Algorithms for Uncertainty Quantification. Tobias Neckel. Lehrstuhl Informatik V. Summer Semester 2017
+* "Algorithms for Uncertainty Quantification." Tobias Neckel. Lehrstuhl Informatik V. Summer Semester 2017
 
-* Uncertainty quantification for Energy Savings Performance Contracting: Application to an office building
-Energy and Buildings, Volume 152, 1 October 2017, Pages 61-72
-Ghjuvan Antone Faggianelli, Laurent Mora, Rania Merheb
+* "Uncertainty quantification for Energy Savings Performance Contracting: Application to an office building". Energy and Buildings, Volume 152, 1 October 2017, Pages 61-72. Ghjuvan Antone Faggianelli, Laurent Mora, Rania Merheb
 
-* The graphical user interface of OpenTURNS, a UQ software in simulation
-Michaël Baudin, Anne Dutfoy, Anthony Geay, Anne-Laure Popelin, Aurélie Ladier, Julien Schueller, Thierry Yalamas 
-2017 	
-UNCECOMP 2017 - Proceedings of the 2nd International Conference on Uncertainty Quantification in Computational Sciences and Engineering
-2017-January, pp. 238-257 
+* "The graphical user interface of OpenTURNS, a UQ software in simulation." Michaël Baudin, Anne Dutfoy, Anthony Geay, Anne-Laure Popelin, Aurélie Ladier, Julien Schueller, Thierry Yalamas (2017). UNCECOMP 2017 - Proceedings of the 2nd International Conference on Uncertainty Quantification in Computational Sciences and Engineering. 2017-January, pp. 238-257 
 
-* OpenTURNS: An industrial software for uncertainty quantification in simulation (  Book Chapter)
-Baudin, M., Dutfoy, A., Looss, B., Popelin, A.-L.
-2017. Handbook of Uncertainty Quantification. pp. 2001-2038
+* "OpenTURNS: An industrial software for uncertainty quantification in simulation". Baudin, M., Dutfoy, A., Looss, B., Popelin, A.-L. 2017. Handbook of Uncertainty Quantification. pp. 2001-2038
 
-* The OpenTURNS uncertainty quantification Python module. M. Baudin, J.Schueller. https://www.euroscipy.org/2017/descriptions/19782.html
+* "The OpenTURNS uncertainty quantification Python module." M. Baudin, J.Schueller. https://www.euroscipy.org/2017/descriptions/19782.html
 
 ## 2016
 
-* A GUI platform for uncertainty quantification of complex dynamical models
-Environmental Modelling & Software, Volume 76, February 2016, Pages 1-12
+* "A GUI platform for uncertainty quantification of complex dynamical models". Environmental Modelling & Software, Volume 76, February 2016, Pages 1-12
 Chen Wang, Qingyun Duan, Charles H. Tong, Zhenhua Di, Wei Gong
 
-* Uncertainty assessment of a dike with an anchored sheet pile wall using FEM
-Aikaterini  Rippi, Jonathan  Nuttall, Ana  Teixeira, Timo  Schweckendiek
-E3S Web Conf. 7 03020 (2016)
-DOI: 10.1051/e3sconf/20160703020
+* "Uncertainty assessment of a dike with an anchored sheet pile wall using FEM". Aikaterini  Rippi, Jonathan  Nuttall, Ana  Teixeira, Timo  Schweckendiek. E3S Web Conf. 7 03020 (2016). DOI: 10.1051/e3sconf/20160703020
 https://www.e3s-conferences.org/articles/e3sconf/abs/2016/02/e3sconf_flood2016_03020/e3sconf_flood2016_03020.html
 
 ## 2015
