@@ -2,8 +2,8 @@
 
 In this page, we present a list of research papers which mentions the use of the OpenTURNS library.
 
-These papers were found on the following sources:
-* https://scholar.google.fr/scholar?start=10&q=openturns&hl=fr&as_sdt=0,5&as_ylo=2018
+Some of these papers were found on the following sources:
+* https://scholar.google.fr/scholar?hl=fr&as_sdt=0%2C5&q=openturns&btnG=
 
 ## 2021
 
