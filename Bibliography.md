@@ -18,6 +18,8 @@ https://www.researchgate.net/publication/343961474_Global_sensitivity_analysis_i
 
 * "Armor stone displacements at German inland waterways: An approach to schedule inspections coupling reliability analysis with Markov chains." Sorgatz, Julia & Kayser, Jan & Schüttrumpf, Holger. (2019). 10.3850/9789811127250-toc. https://www.researchgate.net/publication/337922483_Armor_stone_displacements_at_German_inland_waterways_An_approach_to_schedule_inspections_coupling_reliability_analysis_with_Markov_chains
 
+* Openturns And Its Graphical Interface. Michaël Baudin, Thibault Delage, Anne Dutfoy, Anthony Geay, Ovidiu Mircescu, Aurélie Ladier, Julien Schueller, and Thierry Yalamas. UNCECOMP 2019. 3rd ECCOMAS Thematic Conference on Uncertainty Quantification in Computational Sciences and Engineering. M. Papadrakakis, V. Papadopoulos, G. Stefanou (eds.). Crete, Greece, 24-26 June 2019 https://2019.uncecomp.org/proceedings/
+
 ## 2018
 
 * "A comparison of methods for uncertainty and sensitivity analysis applied to the energy performance of new commercial buildings." Energy and Buildings, Volume 166, 1 May 2018, Pages 489-504. Lisa Rivalin, Pascal Stabat, Dominique Marchio, Marcello Caciolo, Frédéric Hopquin
