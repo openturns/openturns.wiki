@@ -9,8 +9,6 @@ Some of these papers were found on the following sources:
 
 * "Numerical issues in maximum likelihood parameter estimation for Gaussian process regression." Subhasish Basak, Sébastien Petit, Julien Bect, Emmanuel Vazquez. https://deepai.org/publication/numerical-issues-in-maximum-likelihood-parameter-estimation-for-gaussian-process-regression
 
-* "A New Generation of Earthquake Recurrence Models Based on The Extreme Value Theory and Impact on Probabilistic Seismic Hazard Assessments", Bulletin of Earthquake Engineering, in review, 2021.
-
 ## 2020
 
  * "Estimation of the Gutenberg-Richter earthquake recurrence parameters for unequal observation periods and imprecise magnitudes, Pure Appl Geophys,  177(10) pp 4597-4606.,2020 
