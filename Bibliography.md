@@ -28,6 +28,18 @@ Some of these papers were found on the following sources:
 
 ## 2019
 
+* Groen D. et al. (2019) Introducing VECMAtk - Verification, Validation and Uncertainty Quantification for Multiscale and HPC Simulations. In: Rodrigues J. et al. (eds) Computational Science – ICCS 2019. ICCS 2019. Lecture Notes in Computer Science, vol 11539. Springer, Cham. https://doi.org/10.1007/978-3-030-22747-0_36
+
+* Hirsch C., Wunsch D. (2019) Project Summary and Outlook. In: Hirsch C., Wunsch D., Szumbarski J., Łaniewski-Wołłk Ł., Pons-Prats J. (eds) Uncertainty Management for Robust Industrial Design in Aeronautics. Notes on Numerical Fluid Mechanics and Multidisciplinary Design, vol 140. Springer, Cham. https://doi.org/10.1007/978-3-319-77767-2_54
+
+* Bouvier, JL., Bontemps, S. & Mora, L. Uncertainty and sensitivity analyses applied to a dynamic simulation of the carbon dioxide concentration in a detached house. Int J Energy Environ Eng 10, 47–65 (2019). https://doi.org/10.1007/s40095-018-0291-7
+
+* Pons-Prats J., Bugeda G. (2019) Summary of UMRIDA Best Practices. In: Hirsch C., Wunsch D., Szumbarski J., Łaniewski-Wołłk Ł., Pons-Prats J. (eds) Uncertainty Management for Robust Industrial Design in Aeronautics. Notes on Numerical Fluid Mechanics and Multidisciplinary Design, vol 140. Springer, Cham. https://doi.org/10.1007/978-3-319-77767-2_53
+
+* Zimoń M.J., Antão S., Sawko R., Skillen A., Elisseev V. (2019) Enabling UQ for Complex Modelling Workflows. In: Rodrigues J. et al. (eds) Computational Science – ICCS 2019. ICCS 2019. Lecture Notes in Computer Science, vol 11540. Springer, Cham. https://doi.org/10.1007/978-3-030-22750-0_21
+
+* Rajabi, M.M. Review and comparison of two meta-model-based uncertainty propagation analysis methods in groundwater applications: polynomial chaos expansion and Gaussian process emulation. Stoch Environ Res Risk Assess 33, 607–631 (2019). https://doi.org/10.1007/s00477-018-1637-7
+
 * Kovačević V.C., Monchetti S., Betti M., Borri C. (2020) Metamodels in Computational Mechanics for Bayesian FEM Updating of Ancient High-Rise Masonry Structures. In: Carcaterra A., Paolone A., Graziani G. (eds) Proceedings of XXIV AIMETA Conference 2019. AIMETA 2019. Lecture Notes in Mechanical Engineering. Springer, Cham. https://doi.org/10.1007/978-3-030-41057-5_157
 
 * Klostermann S., Lebrun R. (2019) Use of Open Source UQ Libraries. In: Hirsch C., Wunsch D., Szumbarski J., Łaniewski-Wołłk Ł., Pons-Prats J. (eds) Uncertainty Management for Robust Industrial Design in Aeronautics. Notes on Numerical Fluid Mechanics and Multidisciplinary Design, vol 140. Springer, Cham. https://doi.org/10.1007/978-3-319-77767-2_46
