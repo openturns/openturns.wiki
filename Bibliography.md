@@ -116,7 +116,8 @@ https://www.researchgate.net/publication/327884272_Une_surface_de_reponse_a_base
 
 ## 2009
 
-* Dutfoy, A., Dutka-Malen, I., Pasanisi, A., Lebrun, R., Mangeant, F., Gupta, J. S., ... & Yalamas, T. (2009). OpenTURNS, an Open Source initiative to Treat Uncertainties, Risks' N Statistics in a structured industrial approach. In 41èmes Journées de Statistique, SFdS, Bordeaux.
+* Dutfoy, A., Dutka-Malen, I., Pasanisi, A., Lebrun, R., Mangeant, F., Gupta, J. S., Pendola, M., Yalamas, T. (2009). OpenTURNS, an Open Source initiative to Treat Uncertainties, Risks' N Statistics in a structured industrial approach. In 41èmes Journées de Statistique, SFdS, Bordeaux.
+* Dutka-Malen, I., Lebrun, R., Saassouh, B., & Sudret, B. (2009). Implementation of a polynomial chaos toolbox in openturns with test-case application. In Conference: Proc. 10th Int. Conf. Struct. Safety and Reliability (ICOSSAR’2009), Osaka, Japan.
 
 ## 2007
 
