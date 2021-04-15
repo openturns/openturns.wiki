@@ -113,3 +113,11 @@ http://ibpsa.fr/jdownloads/Conferences_et_Congres/IBPSA_France/2014_conferenceIB
 
 * Une surface de réponse à base de polynômes de chaos pour l'analyse des incertitudes à l'échelle du bâtiment. May 2014. Conference: IBPSA France 2014At: Arras. Rania Merheb, Rania Merheb, Laurent Mora, Laurent Mora, Elena Palomo. 
 https://www.researchgate.net/publication/327884272_Une_surface_de_reponse_a_base_de_polynomes_de_chaos_pour_l%27analyse_des_incertitudes_a_l%27echelle_du_batiment
+
+## 2009
+
+Dutfoy, A., Dutka-Malen, I., Pasanisi, A., Lebrun, R., Mangeant, F., Gupta, J. S., ... & Yalamas, T. (2009). OpenTURNS, an Open Source initiative to Treat Uncertainties, Risks' N Statistics in a structured industrial approach. In 41èmes Journées de Statistique, SFdS, Bordeaux.
+
+## 2007
+
+Andrianov, G., Burriel, S., Cambier, S., Dutfoy, A., Dutka-Malen, I., De Rocquigny, E., ... & Pendola, M. (2007). Open TURNS, an open source initiative to Treat Uncertainties, Risks’ N Statistics in a structured industrial approach. In Proceedings of the ESREL’2007 Safety and Reliability Conference, Stavenger: Norway.
