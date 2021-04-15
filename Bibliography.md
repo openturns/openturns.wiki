@@ -14,7 +14,7 @@ Some of these papers were found on the following sources:
 
 * "aGrUM/pyAgrum : a toolbox to build models and algorithms for Probabilistic Graphical Models in Python." Gaspard Ducamp, Christophe Gonzales, Pierre-Henri Wuillemin Proceedings of the 10th International Conference on Probabilistic Graphical Models, PMLR 138, 2020. http://proceedings.mlr.press/v138/ducamp20a.html
 
-* Christophe Henry, Kerlyns Martinez-Rodriguez, Mireille Bossy, Hervé Guillard, Nicolas Rutard, et al.. Social Distancing: The Sensitivity of Numerical Simulations. ERCIM News, ERCIM, 2021, Special theme: Pandemic Modelling and Simulation, 2021 (124). ⟨hal-03041624⟩
+* Christophe Henry, Kerlyns Martinez-Rodriguez, Mireille Bossy, Hervé Guillard, Nicolas Rutard, et al.. Social Distancing: The Sensitivity of Numerical Simulations. ERCIM News, ERCIM, 2021, Special theme: Pandemic Modelling and Simulation, 2021 (124). https://hal.archives-ouvertes.fr/hal-03041624/
 
  * Dutfoy, Anne. "Estimation of the Gutenberg–Richter Earthquake Recurrence Parameters for Unequal Observation Periods and Imprecise Magnitudes." Pure and Applied Geophysics 177.10 (2020): 4597-4606. https://link.springer.com/article/10.1007/s00024-020-02551-8
 
