@@ -11,7 +11,7 @@ Some of these papers were found on the following sources:
 
 ## 2020
 
- * "Estimation of the Gutenberg-Richter earthquake recurrence parameters for unequal observation periods and imprecise magnitudes, Pure Appl Geophys,  177(10) pp 4597-4606.,2020 
+ * Dutfoy, Anne. "Estimation of the Gutenberg–Richter Earthquake Recurrence Parameters for Unequal Observation Periods and Imprecise Magnitudes." Pure and Applied Geophysics 177.10 (2020): 4597-4606. https://link.springer.com/article/10.1007/s00024-020-02551-8
 
 ## 2019
 
