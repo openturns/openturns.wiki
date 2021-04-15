@@ -4,6 +4,7 @@ In this page, we present a list of research papers which mentions the use of the
 
 Some of these papers were found on the following sources:
 * https://scholar.google.fr/scholar?hl=fr&as_sdt=0%2C5&q=openturns&btnG=
+* https://rd.springer.com/search?query=openturns
 
 ## 2021
 
@@ -14,6 +15,8 @@ Some of these papers were found on the following sources:
  * Dutfoy, Anne. "Estimation of the Gutenberg–Richter Earthquake Recurrence Parameters for Unequal Observation Periods and Imprecise Magnitudes." Pure and Applied Geophysics 177.10 (2020): 4597-4606. https://link.springer.com/article/10.1007/s00024-020-02551-8
 
 ## 2019
+
+* Klostermann S., Lebrun R. (2019) Use of Open Source UQ Libraries. In: Hirsch C., Wunsch D., Szumbarski J., Łaniewski-Wołłk Ł., Pons-Prats J. (eds) Uncertainty Management for Robust Industrial Design in Aeronautics. Notes on Numerical Fluid Mechanics and Multidisciplinary Design, vol 140. Springer, Cham. https://doi.org/10.1007/978-3-319-77767-2_46
 
 * "On The Use Of Ensembles Of Metamodels For Estimation Of The Failure Probability". Chahrazed Amrane, Pierre Beaurepaire, Jean-Marc Bourinet, Nicolas Gayton. Uncecomp 2019. https://files.eccomasproceedia.org/papers/uncecomp-2019/18430.pdf
 
