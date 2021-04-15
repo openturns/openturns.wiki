@@ -16,6 +16,8 @@ Some of these papers were found on the following sources:
 
 ## 2019
 
+* Kovačević V.C., Monchetti S., Betti M., Borri C. (2020) Metamodels in Computational Mechanics for Bayesian FEM Updating of Ancient High-Rise Masonry Structures. In: Carcaterra A., Paolone A., Graziani G. (eds) Proceedings of XXIV AIMETA Conference 2019. AIMETA 2019. Lecture Notes in Mechanical Engineering. Springer, Cham. https://doi.org/10.1007/978-3-030-41057-5_157
+
 * Klostermann S., Lebrun R. (2019) Use of Open Source UQ Libraries. In: Hirsch C., Wunsch D., Szumbarski J., Łaniewski-Wołłk Ł., Pons-Prats J. (eds) Uncertainty Management for Robust Industrial Design in Aeronautics. Notes on Numerical Fluid Mechanics and Multidisciplinary Design, vol 140. Springer, Cham. https://doi.org/10.1007/978-3-319-77767-2_46
 
 * "On The Use Of Ensembles Of Metamodels For Estimation Of The Failure Probability". Chahrazed Amrane, Pierre Beaurepaire, Jean-Marc Bourinet, Nicolas Gayton. Uncecomp 2019. https://files.eccomasproceedia.org/papers/uncecomp-2019/18430.pdf
