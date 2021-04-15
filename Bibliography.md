@@ -116,8 +116,8 @@ https://www.researchgate.net/publication/327884272_Une_surface_de_reponse_a_base
 
 ## 2009
 
-Dutfoy, A., Dutka-Malen, I., Pasanisi, A., Lebrun, R., Mangeant, F., Gupta, J. S., ... & Yalamas, T. (2009). OpenTURNS, an Open Source initiative to Treat Uncertainties, Risks' N Statistics in a structured industrial approach. In 41èmes Journées de Statistique, SFdS, Bordeaux.
+* Dutfoy, A., Dutka-Malen, I., Pasanisi, A., Lebrun, R., Mangeant, F., Gupta, J. S., ... & Yalamas, T. (2009). OpenTURNS, an Open Source initiative to Treat Uncertainties, Risks' N Statistics in a structured industrial approach. In 41èmes Journées de Statistique, SFdS, Bordeaux.
 
 ## 2007
 
-Andrianov, G., Burriel, S., Cambier, S., Dutfoy, A., Dutka-Malen, I., De Rocquigny, E., ... & Pendola, M. (2007). Open TURNS, an open source initiative to Treat Uncertainties, Risks’ N Statistics in a structured industrial approach. In Proceedings of the ESREL’2007 Safety and Reliability Conference, Stavenger: Norway.
+* Andrianov, G., Burriel, S., Cambier, S., Dutfoy, A., Dutka-Malen, I., De Rocquigny, E., ... & Pendola, M. (2007). Open TURNS, an open source initiative to Treat Uncertainties, Risks’ N Statistics in a structured industrial approach. In Proceedings of the ESREL’2007 Safety and Reliability Conference, Stavenger: Norway.
