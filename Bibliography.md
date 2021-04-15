@@ -12,6 +12,8 @@ Some of these papers were found on the following sources:
 
 ## 2020
 
+* Christophe Henry, Kerlyns Martinez-Rodriguez, Mireille Bossy, Hervé Guillard, Nicolas Rutard, et al.. Social Distancing: The Sensitivity of Numerical Simulations. ERCIM News, ERCIM, 2021, Special theme: Pandemic Modelling and Simulation, 2021 (124). ⟨hal-03041624⟩
+
  * Dutfoy, Anne. "Estimation of the Gutenberg–Richter Earthquake Recurrence Parameters for Unequal Observation Periods and Imprecise Magnitudes." Pure and Applied Geophysics 177.10 (2020): 4597-4606. https://link.springer.com/article/10.1007/s00024-020-02551-8
 
 * Bertoa, M.F., Burgueño, L., Moreno, N. et al. Incorporating measurement uncertainty into OCL/UML primitive datatypes. Softw Syst Model 19, 1163–1189 (2020). https://doi.org/10.1007/s10270-019-00741-0
