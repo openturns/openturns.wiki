@@ -14,6 +14,8 @@ Some of these papers were found on the following sources:
 
  * Dutfoy, Anne. "Estimation of the Gutenberg–Richter Earthquake Recurrence Parameters for Unequal Observation Periods and Imprecise Magnitudes." Pure and Applied Geophysics 177.10 (2020): 4597-4606. https://link.springer.com/article/10.1007/s00024-020-02551-8
 
+* Bertoa, M.F., Burgueño, L., Moreno, N. et al. Incorporating measurement uncertainty into OCL/UML primitive datatypes. Softw Syst Model 19, 1163–1189 (2020). https://doi.org/10.1007/s10270-019-00741-0
+
 ## 2019
 
 * Kovačević V.C., Monchetti S., Betti M., Borri C. (2020) Metamodels in Computational Mechanics for Bayesian FEM Updating of Ancient High-Rise Masonry Structures. In: Carcaterra A., Paolone A., Graziani G. (eds) Proceedings of XXIV AIMETA Conference 2019. AIMETA 2019. Lecture Notes in Mechanical Engineering. Springer, Cham. https://doi.org/10.1007/978-3-030-41057-5_157
