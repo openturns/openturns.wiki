@@ -120,6 +120,8 @@ https://www.researchgate.net/publication/327884272_Une_surface_de_reponse_a_base
 https://hal.inria.fr/inria-00386719/
 
 * Dutka-Malen, I., Lebrun, R., Saassouh, B., & Sudret, B. (2009). Implementation of a polynomial chaos toolbox in openturns with test-case application. In Conference: Proc. 10th Int. Conf. Struct. Safety and Reliability (ICOSSAR’2009), Osaka, Japan.
+https://www.researchgate.net/profile/Bruno-Sudret/publication/281921809_Implementation_of_a_polynominal_chaos_toolbox_in_Open_TURNS/links/57b58d8a08ae19a365fc20de/Implementation-of-a-polynominal-chaos-toolbox-in-Open-TURNS.pdf
+
 
 ## 2007
 
