@@ -64,7 +64,7 @@ Juan Pablo Murcia, Pierre-Elouan Réthoré, Nikolay Dimitrov, Anand Natarajan, T
 
 * "The Journal of Open Source Software. BATMAN: Statistical analysis for expensive computer codes made easy." Pamphile T. Roy, Sophie Ricci, Romain Dupuis, Robin Campet, Jean-Christophe Jouhaud, Cyril Fournier. https://joss.theoj.org/papers/a1c4bddc33a1d8ab55fce1a3596196d8
 
-* "Comparison of Polynomial Chaos and Gaussian Process surrogates for uncertainty quantification and correlation estimation of spatially distributed open-channel." PT Roy, N El Moçayd, S Ricci, JC Jouhaud… - Research and Risk, 2018 - Springer
+* Roy, P.T., El Moçayd, N., Ricci, S. et al. Comparison of polynomial chaos and Gaussian process surrogates for uncertainty quantification and correlation estimation of spatially distributed open-channel steady flows. Stoch Environ Res Risk Assess 32, 1723–1741 (2018). https://doi.org/10.1007/s00477-017-1470-4
 
 * "In-situ structural evaluation during the fibre deposition process of composite manufacturing." F Heinecke, T Wille - CEAS Aeronautical Journal, 2018 - Springer. https://rd.springer.com/article/10.1007/s13272-018-0284-5
 
