@@ -16,6 +16,16 @@ Some of these papers were found on the following sources:
 
 * Bertoa, M.F., Burgueño, L., Moreno, N. et al. Incorporating measurement uncertainty into OCL/UML primitive datatypes. Softw Syst Model 19, 1163–1189 (2020). https://doi.org/10.1007/s10270-019-00741-0
 
+* Dubreuil, S., Bartoli, N., Gogu, C. et al. Towards an efficient global multidisciplinary design optimization algorithm. Struct Multidisc Optim 62, 1739–1765 (2020). https://doi.org/10.1007/s00158-020-02514-6
+
+* Veloz Parra W.J., Aoues Y., Lemosse D. (2020) Sensitivity Analysis of Load Application Methods for Shell Finite Element Models. In: Le Thi H., Le H., Pham Dinh T. (eds) Optimization of Complex Systems: Theory, Models, Algorithms and Applications. WCGO 2019. Advances in Intelligent Systems and Computing, vol 991. Springer, Cham. https://doi.org/10.1007/978-3-030-21803-4_99
+
+* Silva, E., Leite, A., Alves, V. et al. ExpRunA : a domain-specific approach for technology-oriented experiments. Softw Syst Model 19, 493–526 (2020). https://doi.org/10.1007/s10270-019-00749-6
+
+* El Hajj Chehade, F., Younes, R. Structural reliability software and calculation tools: a review. Innov. Infrastruct. Solut. 5, 29 (2020). https://doi.org/10.1007/s41062-020-0282-4
+
+* Cheng, K., Lu, Z., Ling, C. et al. Surrogate-assisted global sensitivity analysis: an overview. Struct Multidisc Optim 61, 1187–1213 (2020). https://doi.org/10.1007/s00158-019-02413-5
+
 ## 2019
 
 * Kovačević V.C., Monchetti S., Betti M., Borri C. (2020) Metamodels in Computational Mechanics for Bayesian FEM Updating of Ancient High-Rise Masonry Structures. In: Carcaterra A., Paolone A., Graziani G. (eds) Proceedings of XXIV AIMETA Conference 2019. AIMETA 2019. Lecture Notes in Mechanical Engineering. Springer, Cham. https://doi.org/10.1007/978-3-030-41057-5_157
