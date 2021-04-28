@@ -1,12 +1,15 @@
 # OpenTURNS events
 
 ## Upcoming events
+* [[User day #14 2021]]
+
+## Past events
+
+**2020**:
 * [[ITECH OpenTURNS Training September 2020]]
 * [[User day #13 2020]]
 * [[PRACE Training June 2020]]
 * [[OpenTURNS is at SIAM UQ 2020]]
-
-## Past events
 
 **2019**:
 * Uncecomp 2019
