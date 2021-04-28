@@ -7,7 +7,7 @@ Presentations will be made available at https://github.com/openturns/presentatio
 This year the user day is split into 2 online sessions:
 * session 1: Friday 11 june 9h30-12h30 CEST
 
-* session 2: Monday 21 june de 9h30-12h30 CEST
+* session 2: Monday 21 june 9h30-12h30 CEST
 
 Program session 1:
 * TBA
