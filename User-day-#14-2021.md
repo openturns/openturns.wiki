@@ -1,0 +1,17 @@
+Expect most presentations to be spoken in french, but at least the slides will be in english:
+
+https://teams.microsoft.com/l/meetup-join/19%3ameeting_YzAwZDUzNTYtMTY1Mi00NDI1LTg2NjQtNzE5ZGQyNWVmYTM4%40thread.v2/0?context=%7b%22Tid%22%3a%22e242425b-70fc-44dc-9ddf-c21e304e6c80%22%2c%22Oid%22%3a%225efb0673-cf7d-413d-8080-288612be4a9a%22%7d
+
+Presentations will be made available at https://github.com/openturns/presentation#openturns-presentations
+
+This year the user day is split into 2 online sessions:
+* session 1: Friday 11 june 9h30-12h30 CEST
+
+* session 2: Monday 21 june de 9h30-12h30 CEST
+
+Program session 1:
+* TBA
+ 
+Program session 2:
+* TBA
+ 
