@@ -21,6 +21,6 @@ Program session 2:
 - 9h30-10h: *Surrogate model of water temperature* M. Baudin, Fabien Souillé (EDF)
 - 10h-10h30: *Adaptive kriging based system reliability analysis applied to space variant problems*, Ch. Amrane (Univ. Clermont Auvergne)
 - 10h30-11h: *Social distancing: the sensitivity of numerical CFD simulations* , C. Henry (INRIA)
-- 11h-11h30: TBA
+- 11h-11h30: *Interfacing a Modelica modeling tool and Persalys with OpenTURNS for the analysis of a solar collector*, C-E. Gerrer (Phimeca)
 - 11h30-12h: TBA
  
