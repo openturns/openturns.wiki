@@ -16,14 +16,13 @@ Modules
 
 Installation
 ============
+- From an existing conda installation, refer to https://openturns.github.io/openturns/latest/install.html#conda::
+
+    conda install otrobopt
 
 - From pip (except osx)::
 
     pip install otmixmod
-
-- From an existing conda installation, refer to https://openturns.github.io/openturns/latest/install.html#conda::
-
-    conda install otrobopt
 
 - From `otconda <https://github.com/openturns/otconda>`_
 
