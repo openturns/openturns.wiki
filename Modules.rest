@@ -20,7 +20,7 @@ Installation
 
     conda install otrobopt
 
-- From pip (except osx)::
+- From pip (except osx, otagrum)::
 
     pip install otmixmod
 
