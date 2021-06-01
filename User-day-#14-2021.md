@@ -12,7 +12,7 @@ This year the user day is split into 2 online sessions:
 Program session 1:
 - 9h30-10h30: *HSIC dependence measures*, A. Marrel (CEA)
 - 10h30-11h: *Learning wall models for turbulent flow computations*, X. Garnaud, R. Lebrun (Airbus)
-- 11H-11H30: *otbenchmark: an open source python package for benchmarking and validating uncertainty quantification algorithms*, E. Fekhari (EDF)
+- 11H-11H30: *otbenchmark: an open source Python package for benchmarking and validating uncertainty quantification algorithms*, E. Fekhari (EDF)
 - 11h30-12h: *Probabilistic models for penstock integrity assessment*, Ph. Bryla (EDF), A. Dumas (PhiMECA), E. Ardillon (EDF), A. Dutfoy(EDF)
 - 12h-12h30: TBA
 
