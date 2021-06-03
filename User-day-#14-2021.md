@@ -21,7 +21,7 @@ Program session 2:
 - 9h30-10h: *New OpenTURNS features*, K. Delamotte (IMACS), J. Schueller (PhiMECA)
 - 10h-10h30: *Surrogate model of water temperature* M. Baudin, Fabien Souillé (EDF)
 - 10h30-11h: *Adaptive kriging based system reliability analysis applied to space variant problems*, Ch. Amrane (Univ. Clermont Auvergne)
-- 11h-11h30: *Social distancing: the sensitivity of numerical CFD simulations* , C. Henry (INRIA)
+- 11h-11h30: *Sensitivity analysis and uncertainty in CFD simulations of multiphase flow* , C. Henry (INRIA)
 - 11h30-12h: *Interfacing a Modelica modeling tool and Persalys with OpenTURNS for the analysis of a solar collector*, C-E. Gerrer (Phimeca)
 - 12h-12h30: C.Obando (Airbus)
 
