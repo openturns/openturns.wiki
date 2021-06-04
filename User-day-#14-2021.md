@@ -14,7 +14,6 @@ Program session 1:
 - 10h30-11h: *Learning wall models for turbulent flow computations*, X. Garnaud, R. Lebrun (Airbus)
 - 11H-11H30: *otbenchmark: an open source Python package for benchmarking and validating uncertainty quantification algorithms*, E. Fekhari (EDF)
 - 11h30-12h: *Probabilistic models for penstock integrity assessment*, Ph. Bryla (EDF), A. Dumas (PhiMECA), E. Ardillon (EDF), A. Dutfoy (EDF)
-- 12h-12h30: TBA
 
  
 Program session 2:
@@ -23,6 +22,6 @@ Program session 2:
 - 10h30-11h: *Adaptive kriging based system reliability analysis applied to space variant problems*, Ch. Amrane (Univ. Clermont Auvergne)
 - 11h-11h30: *Sensitivity analysis and uncertainty in CFD simulations of multiphase flow* , C. Henry (INRIA)
 - 11h30-12h: *Interfacing a Modelica modeling tool and Persalys with OpenTURNS for the analysis of a solar collector*, C-E. Gerrer (Phimeca)
-- 12h-12h30: C.Obando (Airbus)
+- 12h-12h30: *Decoding Neural Signatures in an Emergency Driving Situation using OpenTURNS *, C. Obando (Airbus)
 
  
