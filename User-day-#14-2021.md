@@ -10,7 +10,7 @@ This year the user day is split into 2 online sessions:
 * session 2: Monday 21 june 9h30-12h30 CEST
 
 Program session 1:
-- 9h30-10h30: *HSIC dependence measures*, A. Marrel (CEA)
+- 9h30-10h30: *Sensitivity analysis base on HSIC dependence measures*, A. Marrel (CEA)
 - 10h30-11h: *Learning wall models for turbulent flow computations*, X. Garnaud, R. Lebrun (Airbus)
 - 11H-11H30: *otbenchmark: an open source Python package for benchmarking and validating uncertainty quantification algorithms*, E. Fekhari (EDF)
 - 11h30-12h: *Probabilistic models for penstock integrity assessment*, Ph. Bryla (EDF), A. Dumas (PhiMECA), E. Ardillon (EDF), A. Dutfoy (EDF)
@@ -18,13 +18,13 @@ Program session 1:
  
 Program session 2:
 - 9h30-10h: *New OpenTURNS features*, K. Delamotte (IMACS), J. Schueller (PhiMECA)
-- 10h-10h30: *Surrogate model of water temperature* M. Baudin, Fabien Souillé (EDF)
+- 10h-10h30: *Surrogate model of water temperature*, M. Baudin, Fabien Souillé (EDF)
 - 10h30-11h: *Adaptive kriging based system reliability analysis applied to space variant problems*, Ch. Amrane (Univ. Clermont Auvergne)
 - 11h-11h30: *Sensitivity analysis and uncertainty in CFD simulations of multiphase flow*, C. Henry, A. Dupré, M. Bossy. Université Côte d'Azur, INRIA, CaliSto laboratory, Sophia-Antipolis, France (INRIA)
 - 11h30-12h: *Interfacing a Modelica modeling tool and Persalys with OpenTURNS for the analysis of a solar collector*, C-E. Gerrer (Phimeca)
 - 12h-12h30: *Decoding Neural Signatures in an Emergency Driving Situation using OpenTURNS*, C. Obando (Airbus)
 
-**HSIC dependence measures, A. Marrel (CEA)**
+**Sensitivity analysis base on HSIC dependence measures, A. Marrel (CEA)**
 In the framework of propagation of uncertainties in numerical simulation, global sensitivity analysis aims at studying the impact of the input uncertainties on the output of the model. For this, dependence measures based on reproducing kernel Hilbert spaces (namely Hilbert-Schmidt Independence Criterion denoted HSIC), are very efficient statistical tools. HSIC can be used via sensitivity indices for ranking purpose or via independence tests for screening and ranking purposes.
 This presentation will introduce the theoretical and statistical concepts around HSIC. Their practical use and interest in industrial applications will be described and illustrated. Some recent advanced R&D work will also be presented, to further extend their use and increase their robustness. Remaining challenges will be highlighted.
 Finally, a progress report on the implementation of HSIC in OT platform will be proposed.
