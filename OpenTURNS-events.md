@@ -1,9 +1,11 @@
 # OpenTURNS events
 
 ## Upcoming events
-* [[User day #14 2021]]
 
 ## Past events
+
+**2021**:
+* [[User day #14 2021]]
 
 **2020**:
 * [[ITECH OpenTURNS Training September 2020]]
