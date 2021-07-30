@@ -52,5 +52,7 @@ Installation
 
 Some of these modules are available on pip:
 
+```
     pip install otbenchmark
-    pip install othdrplot 
+    pip install othdrplot
+```
