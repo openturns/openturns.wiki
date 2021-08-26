@@ -46,6 +46,7 @@ Other modules
 - `otsklearn <https://github.com/openturns/otsklearn>`_: metamodels with the scikit-learn estimator API (fit/predict)
 - `otusecases <https://github.com/mbaudin47/otusecases>`_: use cases suitable for OpenTURNS (functions and datasets)
 - `otmarkov <https://github.com/mbaudin47/otmarkov>`_: simulates Markov chains (experimental)
+- `otsensitivity <https://github.com/tupui/otsensitivity/>`_ : sensitivity analysis with density based measures
 
 Installation
 ============
