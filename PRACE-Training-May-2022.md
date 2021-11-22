@@ -1,4 +1,4 @@
-# PRACE Training June 2021
+# PRACE Training June 2022
 
 The training material for the PRACE training on High Performance Computing in Uncertainty Quantification.
 
@@ -28,8 +28,8 @@ Si nécessaire, elle se déroule en langue anglaise.
 
 La prochaine session aura lieu :
 
-10-12 mai 2021, 9h30- 12h30 / 14h – 17h, Maison de la Simulation, France
+16-18 mai 2022, 9h30- 12h30 / 14h – 17h, Maison de la Simulation, France
 
 Le programme est disponible ici :
 
-https://github.com/mbaudin47/hpcuqtraining/blob/master/2021/Programme/ProgrammePRACE_HPC_Uncertainty_2021.odt
+https://github.com/mbaudin47/hpcuqtraining/blob/master/2021/Programme/ProgrammePRACE_HPC_Uncertainty_2020.odt
