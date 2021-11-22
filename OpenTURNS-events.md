@@ -4,8 +4,12 @@
 
 ## Past events
 
+**2022**:
+* [[PRACE Training May 2022]]
+
 **2021**:
 * [[User day #14 2021]]
+* [[PRACE Training June 2021]]
 
 **2020**:
 * [[ITECH OpenTURNS Training September 2020]]
