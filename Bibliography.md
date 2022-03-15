@@ -154,6 +154,10 @@ https://www.researchgate.net/publication/327884272_Une_surface_de_reponse_a_base
 
 * Dutfoy, A., and M. Baudin. "Open TURNS, logiciel Open source pour le traitement des incertitudes dans un contexte industriel." Congrès Lambda Mu 19 de Maîtrise des Risques et Sûreté de Fonctionnement, Dijon, 21-23 Octobre 2014 (2014). http://documents.irevues.inist.fr/bitstream/handle/2042/56164/lm19_com_6C-3_086_M_Baudin.pdf
 
+## 2013
+
+* Sensitivity analyses on the definition of wind driven natural ventilation potential. August 2013. Conference: IBPSA. Xavier Faure, François Demouge. [PDF](https://www.aivc.org/sites/default/files/p_1021.pdf)
+
 ## 2009
 
 * Dutfoy, A., Dutka-Malen, I., Pasanisi, A., Lebrun, R., Mangeant, F., Gupta, J. S., Pendola, M., Yalamas, T. (2009). OpenTURNS, an Open Source initiative to Treat Uncertainties, Risks' N Statistics in a structured industrial approach. In 41èmes Journées de Statistique, SFdS, Bordeaux.
