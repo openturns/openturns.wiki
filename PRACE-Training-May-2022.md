@@ -1,6 +1,6 @@
-# PRACE Training June 2022
+# PRACE Training May 2022
 
-This is the announce of the PRACE training on High Performance Computing in Uncertainty Quantification.
+This is the announce of the PRACE training for 2022 on High Performance Computing in Uncertainty Quantification.
 
 Contacts
  - EDF : Anne Dutfoy (anne.dutfoy@edf.fr), Michaël Baudin (michael.baudin@edf.fr), Ovidiu Mircescu (ovidiu.mircescu@edf.fr)
