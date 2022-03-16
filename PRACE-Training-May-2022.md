@@ -28,7 +28,7 @@ Si nécessaire, elle se déroule en langue anglaise.
 
 La prochaine session aura lieu :
 
-9, 16, et 23 mai 2022, 9h30- 12h30 / 14h – 17h, Maison de la Simulation, France
+9, 16, et 23 mai 2022, 9h30- 12h30 / 14h – 17h, en ligne, France
 
 Le programme est disponible ici :
 
