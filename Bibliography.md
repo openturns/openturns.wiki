@@ -1,6 +1,6 @@
 # Papers mentioning OpenTURNS
 
-In this page, we present a list of research papers which mentions the use of the OpenTURNS library.
+In this page, we present a list of research and engineering papers which mentions the use of the OpenTURNS library.
 
 Some of these papers were found on the following sources:
 * https://scholar.google.fr/scholar?hl=fr&as_sdt=0%2C5&q=openturns&btnG=
