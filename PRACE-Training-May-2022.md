@@ -3,7 +3,7 @@
 This is the announce of the PRACE training for 2022 on High Performance Computing in Uncertainty Quantification.
 
 Contacts
- - EDF : Anne Dutfoy (anne.dutfoy@edf.fr), Michaël Baudin (michael.baudin@edf.fr), Ovidiu Mircescu (ovidiu.mircescu@edf.fr)
+ - EDF : Anne Dutfoy (anne.dutfoy@edf.fr), Julien Pelamatti (julien.pelamatti@edf.fr), Ovidiu Mircescu (ovidiu.mircescu@edf.fr)
  - Phiméca Engineering : Gaëtan Blondet (blondet@phimeca.com)
  - IMACS : Kieran Delamotte (delamotte@imacs.polytechnique.fr)
  - CEA : Jean-Baptiste Blanchard (jean-baptiste.blanchard@cea.fr), Fabrice Gaudier (fabrice.gaudier@cea.fr)
