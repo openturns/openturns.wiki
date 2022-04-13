@@ -2,10 +2,11 @@
 
 ## Upcoming events
 
-## Past events
-
 **2022**:
 * [[PRACE Training May 2022]]
+* [User day 2022](https://openturns.discourse.group/t/journee-utilisateurs-openturns/201)
+
+## Past events
 
 **2021**:
 * [[User day #14 2021]]
