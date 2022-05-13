@@ -1,0 +1,1 @@
+https://openturns.discourse.group/t/journee-utilisateurs-openturns/201
