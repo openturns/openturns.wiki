@@ -4,7 +4,8 @@
 
 **2022**:
 * [[PRACE Training May 2022]]
-* [User day 2022](https://openturns.discourse.group/t/journee-utilisateurs-openturns/201)
+* [[User day #15 2022]]
+
 
 ## Past events
 
