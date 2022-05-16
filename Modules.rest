@@ -44,6 +44,7 @@ Other modules
 - `othdrplot <https://github.com/mbaudin47/othdrplot>`_: high density region algorithm for functional outlier detection
 - `otsurrogate <https://github.com/mbaudin47/otsurrogate>`_: surrogate metamodels
 - `otsklearn <https://github.com/openturns/otsklearn>`_: metamodels with the scikit-learn estimator API (fit/predict)
+- `ottensap <https://github.com/openturns/ottensap>`_: reuse tensor metamodels from tensap as ot.Function
 - `otusecases <https://github.com/mbaudin47/otusecases>`_: use cases suitable for OpenTURNS (functions and datasets)
 - `otmarkov <https://github.com/mbaudin47/otmarkov>`_: simulates Markov chains (experimental)
 - `otsensitivity <https://github.com/tupui/otsensitivity/>`_ : sensitivity analysis with density based measures
@@ -54,7 +55,7 @@ Other modules
 Installation
 ============
 
-Some of these modules are available on pip:
+Some of these modules are available on pypi:
 
 ```
     pip install otbenchmark
