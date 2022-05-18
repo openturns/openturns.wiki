@@ -3,7 +3,7 @@ This year the user day is **Friday 10 june 9h30-17h00 CEST at EDF Lab Saclay**
 The slides will be in english and we will speak english if necessary.
 
 Here is the TEAMS link if you are unable to travel: 
-https://teams.microsoft.com/l/meetup-join/19%3ameeting_NzE2MWFkYzUtZTY4OS00YTRlLTllZjYtZDdhNGU3YWY0YmQ1%40thread.v2/0?context=%7b%22Tid%22%3a%22e242425b-70fc-44dc-9ddf-c21e304e6c80%22%2c%22Oid%22%3a%225efb0673-cf7d-413d-8080-288612be4a9a%22%7d
+https://teams.microsoft.com/l/meetup-join/19%3ameeting_NGVkZjU5OTQtYWM3Yy00YzlkLTllOGUtZTYzYzJlZmY2ZWI3%40thread.v2/0?context=%7b%22Tid%22%3a%22e242425b-70fc-44dc-9ddf-c21e304e6c80%22%2c%22Oid%22%3a%225efb0673-cf7d-413d-8080-288612be4a9a%22%7d
 
 Here is the Discourse announce: 
 https://openturns.discourse.group/t/journee-utilisateurs-openturns/201
