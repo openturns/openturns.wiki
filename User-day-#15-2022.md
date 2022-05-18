@@ -1,34 +1,41 @@
 https://openturns.discourse.group/t/journee-utilisateurs-openturns/201
 
-The slides will be in english:
-
-https://teams.microsoft.com/l/meetup-join/19%3ameeting_NzE2MWFkYzUtZTY4OS00YTRlLTllZjYtZDdhNGU3YWY0YmQ1%40thread.v2/0?context=%7b%22Tid%22%3a%22e242425b-70fc-44dc-9ddf-c21e304e6c80%22%2c%22Oid%22%3a%225efb0673-cf7d-413d-8080-288612be4a9a%22%7d
-
-Presentations will be made available at https://github.com/openturns/presentation#openturns-presentations
-
 This year the user day is **Friday 10 june 9h30-17h00 CEST at EDF Lab Saclay**
 
-Program:
+The slides will be in english and we will speak english if necessary.
+
+Here is the TEAMS link if you are unable to travel: 
+https://teams.microsoft.com/l/meetup-join/19%3ameeting_NzE2MWFkYzUtZTY4OS00YTRlLTllZjYtZDdhNGU3YWY0YmQ1%40thread.v2/0?context=%7b%22Tid%22%3a%22e242425b-70fc-44dc-9ddf-c21e304e6c80%22%2c%22Oid%22%3a%225efb0673-cf7d-413d-8080-288612be4a9a%22%7d
+
+**Program**:
 
 8h30-9h30: Breakfast
 
 - 9h30-10h: *Introduction*, L. Cambier (Scientific Director ONERA)
-- 10h-10h30: *New features in OpenTURNS*, J. Schueller (PhiMECA), R. Lebrun (Airbus)
-- 10H30-11H: *New features in Persalys*, M. Baudin (EDF)
+- 10h-11h: 
+   - *New features in OpenTURNS*, J. Schueller (PhiMECA), R. Lebrun (Airbus)
+   - *New features in Persalys*, M. Baudin (EDF)
 - 11h-12h: *Point process-based approaches for robust reliability analysis of systems modeled by expensive simulators*, G. Perrin (G. Eiffel University)
 
 12h-13h30: Lunch
 
-- 13h30 - 14h: *Surrogate models and sensitivity analysis for simulation of electron guns of high-frequency & high-power amplification devices*, F. Molenda (Thales)
-- 14h - 14h30: *Copula-based iterative approximate Bayesian calibration for urban building energy modeling and impact of time resolution*, X. Faure and O. Pasichnyi (KTH Institute of Techology Department of Sustainable Development Environmental Science and Engineering),  R. Lebrun (Airbus)
-- 14h30 - 15h: *Sensitivity studies OD-1D of thermo aeraulic models of industrial premises, assistance in the identification of influential phenomena and preparation of experimental protocols for the Zephyr test platform*, P. Borel (EDF)
-- 15h - 15h30: *Méthodologie de calcul de réponse de site 1d avec prise en compte de la variabilité du sol*, J. Berger (EDF)
+- 13h30 - 15h45: 
+   - *Surrogate models and sensitivity analysis for simulation of electron guns of high-frequency & high-power amplification devices*, F. Molenda (Thales)
+   - *Copula-based iterative approximate Bayesian calibration for urban building energy modeling and impact of time resolution*, X. Faure and O. Pasichnyi (KTH Institute of Techology Department of Sustainable Development Environmental Science and Engineering),  R. Lebrun (Airbus)
+   - *Sensitivity studies OD-1D of thermo aeraulic models of industrial premises, assistance in the identification of influential phenomena and preparation of experimental protocols for the Zephyr test platform*, P. Borel (EDF)
+   - *to be defined*, S. Levebvre (ONERA)
+   - "Variance based sensitivity analysis for functional inputs - Application to pilots' actions*, C. Obando (Airbus), J. Schueller (PhiMECA)
 
-15h30 - 16h: Gourmet break
+15h45 - 16h15: Gourmet break
 
-- 16h - 16h30: *Sensitivity indices fo functional data*, C. Obando (Airbus), J. Schueller (PhiMECA)
-- 16h30 - 17h : to be defined
+- 16h15 - 17h: Studies OpenTURNS inside (2/2)
+   - *1D site effects including spatial variability of soil properties*, V. Alves-Fernandes (EDF), J. Berger (EDF)
+   - *to be defined*, M. Laserre
 
+
+Presentations will be made available at https://github.com/openturns/presentation#openturns-presentations
+
+**Abstracts**
 **Point process-based approaches for robust reliability analysis of systems modeled by expensive simulators**, G. Perrin (Université G. Eiffel)
 
 This presentation will focus on the guarantee by simulation of the correct functioning of complex systems using expensive simulators. 
