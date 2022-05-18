@@ -7,6 +7,7 @@ https://teams.microsoft.com/l/meetup-join/19%3ameeting_NzE2MWFkYzUtZTY4OS00YTRlL
 
 Here is the Discourse announce: 
 https://openturns.discourse.group/t/journee-utilisateurs-openturns/201
+
 **Program**:
 
 8h30-9h30: Breakfast
