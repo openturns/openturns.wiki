@@ -19,7 +19,7 @@ https://teams.microsoft.com/l/meetup-join/19%3ameeting_NzE2MWFkYzUtZTY4OS00YTRlL
 
 12h-13h30: Lunch
 
-- 13h30 - 15h45: 
+- 13h30 - 15h45: Studies OpenTURNS inside (1/2)
    - *Surrogate models and sensitivity analysis for simulation of electron guns of high-frequency & high-power amplification devices*, F. Molenda (Thales)
    - *Copula-based iterative approximate Bayesian calibration for urban building energy modeling and impact of time resolution*, X. Faure and O. Pasichnyi (KTH Institute of Techology Department of Sustainable Development Environmental Science and Engineering),  R. Lebrun (Airbus)
    - *Sensitivity studies OD-1D of thermo aeraulic models of industrial premises, assistance in the identification of influential phenomena and preparation of experimental protocols for the Zephyr test platform*, P. Borel (EDF)
