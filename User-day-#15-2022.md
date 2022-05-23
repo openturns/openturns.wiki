@@ -23,20 +23,21 @@ https://openturns.discourse.group/t/journee-utilisateurs-openturns/201
 - 13h30 - 15h45: Studies OpenTURNS inside (1/2)
    - *Surrogate models and sensitivity analysis for simulation of electron guns of high-frequency & high-power amplification devices*, F. Molenda (Thales)
    - *Copula-based iterative approximate Bayesian calibration for urban building energy modeling and impact of time resolution*, X. Faure and O. Pasichnyi (KTH Institute of Techology Department of Sustainable Development Environmental Science and Engineering),  R. Lebrun (Airbus)
-   - *Sensitivity studies OD-1D of thermo aeraulic models of industrial premises, assistance in the identification of influential phenomena and preparation of experimental protocols for the Zephyr test platform*, P. Borel (EDF)
-   - *to be defined*, S. Levebvre (ONERA)
-   - "Variance based sensitivity analysis for functional inputs - Application to pilots' actions*, C. Obando (Airbus), J. Schueller (PhiMECA)
+   - *Sensitivity studies OD-1D/3D of thermo aeraulic models of industrial premises, assistance in the identification of influential phenomena and preparation of experimental protocols for the Zephyr test platform*, P. Borel (EDF)
+   - *Correction of surface reflectance retrieval in the tree shadow by machine learning*, S. Ollivier,  S. Lefebvre (ONERA)
+   - *Variance based sensitivity analysis for functional inputs - Application to pilots' actions*, C. Obando (Airbus), J. Schueller (PhiMECA)
 
 15h45 - 16h15: Gourmet break
 
 - 16h15 - 17h: Studies OpenTURNS inside (2/2)
    - *1D site effects including spatial variability of soil properties*, V. Alves-Fernandes (EDF), J. Berger (EDF)
-   - *to be defined*, M. Laserre
+   - *to be defined*, M. Lasserre
 
 
 Presentations will be made available at https://github.com/openturns/presentation#openturns-presentations
 
-**Abstracts**
+**Abstracts**:
+
 **Point process-based approaches for robust reliability analysis of systems modeled by expensive simulators**, G. Perrin (Université G. Eiffel)
 
 This presentation will focus on the guarantee by simulation of the correct functioning of complex systems using expensive simulators. 
@@ -63,3 +64,7 @@ Newly we are wondering how simulation results are sensitive to manufacturing tol
 For this purpose we used OpenTurns and Persalys to generate designs of experiments, build surrogate models (kriging and polynomial chaos) and compute Sobol global sensitivity indices.
 These were applied for a specific electron gun simulations. Some our results will be displayed. 
 
+**Correction of surface reflectance retrieval in the tree shadow by machine learning** S. Ollivier,  S. Lefebvre (ONERA)
+
+In urban environment, many remote sensing applications such as classification of impermeable surfaces and vegetation and their physical characterization require very good accuracy in surface reflectance retrieval, both for illuminated and shadowed areas. 3D atmospheric correction models can handle opaque shadows but fail for semi-transparent shadows such as tree ones, because they do not take into account the contribution of the transmitted irradiance through the tree crown and the structural traits of the tree.
+From simulations performed with a 3D radiative transfer code, DART, on different tree structural parameters and environmental conditions, we suggest to build a Gaussian process metamodel to predict a correction factor that accounts for both spectral and spatial variability of the surface reflectance. For this purpose, we have performed a sensitivity analysis to identify the most significant input variables.
