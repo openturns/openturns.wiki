@@ -31,7 +31,7 @@ https://openturns.discourse.group/t/journee-utilisateurs-openturns/201
 
 - 16h15 - 17h: Studies OpenTURNS inside (2/2)
    - *1D site effects including spatial variability of soil properties*, V. Alves-Fernandes (EDF), J. Berger (EDF)
-   - *to be defined*, M. Lasserre
+   - *The plugin otagrum: learning non-parametric Copula Bayesian Networks*, M. Lasserre
 
 
 Presentations will be made available at https://github.com/openturns/presentation#openturns-presentations
@@ -64,7 +64,13 @@ Newly we are wondering how simulation results are sensitive to manufacturing tol
 For this purpose we used OpenTurns and Persalys to generate designs of experiments, build surrogate models (kriging and polynomial chaos) and compute Sobol global sensitivity indices.
 These were applied for a specific electron gun simulations. Some our results will be displayed. 
 
-**Correction of surface reflectance retrieval in the tree shadow by machine learning** S. Ollivier,  S. Lefebvre (ONERA)
+**Correction of surface reflectance retrieval in the tree shadow by machine learning**, S. Ollivier,  S. Lefebvre (ONERA)
 
 In urban environment, many remote sensing applications such as classification of impermeable surfaces and vegetation and their physical characterization require very good accuracy in surface reflectance retrieval, both for illuminated and shadowed areas. 3D atmospheric correction models can handle opaque shadows but fail for semi-transparent shadows such as tree ones, because they do not take into account the contribution of the transmitted irradiance through the tree crown and the structural traits of the tree.
 From simulations performed with a 3D radiative transfer code, DART, on different tree structural parameters and environmental conditions, we suggest to build a Gaussian process metamodel to predict a correction factor that accounts for both spectral and spatial variability of the surface reflectance. For this purpose, we have performed a sensitivity analysis to identify the most significant input variables.
+
+**The plugin otagrum: learning non-parametric Copula Bayesian Networks**, M. Lasserre
+
+In the context of learning Bayesian networks with continuous data, the solution that is most often used is to learn a discrete model from the discretized data. As such, the obtained model does not allow to sample new continuous values to be able, for example, to make approximate inferences via Monte-Carlo Markov Chains. To do so, continuous parametric models can be used but at the cost of the model expressivity. On the other side, continuous non-parametric models are difficult to learn for high-dimensional problems and can lead to computationally expensive and time-consuming calculations.
+Copula Bayesian Networks (CBNs) leverage both Bayesian networks (BNs) and copula theory to compactly represent continuous distributions as a set of local low dimensional copula functions, allowing to use non-parametric models such as the empirical Bernstein Copula (EBC).
+After a short introduction to copula theory and CBNs, we will present the OTaGrUM plugin that allows to learn CBN using the libraries OpenTURNS and aGrUM.
