@@ -4,3 +4,4 @@ Welcome to the OpenTURNS wiki!
 * [[Modules]]
 * [[Technical Committees]]
 * [[Bibliography]]
+* [[A template of User's Day talk]]
