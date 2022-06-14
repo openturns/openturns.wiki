@@ -36,6 +36,9 @@ If the input variables have a dependency, the copula should be presented. Presen
 ## Results
 
 The results should be introduced for an audience who does not necessarily have a knowledge in the physical field. The management of uncertainty should be detailed a little further that usual, given that this is the topic of the User's Day. 
+- Number of model evaluations?
+- Validation of metamodel?
+- Validation of input distribution?
 
 ## Conclusions
 
