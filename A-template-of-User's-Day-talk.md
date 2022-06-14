@@ -8,7 +8,11 @@ Introduce briefly the engineering application and its goals.
 
 ## Physical model or data
 
-Introduce the physical model or the data at hand:
+Introduce the physical model or the data at hand. 
+- What computer code ?
+- Source of the data : measures, etc.
+
+## Description of the uncertainty quantification study
 - Input variables : number of variables, description of the physical meaning.
 - Output variable of interest : number of variables, description of the physical meaning.
 - Computer cost of evaluation : in seconds, hours, days, months. Is parallel computing required ? What number of cores ? CPU or GPU ?
@@ -27,8 +31,13 @@ Usually, the description of the input variables is provided as a table.
 
 If the input variables have a dependency, the copula should be presented. Presenting the tools in terms of the ABC method is not required, but highly recommended if the steps are appropriate. 
 
-![[https://github.com/mbaudin47/otsupgalilee-eleve/blob/master/0-Deroulement/MethodologieIncertitude-EN_arial.png]]
+[[https://github.com/mbaudin47/otsupgalilee-eleve/blob/master/0-Deroulement/MethodologieIncertitude-EN_arial.png]]
 
 ## Results
 
-The results should be introduced for 
+The results should be introduced for an audience who does not necessarily have a knowledge in the physical field. The management of uncertainty should be detailed a little further that usual, given that this is the topic of the User's Day. 
+
+## Conclusions
+
+The OpenTURNS classes which have been used may be presented, with their strengths and weaknesses.
+
