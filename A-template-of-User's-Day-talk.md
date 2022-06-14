@@ -35,7 +35,10 @@ Usually, the description of the input variables is provided as a table.
 
 | Variable | Description | Distribution | Parameters |
 |---|---|---|---|
-| X1 | TODO | TODO | TODO |
+| E | Young's modulus        | Uniform | a=1, b=3 (MPa) |
+| F | The force applied      | Normal  | mu=2, sigma=3 |
+| L | The length of the beam | Normal  | mu=2.5, sigma=2.6 |
+| I | Moment of intertia     | Beta    | alpha=2.5, beta=3 |
 
 If the input variables have a dependency, the copula should be presented. Presenting the tools in terms of the ABC method is not required, but highly recommended if the steps are appropriate. 
 
