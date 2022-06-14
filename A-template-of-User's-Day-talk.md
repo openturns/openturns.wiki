@@ -1,6 +1,14 @@
 # A template of OpenTURNS User's Day talk
 
-In this page, we suggest a template of table of contents for a talk at OpenTURNS's User's Day.
+In this page, we suggest a template of table of contents for a talk at OpenTURNS's User's Day. This template is illustrated in:
+
+## An "good" example
+
+_"Construction de courbes numériques POD. Application en qualification de procédés CND."_ Anne Dutfoy & Loïc Le Gratiet & Bertrand Iooss. Journées Utilisateurs OpenTurns. 12 juin 2015.
+
+This talk is available at:
+
+https://raw.githubusercontent.com/openturns/presentation/master/userday2015/OT2015_LeGratiet.pdf
 
 ## Introduction
 
@@ -43,4 +51,3 @@ The results should be introduced for an audience who does not necessarily have a
 ## Conclusions
 
 The OpenTURNS classes which have been used may be presented, with their strengths and weaknesses.
-
