@@ -19,6 +19,7 @@ Introduce briefly the engineering application and its goals.
 Introduce the physical model or the data at hand. 
 - What computer code ?
 - Source of the data : measures, etc.
+- Accuracy of the code / measures?
 
 ## Description of the uncertainty quantification study
 - Input variables : number of variables, description of the physical meaning.
