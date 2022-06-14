@@ -39,7 +39,7 @@ Usually, the description of the input variables is provided as a table.
 
 If the input variables have a dependency, the copula should be presented. Presenting the tools in terms of the ABC method is not required, but highly recommended if the steps are appropriate. 
 
-[[https://github.com/mbaudin47/otsupgalilee-eleve/blob/master/0-Deroulement/MethodologieIncertitude-EN_arial.png]]
+![image](https://user-images.githubusercontent.com/31351465/173582431-2b7ba73d-e8c2-4a26-96dd-1c8d8c8f0de0.png)
 
 ## Results
 
