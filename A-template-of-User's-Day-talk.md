@@ -2,7 +2,7 @@
 
 In this page, we suggest a template of table of contents for a talk at OpenTURNS's User's Day. This template is illustrated in:
 
-## An "good" example
+## A "good" example
 
 _"Construction de courbes numériques POD. Application en qualification de procédés CND."_ Anne Dutfoy & Loïc Le Gratiet & Bertrand Iooss. Journées Utilisateurs OpenTurns. 12 juin 2015.
 
