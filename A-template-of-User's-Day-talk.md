@@ -11,4 +11,24 @@ Introduce briefly the engineering application and its goals.
 Introduce the physical model or the data at hand:
 - Input variables : number of variables, description of the physical meaning.
 - Output variable of interest : number of variables, description of the physical meaning.
-- Computer cost of evaluation : in seconds, hours, days, months, 
+- Computer cost of evaluation : in seconds, hours, days, months. Is parallel computing required ? What number of cores ? CPU or GPU ?
+- Quantity of interest : 
+  - Step A : description of the study
+  - Step B : inference of the input distribution, dependency (copula ?)
+  - Step C : central dispersion, probability of exceeding a threshold, metamodel, 
+  - Step C' : sensitivity analysis, calibration, inversion, 
+  - robust optimization, etc.
+
+Usually, the description of the input variables is provided as a table.
+
+| Variable | Description | Distribution | Parameters |
+|---|---|---|---|
+| X1 | TODO | TODO | TODO |
+
+If the input variables have a dependency, the copula should be presented. Presenting the tools in terms of the ABC method is not required, but highly recommended if the steps are appropriate. 
+
+![[https://github.com/mbaudin47/otsupgalilee-eleve/blob/master/0-Deroulement/MethodologieIncertitude-EN_arial.png]]
+
+## Results
+
+The results should be introduced for 
