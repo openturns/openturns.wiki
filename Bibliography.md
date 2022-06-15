@@ -43,7 +43,7 @@ Some of these papers were found on the following sources:
 
 ## 2018
 
-* S. Girard, T. Yalamas, M. Baudin. (2018). Statistical learning and 0D/1D modelling: application to battery ageing. October 2018. Lambda mu 21 Conference (Reims), France. https://www.researchgate.net/publication/328940243_Statistical_learning_and_0D1D_modelling_application_to_battery_ageing
+* S. Girard, T. Yalamas, M. Baudin. (2018). Statistical learning and 0D/1D modelling: application to battery ageing. October 2018. Lambda Mu 21 Conference (Reims), France. https://www.researchgate.net/publication/328940243_Statistical_learning_and_0D1D_modelling_application_to_battery_ageing
 * "A comparison of methods for uncertainty and sensitivity analysis applied to the energy performance of new commercial buildings." Energy and Buildings, Volume 166, 1 May 2018, Pages 489-504. Lisa Rivalin, Pascal Stabat, Dominique Marchio, Marcello Caciolo, Frédéric Hopquin
 * "Uncertainty propagation through an aeroelastic wind turbine model using polynomial surrogates." Renewable Energy, Volume 119, April 2018, Pages 910-922. Juan Pablo Murcia, Pierre-Elouan Réthoré, Nikolay Dimitrov, Anand Natarajan, Taeseong Kim.
 * "Probabilistic stability analysis of an earth dam by Stochastic Finite Element Method based on field data." Computers and Geotechnics, Volume 101, September 2018, Pages 34-47. A. Mouyeaux, C. Carvajal, P. Bressolette, L. Peyras, C. Bacconnet
