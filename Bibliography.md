@@ -97,7 +97,7 @@ https://www.e3s-conferences.org/articles/e3sconf/abs/2016/02/e3sconf_flood2016_0
 * "Statistical identication of geometric parameters for high speed train catenary". Olivier VO VAN, Etienne BALMES, Jean-Pierre MASSAT. International Conference on Noise and Vibration. Engineering, Belgium, 2014-09-15 - Proceedings ISMA - 2014. [PDF](http://sam.ensam.eu/bitstream/handle/10985/8596/PIMM_ISMA_2014_Balmes_oscar.pdf)
 * Une surface de réponse à base de polynômes de chaos pour l'analyse des incertitudes à l'échelle du bâtiment. May 2014. Conference: IBPSA France 2014At: Arras. Rania Merheb, Rania Merheb, Laurent Mora, Laurent Mora, Elena Palomo. 
 [PDF](https://www.researchgate.net/publication/327884272_Une_surface_de_reponse_a_base_de_polynomes_de_chaos_pour_l%27analyse_des_incertitudes_a_l%27echelle_du_batiment)
-* Dutfoy, A., and M. Baudin. "Open TURNS, logiciel Open source pour le traitement des incertitudes dans un contexte industriel." Congrès Lambda Mu 19 de Maîtrise des Risques et Sûreté de Fonctionnement, Dijon, 21-23 Octobre 2014 (2014). [PDF](http://documents.irevues.inist.fr/bitstream/handle/2042/56164/lm19_com_6C-3_086_M_Baudin.pdf)
+* Dutfoy, A., and M. Baudin. "OpenTURNS, logiciel Open source pour le traitement des incertitudes dans un contexte industriel." Congrès Lambda Mu 19 de Maîtrise des Risques et Sûreté de Fonctionnement, Dijon, 21-23 Octobre 2014 (2014). [PDF](http://documents.irevues.inist.fr/bitstream/handle/2042/56164/lm19_com_6C-3_086_M_Baudin.pdf)
 
 ## 2013
 
@@ -112,5 +112,5 @@ https://www.e3s-conferences.org/articles/e3sconf/abs/2016/02/e3sconf_flood2016_0
 
 ## 2007
 
-* Andrianov, G., Burriel, S., Cambier, S., Dutfoy, A., Dutka-Malen, I., De Rocquigny, E., Sudret B., Benjamin, P., Lebrun, R., Mangeant, F., Pendola, M. (2007). Open TURNS, an open source initiative to Treat Uncertainties, Risks’ N Statistics in a structured industrial approach. In Proceedings of the ESREL’2007 Safety and Reliability Conference, Stavenger: Norway.
+* Andrianov, G., Burriel, S., Cambier, S., Dutfoy, A., Dutka-Malen, I., De Rocquigny, E., Sudret B., Benjamin, P., Lebrun, R., Mangeant, F., Pendola, M. (2007). OpenTURNS, an open source initiative to Treat Uncertainties, Risks’ N Statistics in a structured industrial approach. In Proceedings of the ESREL’2007 Safety and Reliability Conference, Stavenger: Norway.
 [PDF](https://www.researchgate.net/profile/Bruno-Sudret/publication/260145062_Open_TURNS_an_open_source_initiative_to_Treat_Uncertainties_Risks%27N_Statistics_in_a_structured_industrial_approach/links/5761008708ae244d0370d7c8/Open-TURNS-an-open-source-initiative-to-Treat-Uncertainties-RisksN-Statistics-in-a-structured-industrial-approach.pdf)
