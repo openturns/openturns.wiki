@@ -63,7 +63,7 @@ Some of these papers were found on the following sources:
 * "Algorithms for Uncertainty Quantification." Tobias Neckel. Lehrstuhl Informatik V. Summer Semester 2017
 * "Uncertainty quantification for Energy Savings Performance Contracting: Application to an office building". Energy and Buildings, Volume 152, 1 October 2017, Pages 61-72. Ghjuvan Antone Faggianelli, Laurent Mora, Rania Merheb
 * "The graphical user interface of OpenTURNS, a UQ software in simulation." Michaël Baudin, Anne Dutfoy, Anthony Geay, Anne-Laure Popelin, Aurélie Ladier, Julien Schueller, Thierry Yalamas (2017). UNCECOMP 2017 - Proceedings of the 2nd International Conference on Uncertainty Quantification in Computational Sciences and Engineering. 2017-January, pp. 238-257 
-* "OpenTURNS: An industrial software for uncertainty quantification in simulation". Baudin, M., Dutfoy, A., Looss, B., Popelin, A.-L. 2017. Handbook of Uncertainty Quantification. pp. 2001-2038
+* "OpenTURNS: An industrial software for uncertainty quantification in simulation". Baudin, M., Dutfoy, A., Looss, B., Popelin, A.-L. 2017. Handbook of Uncertainty Quantification. pp. 2001-2038. In: Ghanem R., Higdon D., Owhadi H. (eds) Handbook of Uncertainty Quantification. Springer, Cham. https://doi.org/10.1007/978-3-319-12385-1_64
 * "The OpenTURNS uncertainty quantification Python module." M. Baudin, J.Schueller. EuroSciPy 2017. [HTML](https://www.euroscipy.org/2017/descriptions/19782.html)
 
 ## 2016
