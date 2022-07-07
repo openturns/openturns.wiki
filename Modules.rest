@@ -67,3 +67,7 @@ Some of these modules are available on pypi:
 A tutorial to create a Python package with OpenTURNS Python modules is provided at:
 
 `otquickmodule <https://github.com/efekhari27/otquickmodule>`_ : Easy Python Packaging (7 steps to publish on PyPI).
+
+A tutorial to create a Python module is provided at:
+
+https://github.com/sofianehaddad/ottemplatepython
