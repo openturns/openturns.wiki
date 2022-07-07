@@ -52,7 +52,7 @@ Other modules
 - `shapley-effects <https://gitlab.com/CEMRACS17/shapley-effects/>`_ : compute Shapley effects (obsolete)
 - `batman <https://gitlab.com/cerfacs/batman>`_ : Statistical analysis for expensive computer codes made easy.
 - `otak <https://github.com/m-balesdent/otak>`_ : Active learning Kriging methods for reliability analysis.
-- `otsmt <https://m-balesdent.github.io/otsmt/master/index.html>`_ : Surrogate models from SMT into OpenTURNS PythonFunctions.
+- `otsmt <https://github.com/m-balesdent/otsmt>`_ : Surrogate models from SMT into OpenTURNS PythonFunctions.
 
 Installation
 ============
