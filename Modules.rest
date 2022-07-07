@@ -48,7 +48,8 @@ Other modules
 - `otusecases <https://github.com/mbaudin47/otusecases>`_: use cases suitable for OpenTURNS (functions and datasets)
 - `otmarkov <https://github.com/mbaudin47/otmarkov>`_: simulates Markov chains (experimental)
 - `otsensitivity <https://github.com/tupui/otsensitivity/>`_ : sensitivity analysis with density based measures
-- `shapley-effects <https://gitlab.com/CEMRACS17/shapley-effects/>`_ : compute Shapley effects
+- `otsensitivity <https://github.com/josephmure/otshapley/>`_ : compute Shapley effects
+- `shapley-effects <https://gitlab.com/CEMRACS17/shapley-effects/>`_ : compute Shapley effects (obsolete)
 - `batman <https://gitlab.com/cerfacs/batman>`_ : Statistical analysis for expensive computer codes made easy.
 - `otak <https://github.com/m-balesdent/otak>`_ : Active learning Kriging methods for reliability analysis.
 - `otsmt <https://m-balesdent.github.io/otsmt/master/index.html>`_ : Surrogate models from SMT into OpenTURNS PythonFunctions.
@@ -62,3 +63,7 @@ Some of these modules are available on pypi:
     pip install otbenchmark
     pip install othdrplot
 ```
+
+A tutorial to create a Python package with OpenTURNS Python modules is provided at:
+
+`otquickmodule <https://github.com/efekhari27/otquickmodule>`_ : Easy Python Packaging (7 steps to publish on PyPI).
