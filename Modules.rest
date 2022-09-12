@@ -15,7 +15,7 @@ Modules
 - `otwrapy <http://openturns.github.io/otwrapy/master/>`_ : Python wrapper tools
 
 Installation
-============
+------------
 - From an existing conda installation, refer to https://openturns.github.io/openturns/latest/install.html#conda::
 
     conda install otrobopt
@@ -39,7 +39,7 @@ Installation
     make install
 
 Other modules
--------------
+=============
 - `otbenchmark <https://github.com/mbaudin47/otbenchmark>`_ : benchmark problems for reliability and sensitivity analysis
 - `othdrplot <https://github.com/mbaudin47/othdrplot>`_: high density region algorithm for functional outlier detection
 - `otsurrogate <https://github.com/mbaudin47/otsurrogate>`_: surrogate metamodels
@@ -55,7 +55,7 @@ Other modules
 - `otkerneldesign <https://github.com/efekhari27/otkerneldesign>`_ : Kernel Herding-based designs of experiments.
 
 Installation
-============
+------------
 
 Some of these modules are available on pypi:
 
