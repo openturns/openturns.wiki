@@ -48,8 +48,7 @@ Other modules
 - `otusecases <https://github.com/mbaudin47/otusecases>`_: use cases suitable for OpenTURNS (functions and datasets)
 - `otmarkov <https://github.com/mbaudin47/otmarkov>`_: simulates Markov chains (experimental)
 - `otsensitivity <https://github.com/tupui/otsensitivity/>`_ : sensitivity analysis with density based measures
-- `otsensitivity <https://github.com/josephmure/otshapley/>`_ : compute Shapley effects
-- `shapley-effects <https://gitlab.com/CEMRACS17/shapley-effects/>`_ : compute Shapley effects (obsolete)
+- `otshapley <https://github.com/josephmure/otshapley/>`_ : compute Shapley effects (fork of `shapley-effects <https://gitlab.com/CEMRACS17/shapley-effects/>`_ which is compatible with python 3.9+)
 - `batman <https://gitlab.com/cerfacs/batman>`_ : Statistical analysis for expensive computer codes made easy.
 - `otak <https://github.com/m-balesdent/otak>`_ : Active learning Kriging methods for reliability analysis.
 - `otsmt <https://github.com/m-balesdent/otsmt>`_ : Surrogate models from SMT into OpenTURNS PythonFunctions.
