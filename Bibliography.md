@@ -6,6 +6,12 @@ Some of these papers were found on the following sources:
 * https://scholar.google.fr/scholar?hl=fr&as_sdt=0%2C5&q=openturns&btnG=
 * https://rd.springer.com/search?query=openturns
 
+## 2022
+
+* Sami Hilal. Thermo-mechanical modelling of the Wire Arc Additive Manufacturing process (WAAM).
+Mechanics of materials [physics.class-ph]. Université Paris sciences et lettres, 2022. English. ￿NNT :
+2022UPSLM021￿. ￿tel-03868998
+
 ## 2021
 
 * "Numerical issues in maximum likelihood parameter estimation for Gaussian process regression." Subhasish Basak, Sébastien Petit, Julien Bect, Emmanuel Vazquez. [HTML](https://deepai.org/publication/numerical-issues-in-maximum-likelihood-parameter-estimation-for-gaussian-process-regression)
