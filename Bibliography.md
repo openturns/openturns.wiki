@@ -8,9 +8,7 @@ Some of these papers were found on the following sources:
 
 ## 2022
 
-* Sami Hilal. Thermo-mechanical modelling of the Wire Arc Additive Manufacturing process (WAAM).
-Mechanics of materials [physics.class-ph]. Université Paris sciences et lettres, 2022. English. ￿NNT :
-2022UPSLM021￿. ￿tel-03868998
+* Sami Hilal. Thermo-mechanical modelling of the Wire Arc Additive Manufacturing process (WAAM). Mechanics of materials. Université Paris sciences et lettres, 2022. English. NNT : 2022UPSLM021. tel-03868998. [HTML](http://hal.grenoble-em.com/ENSMP_MAT/tel-03868998v1)
 
 ## 2021
 
