@@ -13,7 +13,7 @@ Some of these papers were found on the following sources:
 ## 2021
 
 * "Numerical issues in maximum likelihood parameter estimation for Gaussian process regression." Subhasish Basak, Sébastien Petit, Julien Bect, Emmanuel Vazquez. [HTML](https://deepai.org/publication/numerical-issues-in-maximum-likelihood-parameter-estimation-for-gaussian-process-regression)
-* Michaël Baudin, Régis Lebrun. Linear Algebra Of Linear And Nonlinear Bayesian Calibration. UNCECOMP 2021. 4th ECCOMAS Thematic Conference on Uncertainty Quantification in Computational Sciences and Engineering. M. Papadrakakis, V. Papadopoulos, G. Stefanou (eds.). Streamed from Athens, Greece, 27—30 June 2021. 
+* Michaël Baudin, Régis Lebrun. Linear Algebra Of Linear And Nonlinear Bayesian Calibration. UNCECOMP 2021. 4th ECCOMAS Thematic Conference on Uncertainty Quantification in Computational Sciences and Engineering. M. Papadrakakis, V. Papadopoulos, G. Stefanou (eds.). Streamed from Athens, Greece, 27—30 June 2021. [Link](https://www.researchgate.net/profile/Regis-Lebrun/publication/354519306_LINEAR_ALGEBRA_OF_LINEAR_AND_NONLINEAR_BAYESIAN_CALIBRATION/links/618973de07be5f31b7590e49/LINEAR-ALGEBRA-OF-LINEAR-AND-NONLINEAR-BAYESIAN-CALIBRATION.pdf)
 * Elias Fekhari, Michaël Baudin, Vincent Chabridon, Youssef Jebroun. Otbenchmark: An Open Source Python Package For Benchmarking And Validating Uncertainty Quantification Algorithms. UNCECOMP 2021. 4th ECCOMAS Thematic Conference on Uncertainty Quantification in Computational Sciences and Engineering. M. Papadrakakis, V. Papadopoulos, G. Stefanou (eds.). Streamed from Athens, Greece, 27—30 June 2021
 
 
