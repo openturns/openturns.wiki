@@ -30,7 +30,26 @@ Some of these papers were found on the following sources:
 - Helle, P., Richter, S., & Schramm, G. (2022). Implementing and Deploying an Execution Environment for Multidisciplinary-Analyses in a Heterogeneous Tool Landscape. In 2022, submitted for The Eighth International Conference on Fundamentals and Advances in Software Systems Inte-gration.
 - Dutfoy, A., & Senfaute, G. (2022). The randomized Gutenberg–Richter model: a recurrence model based on extreme value theory—impacts on probabilistic seismic hazard analyses and comparison with the standard approach. Bulletin of Earthquake Engineering, 20(12), 6349-6376.
 - Mentani, A., Govoni, L., & Bourrier, F. (2022). The use of CPT based metamodels to predict the performance of offshore anchor piles. In Cone Penetration Testing 2022 (pp. 1016-1022). CRC Press.
-
+- Ajenjo, A., Ardillon, E., Chabridon, V., Iooss, B., Cogan, S., & Sadoulet-Reboul, E. (2022). An info-gap framework for robustness assessment of epistemic uncertainty models in hybrid structural reliability analysis. Structural Safety, 96, 102196.
+- Robinson, J. N. (2022). Rotor Fatigue Life Prediction and Design for Revolutionary Vertical Lift Concepts (Doctoral dissertation, Georgia Institute of Technology).
+- Lebrun, M. L. R., & Wuillemin, P. H. Constraint-Based Learning for Non-Parametric Continuous Bayesian Networks.
+- Peter, J., & Bennehard, Q. (2022, June). Comparison of uncertainty quantification methods for mathematical problems in intermediate dimensions. In ECCOMAS 2022.
+- Buha, I. J. (2022). Efficient Uncertainty Quantification and Global Time-Varying Sensitivity Analysis of the Larsim model. In LARSIM-Anwenderworkshop 2022.
+- Kaupp, J., & Proppe, C. (2022). Multi-fidelity Moving Particles Considering Polymorphic Uncertainty.
+- Claudea, P., Duprata, F., de Larrarda, T., Mai-Nhub, J., Rougeaub, P., Marraccic, L., & Guédonc, P. (2022). Probabilistic approach for concrete structures exposed to combined carbonation-chloride-induced corrosion.
+- Fekhari, E., Iooss, B., Muré, J., Pronzato, L., & Rendas, M. J. (2022). Model predictivity assessment: incremental test-set selection and accuracy evaluation. arXiv preprint arXiv:2207.03724.
+- Fekhari, E., Iooss, B., Chabridon, V., & Muré, J. (2022). Kernel-based quadrature applied to offshore wind turbine damage estimation. In MASCOT-NUM 2022.
+- Fekhari, E., Iooss, B., Chabridon, V., & Muré, J. (2022). Efficient techniques for fast uncertainty propagation in an offshore wind turbine multi-physics simulation tool. Trends in Renewable Energies Offshore, 837-846.
+- Santhanam, C., Riva, R., & Knudsen, T. (2022, May). Surrogate models for predicting stall-induced vibrations on wind turbine blades. In Journal of Physics: Conference Series (Vol. 2265, No. 3, p. 032005). IOP Publishing.
+- DUTFOY, A. (2022). Uncertainty on Estimated Magnitudes: A New Approach based on a Point Poisson Process of Dimension 2.
+- Treviso, F., Trinchero, R., Keski-Opas, P., Kelander, I., & Canavero, F. G. (2022). Sensitivity Analysis of Passive Intermodulation Due to Electrical Contacts. IEEE Transactions on Electromagnetic Compatibility, 64(3), 760-769.
+- DUTFOY, A. (2022). Estimation of the Gutenberg-Richter earthquakes hazard parameters: sensitivity to the completeness domain and to isolated seisms-Application to the Alps domain, France.
+- Morio, J., Junqua, I., Bertuol, S., & Parmantier, J. P. (2022). Optimisation of Segregation Distances between Electric Cable Bundles Embedded in a Structure. Applied Sciences, 12(4), 2132.
+- ROSSAT, D., BAROTH, J., BRIFFAUT, M., & DUFOUR, F. Efficient Bayesian inversion with optimal transport maps and Polynomial Chaos surrogates-Application to mechanical inverse problems.
+- Dieguez, A. P., Choi, M., Zhu, X., Wong, B. M., & Ibrahim, K. Z. (2022, November). ML-based Performance Portability for Time-Dependent Density Functional Theory in HPC Environments. In 2022 IEEE/ACM International Workshop on Performance Modeling, Benchmarking and Simulation of High Performance Computer Systems (PMBS) (pp. 1-12). IEEE.
+- Wang, H. J., Merz, R., Yang, S., & Basso, S. (2022). A hydrogeomorphological index of heavy-tailed flood behavior.
+- Choi, S. C. T., Hickernell, F. J., Jagadeeswaran, R., McCourt, M. J., & Sorokin, A. G. (2022). Quasi-Monte Carlo software. In Monte Carlo and Quasi-Monte Carlo Methods: MCQMC 2020, Oxford, United Kingdom, August 10–14 (pp. 23-47). Cham: Springer International Publishing.
+- Mikheev, A. N., Molochnikov, V. M., & Mikheev, N. I. Surrogate models for predicting stall-induced vibrations on wind turbine blades.
 
 ## 2021
 
