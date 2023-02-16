@@ -9,6 +9,28 @@ Some of these papers were found on the following sources:
 ## 2022
 
 * Sami Hilal. Thermo-mechanical modelling of the Wire Arc Additive Manufacturing process (WAAM). Mechanics of materials. Université Paris sciences et lettres, 2022. English. NNT : 2022UPSLM021. tel-03868998. [HTML](http://hal.grenoble-em.com/ENSMP_MAT/tel-03868998v1)
+- Chen, R., Liang, R., Zhou, L., & Min, J. (2022, August). A Sensitivity Analysis of Condensation Phenomena for a Passive Containment Cooling System by Using Code_Saturne Coupled With OpenTURNS. In International Conference on Nuclear Engineering (Vol. 86434, p. V008T08A034). American Society of Mechanical Engineers.
+- Bryla, P., Ardillon, E., Dumas, A., & Dutfoy-Lebrun, A. (2022, October). Logiciel Persalys-Penstock pour l'estimation de la fiabilité des conduites forcées soumises à la corrosion: développements et applications. In Congrès Lambda Mu 23 «Innovations et maîtrise des risques pour un avenir durable»-23e Congrès de Maîtrise des Risques et de Sûreté de Fonctionnement.
+- Alzahrani, S. M. Estimate of the infection transmissibility of COVID-19 of Saudi Arabia outbreak: Estimation, and Simulating using Markov chain Monte Carlo.
+- Mahmood, Z., Qureshi, M. U., Memon, Z. A., & Imran Latif, Q. B. A. (2022). Ultimate Limit State Reliability-Based Optimization of MSE Wall Considering External Stability. Sustainability, 14(9), 4968.
+- MÁRQUEZ-DOMÍNGUEZ, S., CARPIO-SANTAMARÍA, F. A., GONZÁLEZ-LÓPEZ, G. I., & ZAMORA-HERNÁNDEZ, A. (2022). Software engineering: the mandatory connection between deterministic and probabilistic engineering. Journal of Computational Technologies, 6-18.
+- Fagiano, C., Coelho, L., Leroy, F. H., Julien, C., & Fabbiane, N. (2022, June). Multiscale computational strategy for the design of composite structures with material and geometric uncertainties. In M2D2022 (pp. pp-717).
+- Ajenjo, A., Ardillon, E., Chabridon, V., Cogan, S., & Sadoulet-Reboul, E. Adapted line sampling and neural networks for evaluating the info-gap robustness of reliability estimates for penstocks.
+- Hild, R., Prud’homme, C., Saigre, T., & Szopos, M. Model order reduction for complex ocular simulations inside the human eyeball. CANUM. 06-2022.
+- Basak, S., Petit, S., Bect, J., & Vazquez, E. (2022, February). Numerical issues in maximum likelihood parameter estimation for Gaussian process interpolation. In Machine Learning, Optimization, and Data Science: 7th International Conference, LOD 2021, Grasmere, UK, October 4–8, 2021, Revised Selected Papers, Part II (pp. 116-131). Cham: Springer International Publishing.
+- Goeury, C., Audouin, Y., & Zaoui, F. (2022). Interoperability and computational framework for simulating open channel hydraulics: Application to sensitivity analysis and calibration of Gironde Estuary model. Environmental Modelling & Software, 148, 105243.
+- Benefice, G., Duron, L., Villanueva, A., & Yang, R. (2022). Calibration of 1D and 2D Fluvial Models with a Metamodel Based Optimization. In Advances in Hydroinformatics: Models for Complex and Global Water Issues—Practices and Expectations (pp. 773-794). Singapore: Springer Nature Singapore.
+- Mourad, M. H., Elgendy, M. M., Tolba, E., & Galal, S. (2022). Effect of Statistical Data in the Probabilistic Analysis for Port-Said East Port Diaphragm Quay Wall. Port-Said Engineering Research Journal, 26(2), 36-46.
+- Kopmann, R., Hudjetz, S., & Schmidt, A. (2022). Uncertainty quantification in hydrodynamic modeling using the example of a 2D large-scale model of the river Elbe. In Advances in Hydroinformatics: Models for Complex and Global Water Issues—Practices and Expectations (pp. 139-158). Singapore: Springer Nature Singapore.
+- Mourad, M. H., Elgendy, M. M., Tolba, E., & Galal, S. M. (2022). Assessment of Uncertainties in Soil Parameters Using Finite Element Coupling Technique. Port-Said Engineering Research Journal, 26(2), 26-35.
+- DUMAS, A., BRAYDI, O., AMRANE, C., & GUERIN, Y. (2022). Integration of a mechano-probabilistic optimization module in the COLIBRI tool and application to a launcher model.
+- Braydi, O., Dumas, A., Guérin, Y., & Amrane, C. (2022, October). Application of mechano-probabilistic optimization technique to launcher model. In Congrès Lambda Mu 23 «Innovations et maîtrise des risques pour un avenir durable»-23e Congrès de Maîtrise des Risques et de Sûreté de Fonctionnement, Institut pour la Maîtrise des Risques.
+- Iaquinta, S., Khazaie, S., Ishow, É., Blanquart, C., Fréour, S., & Jacquemin, F. (2022). Influence of the mechanical and geometrical parameters on the cellular uptake of nanoparticles: A stochastic approach. International Journal for Numerical Methods in Biomedical Engineering, 38(6), e3598.
+- Vořechovský, M. (2022). Reliability analysis of discrete-state performance functions via adaptive sequential sampling with detection of failure surfaces. Computer Methods in Applied Mechanics and Engineering, 401, 115606.
+- Helle, P., Richter, S., & Schramm, G. (2022). Implementing and Deploying an Execution Environment for Multidisciplinary-Analyses in a Heterogeneous Tool Landscape. In 2022, submitted for The Eighth International Conference on Fundamentals and Advances in Software Systems Inte-gration.
+- Dutfoy, A., & Senfaute, G. (2022). The randomized Gutenberg–Richter model: a recurrence model based on extreme value theory—impacts on probabilistic seismic hazard analyses and comparison with the standard approach. Bulletin of Earthquake Engineering, 20(12), 6349-6376.
+- Mentani, A., Govoni, L., & Bourrier, F. (2022). The use of CPT based metamodels to predict the performance of offshore anchor piles. In Cone Penetration Testing 2022 (pp. 1016-1022). CRC Press.
+
 
 ## 2021
 
