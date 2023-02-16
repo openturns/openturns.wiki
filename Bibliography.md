@@ -115,6 +115,7 @@ https://www.e3s-conferences.org/articles/e3sconf/abs/2016/02/e3sconf_flood2016_0
 [PDF](https://www.researchgate.net/profile/Bruno-Sudret/publication/281921809_Implementation_of_a_polynominal_chaos_toolbox_in_Open_TURNS/links/57b58d8a08ae19a365fc20de/Implementation-of-a-polynominal-chaos-toolbox-in-Open-TURNS.pdf)
 * Thierry Yalamas, Maurice Pendola, Bruno Sudret. Traitement des incertitudes à l’aide du logiciel Phimeca soft. 9e Colloque national en calcul des structures, CSMA, May 2009, Giens, France. hal-01413167. [HTML](https://hal.science/hal-01413167/)
 - Gaël Varoquaux. Python comme langage scientifique. Linux Magazine France, 2009, Explorer les richesses du langage Python, 40. hal-00776672. [HTML](https://hal.inria.fr/hal-00776672/)
+- De Rocquigny, E. (2009). Structural reliability under monotony: Properties of FORM, simulation or response surface methods and a new class of Monotonous Reliability Methods (MRM). Structural Safety, 31(5), 363-374. [HTML](https://www.sciencedirect.com/science/article/abs/pii/S0167473009000162)
 
 ## 2007
 
