@@ -50,6 +50,13 @@ Some of these papers were found on the following sources:
 - Wang, H. J., Merz, R., Yang, S., & Basso, S. (2022). A hydrogeomorphological index of heavy-tailed flood behavior.
 - Choi, S. C. T., Hickernell, F. J., Jagadeeswaran, R., McCourt, M. J., & Sorokin, A. G. (2022). Quasi-Monte Carlo software. In Monte Carlo and Quasi-Monte Carlo Methods: MCQMC 2020, Oxford, United Kingdom, August 10–14 (pp. 23-47). Cham: Springer International Publishing.
 - Mikheev, A. N., Molochnikov, V. M., & Mikheev, N. I. Surrogate models for predicting stall-induced vibrations on wind turbine blades.
+- Ajenjo, A., Ardillon, E., Chabridon, V., Cogan, S., & Sadoulet-Reboul, E. (2022). Robustness evaluation of the reliability of penstocks combining line sampling and neural networks.
+- Sparnaaij, M., Yuan, Y., Daamen, W., & Duives, D. C. Using pedestrian modelling to inform virus transmission mitigation policies: A novel activity scheduling model to enable virus transmission risk assessment in a restaurant environment. Available at SSRN 4090458.
+- Balesdent, M., Brevault, L., Valderrama-Zapata, J. L., & Urbano, A. (2022). All-At-Once formulation integrating pseudo-spectral optimal control for launch vehicle design and uncertainty quantification. Acta Astronautica, 200, 462-477.
+- Ribés, A., Terraz, T., Fournier, Y., Iooss, B., & Raffin, B. (2022). Unlocking Large Scale Uncertainty Quantification with In Transit Iterative Statistics. In In Situ Visualization for Computational Science (pp. 113-136). Cham: Springer International Publishing.
+- Schuster, A., Degenhardt, R., Willberg, C., & Wille, T. (2022). Influence of Spatially Distributed Out-of-Plane CFRP Fiber Waviness on the Estimation of Knock-Down Factors Based on Stochastic Numerical Analysis. Journal of Composites Science, 6(12), 353.
+- Thomitzek, M., Schmidt, O., Ventura Silva, G., Karaki, H., Lippke, M., Krewer, U., & Herrmann, C. (2022). Digitalization platform for mechanistic modeling of battery cell production. Sustainability, 14(3), 1530.
+- Jakeman, J. (2022). PyApprox: Enabling efficient model analysis (No. SAND2022-10458). Sandia National Lab.(SNL-NM), Albuquerque, NM (United States).
 
 ## 2021
 
