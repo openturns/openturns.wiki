@@ -113,6 +113,8 @@ https://www.e3s-conferences.org/articles/e3sconf/abs/2016/02/e3sconf_flood2016_0
 [HAL](https://hal.inria.fr/inria-00386719/)
 * Dutka-Malen, I., Lebrun, R., Saassouh, B., & Sudret, B. (2009). Implementation of a polynomial chaos toolbox in OpenTURNS with test-case application. In Conference: Proc. 10th Int. Conf. Struct. Safety and Reliability (ICOSSAR’2009), Osaka, Japan.
 [PDF](https://www.researchgate.net/profile/Bruno-Sudret/publication/281921809_Implementation_of_a_polynominal_chaos_toolbox_in_Open_TURNS/links/57b58d8a08ae19a365fc20de/Implementation-of-a-polynominal-chaos-toolbox-in-Open-TURNS.pdf)
+* Thierry Yalamas, Maurice Pendola, Bruno Sudret. Traitement des incertitudes à l’aide du logiciel Phimeca soft. 9e Colloque national en calcul des structures, CSMA, May 2009, Giens, France. hal-01413167. [HTML](https://hal.science/hal-01413167/)
+
 
 ## 2007
 
