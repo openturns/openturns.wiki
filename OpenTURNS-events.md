@@ -2,12 +2,18 @@
 
 ## Upcoming events
 
-**2022**:
-* [[PRACE Training May 2022]]
-* [[User day #15 2022]]
+**2023**:
+* [[PRACE Training Sept-oct 2023]]
+* [[User day #16 2023]]
 
 
 ## Past events
+
+## Upcoming events
+
+**2022**:
+* [[PRACE Training May 2022]]
+* [[User day #15 2022]]
 
 **2021**:
 * [[User day #14 2021]]
