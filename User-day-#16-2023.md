@@ -1,0 +1,94 @@
+This year the OpenTURNS Users'Day will be held on **Friday 10 june 9h30-17h00  at EDF Lab Saclay**.
+
+EDF Lab Saclkay is located in Boulevard Gaspard Monge, Palaiseau. see here to locate the site: https://www.google.fr/maps/place/EDF+Lab+Paris-Saclay/@48.7159083,2.1946009,17z/data=!3m1!4b1!4m6!3m5!1s0x47e678beda89e9cd:0xd5dc25575693ff25!8m2!3d48.7159083!4d2.1971758!16s%2Fg%2F11cjpck0pz
+
+The slides will be in english and we will speak english if necessary.
+
+Here is the Discourse announce: https://openturns.discourse.group/t/user-day-2023-16/275
+
+To register: https://site.evenium.net/7cqkcj9w/registration
+
+
+
+**Program**:
+
+8h30-9h30: Breakfast
+
+- 9h30-10h: *Introduction*, E. Décossin (EDF R&D Information Technology Manager)
+- 10h-11h: *to be defined*, JM. Bourinet (IFMA)
+- 11h-12h: 
+   - *New features in OpenTURNS*, J. Schueller (PhiMECA), A. Dutfoy (EDF)
+   - *Pres 1*
+
+12h-13h30: Lunch
+
+- 13h30 - 15h45: Studies OpenTURNS inside (1/2)
+   - *Pres 2*,
+   - *Pres 3*,
+   - *Pres 4*,
+   - *Pres 5*,
+   - *Pres 6*
+
+15h45 - 16h15: Gourmet break
+
+- 16h15 - 17h: Studies OpenTURNS inside (2/2)
+   - *Pres 7*,
+   - *Pres 8*.
+
+
+Presentations will be made available at https://github.com/openturns/presentation#openturns-presentations
+
+**Abstracts**:
+
+**Uncertainty analysis of single- and multiple-size-class frazil ice models**, F. Souille (EDF) 
+
+Models that can predict temperature and ice crystal formation (frazil) in water are important for river and coastal engineering. Indeed, frazil has direct impact on submerged structures and often precedes the formation of ice cover. In this paper, an uncertainty analysis of two mathematical models that simulate supercooling and frazil is carried out within a probabilistic framework using OpenTURNS. The presented methodology offers new insight into the models and their parameterization.
+
+ **Efficient estimation of multiple expectations with the same sample by adaptive importance sampling and control variates**, J. Demange-Chryst (ONERA).
+
+Some classical uncertainty quantification problems require the
+estimation of multiple expectations. Estimating all of them accurately
+is crucial and can have a major impact on the analysis to perform, and
+standard existing Monte Carlo methods can be costly to do so. We propose
+in this presentation a new procedure based on importance sampling and
+control variates for estimating more efficiently multiple expectations
+with the same sample. We first show that there exists a family of
+optimal estimators combining both importance sampling and control
+variates, which however cannot be used in practice because they require
+the knowledge of the values of the expectations to estimate. Motivated
+by the form of these optimal estimators and some interesting properties,
+we therefore propose an adaptive algorithm. The general idea is to
+adaptively update the parameters of the estimators for approaching the
+optimal ones. We suggest then a quantitative stopping criterion that
+exploits the trade-off between approaching these optimal parameters and
+having a sufficient budget left. This left budget is then used to draw a
+new independent sample from the final sampling distribution, allowing to
+get unbiased estimators of the expectations. We show how to apply our
+procedure to sensitivity analysis, by estimating Sobol' indices and
+quantifying the impact of /run/media/maison/Encryptedthe input distributions. Finally, realistic
+test cases show the practical interest of the proposed algorithm, and
+its significant improvement over estimating the expectations separately.
+The algortihm and the test cases have been implemented using OPENTURS
+and the code to reproduce the numerical experiments is publicly
+available at:
+https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fgithub.com%2FJulien6431%2FMultiple_expectation_estimation.git&data=05%7C01%7Canne.dutfoy%40edf.fr%7C2261430b2f4542bee00608db41b97753%7Ce242425b70fc44dc9ddfc21e304e6c80%7C1%7C0%7C638176037064190188%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=Ci5NIc5yqZeJV%2FvQIGGWAmmkFp6h2Az44Ib79WYeA7M%3D&reserved=0.
+
+
+
+ **oteclm:  OpenTURNS module for the Extended Common Load Method**, V. Rychkov, A. Dutfoy (EDF).
+
+The Extended Common Load Method was established by T. Mankamo in the 1990s to study common cause failures in the special case of highly redundant systems (in practice when the number of redundant components exceeds 4).  Currently, the ECLM is used to calculate the probabilities of simultaneous blockage of several control clusters in a nuclear power plant. 
+The oteclm module is an OpenTURNS module allowing to deploy the method and to take advantage of the advanced features of OpenTURNS to obtain more results than those initially proposed.
+
+
+ **How GEMSEO uses OpenTURNS for multidisciplinary problems**, M. de Lozzo (IRT St Exupery).
+ 
+The purpose of multidisciplinary design optimization (MDO) is to find a design solution that achieves a compromise between coupled disciplines, e.g. aerodynamics, structure, acoustics, economics and ecology. The literature proposes many ways to formulate an MDO problem whose pros and cons are case-dependent. The open source Python library GEMSEO automates the creation of the MDO process and its reconfiguration when changing the formulation. Then, to solve and analyze an MDO problem, GEMSEO proposes optimizers, designs of experiments, visualizations, coupling algorithms and surrogate models. Most capabilities use specialized libraries and can be easily extended with public and private plugins. Lastly, GEMSEO offers features for uncertainty management that rely strongly on OpenTURNS, e.g. uncertainty quantification and propagation, sensitivity analysis, polynomial chaos expansion, robust MDO. After a general introduction of the library, we will present how GEMSEO uses OpenTURNS for multidisciplinary problems under uncertainty.
+
+ **to be defined**, S. Salles (CERFACS).  
+
+ **to be defined**, N. Tardieu (EDF) 
+
+ **to be defined**, H. Sami (EDF) 
+
+ **to be defined**, N. Bachelier (Renault)
