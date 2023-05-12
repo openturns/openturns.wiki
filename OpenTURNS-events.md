@@ -3,7 +3,7 @@
 ## Upcoming events
 
 **2023**:
-* [[PRACE Training Sept-oct 2023]]
+* [[UQ Training Sept oct 2023]]
 * [[User day #16 2023]]
 
 
