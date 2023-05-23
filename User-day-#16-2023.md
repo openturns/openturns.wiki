@@ -15,30 +15,39 @@ To register: https://site.evenium.net/7cqkcj9w/registration
 8h30-9h30: Breakfast
 
 - 9h30-10h: *Introduction*, E. Décossin (EDF R&D Information Technology Manager)
-- 10h-11h: *to be defined*, JM. Bourinet (IFMA)
+- 10h-11h: *Surrogate-based adaptive techniques for reliability analysis – Challenges, benefits and limitations*, JM. Bourinet (IFMA)
 - 11h-12h: 
    - *New features in OpenTURNS*, J. Schueller (PhiMECA), A. Dutfoy (EDF)
-   - *Pres 1*
+   - *New features in Persalys*, J. Schueller (PhiMECA)
+   - *oteclm:  OpenTURNS module for the Extended Common Load Method*, V. Rychkov, A. Dutfoy (EDF)
 
-12h-13h30: Lunch
+12h-13h30: Lunch with Persalys demonstration (M. Baudin)
 
 - 13h30 - 15h45: Studies OpenTURNS inside (1/2)
-   - *Pres 2*,
-   - *Pres 3*,
-   - *Pres 4*,
-   - *Pres 5*,
-   - *Pres 6*
+   - *Efficient estimation of multiple expectations with the same sample by adaptive importance sampling and control variates*, J. Demange-Chryst (ONERA),
+   - *to be defined*, S. Salles (CERFACS)
+   - *How GEMSEO uses OpenTURNS for multidisciplinary problems*, M. de Lozzo (IRT St Exupery)
+   - *to be defined*, N. Tardieu (EDF)
+   - *to be defined*, N. Bachelier (Renault)
 
-15h45 - 16h15: Gourmet break
+15h45 - 16h15: Gourmet break with Persalys demonstration (M. Baudin)
 
 - 16h15 - 17h: Studies OpenTURNS inside (2/2)
-   - *Pres 7*,
-   - *Pres 8*.
+   - *to be defined*, F. Souillé (EDF)
+   - *to be defined*, S. Hilal (EDF)
 
 
 Presentations will be made available at https://github.com/openturns/presentation#openturns-presentations
 
 **Abstracts**:
+
+**Surrogate-based adaptive techniques for reliability analysis – Challenges, benefits and limitations**, JM Bourinet (IFMA)
+
+Analyzing the behavior of systems in several fields of engineering is often based on costly-to-evaluate physical models. If the reliability of such systems is of interest, the computational cost precludes the use of Monte Carlo sampling techniques and their variants. Solutions based on approximations of the true physical models are often advocated in such a context, for the sake of computational efficiency.
+
+Several types of approximations are available and most of them have been applied for reliability analysis over the past decades. All the techniques are based on some hypotheses about the form of the approximation, which makes them more or less suitable for the reliability problem to solve. These approximation techniques are also often used in an adaptive scheme, in order to construct an approximation of great accuracy at a reasonable number of evaluations of the true and expensive model.
+
+The talk will first provide a review of problems which are challenging to solve with surrogate-based methods. The complexity of these problems arises from several potentially combined sources: dimensionality of the input space, nonlinearity of the limit-state function, lack of smoothness of the limit-state surface, etc. In a second part, I will address the use of kernels in adaptive schemes to solve the reliability analysis of some of the challenging problems presented earlier. The focus will be put on support vector regression, with a clear link to Gaussian process emulators a.k.a. kriging. The talk will illustrate the benefits of kernel-based adaptive methods with efforts made at several levels: application of sampling-based techniques for the selection of new learning points, fine tuning of surrogate models and parallel/GPU-accelerated computations. Limitations and perspectives of such approaches will also be evoked.
 
 **Uncertainty analysis of single- and multiple-size-class frazil ice models**, F. Souille (EDF) 
 
@@ -89,6 +98,6 @@ The purpose of multidisciplinary design optimization (MDO) is to find a design s
 
  **to be defined**, N. Tardieu (EDF) 
 
- **to be defined**, H. Sami (EDF) 
+ **to be defined**, S. Hilal (EDF) 
 
  **to be defined**, N. Bachelier (Renault)
