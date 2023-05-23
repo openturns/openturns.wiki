@@ -15,7 +15,7 @@ To register: https://site.evenium.net/7cqkcj9w/registration
 8h30-9h30: Breakfast
 
 - 9h30-10h: *Introduction*, E. Décossin (EDF R&D Information Technology Manager)
-- 10h-11h: *Surrogate-based adaptive techniques for reliability analysis – Challenges, benefits and limitations*, JM. Bourinet (Sigma-Clermont)
+- 10h-11h: *Surrogate-based adaptive techniques for reliability analysis – Challenges, benefits and limitations*, JM. Bourinet (SIGMA Clermont)
 - 11h-12h: 
    - *New features in OpenTURNS*, J. Schueller (PhiMECA), A. Dutfoy (EDF)
    - *New features in Persalys*, J. Schueller (PhiMECA)
@@ -41,7 +41,7 @@ Presentations will be made available at https://github.com/openturns/presentatio
 
 **Abstracts**:
 
-**Surrogate-based adaptive techniques for reliability analysis – Challenges, benefits and limitations**, JM Bourinet (Sigma-Clermont)
+**Surrogate-based adaptive techniques for reliability analysis – Challenges, benefits and limitations**, JM Bourinet (SIGMA Clermont)
 
 Analyzing the behavior of systems in several fields of engineering is often based on costly-to-evaluate physical models. If the reliability of such systems is of interest, the computational cost precludes the use of Monte Carlo sampling techniques and their variants. Solutions based on approximations of the true physical models are often advocated in such a context, for the sake of computational efficiency.
 
