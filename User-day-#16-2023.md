@@ -27,13 +27,13 @@ To register: https://site.evenium.net/7cqkcj9w/registration
    - *Efficient estimation of multiple expectations with the same sample by adaptive importance sampling and control variates*, J. Demange-Chryst (ONERA),
    - *to be defined*, S. Salles (CERFACS)
    - *How GEMSEO uses OpenTURNS for multidisciplinary problems*, M. de Lozzo (IRT St Exupery)
-   - *to be defined*, N. Tardieu (EDF)
-   - *to be defined*, N. Bachelier (Renault)
+   - *A digital twin of the Grand'Maison thrust bearing*, N. Tardieu (EDF)
+   - *Automotive Reliability Engineering with Open Turns : From Car Data to Validation Plano be defined*, N. Bachelier (Renault)
 
 15h45 - 16h15: Gourmet break with Persalys demonstration (M. Baudin)
 
 - 16h15 - 17h: Studies OpenTURNS inside (2/2)
-   - *to be defined*, F. Souillé (EDF)
+   - *Uncertainty analysis of single- and multiple-size-class frazil ice models*, F. Souillé (EDF)
    - *to be defined*, S. Hilal (EDF)
 
 
@@ -74,10 +74,10 @@ having a sufficient budget left. This left budget is then used to draw a
 new independent sample from the final sampling distribution, allowing to
 get unbiased estimators of the expectations. We show how to apply our
 procedure to sensitivity analysis, by estimating Sobol' indices and
-quantifying the impact of /run/media/maison/Encryptedthe input distributions. Finally, realistic
+quantifying the impact of the input distributions. Finally, realistic
 test cases show the practical interest of the proposed algorithm, and
 its significant improvement over estimating the expectations separately.
-The algortihm and the test cases have been implemented using OPENTURS
+The algorithm and the test cases have been implemented using OPENTURS
 and the code to reproduce the numerical experiments is publicly
 available at:
 https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fgithub.com%2FJulien6431%2FMultiple_expectation_estimation.git&data=05%7C01%7Canne.dutfoy%40edf.fr%7C2261430b2f4542bee00608db41b97753%7Ce242425b70fc44dc9ddfc21e304e6c80%7C1%7C0%7C638176037064190188%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=Ci5NIc5yqZeJV%2FvQIGGWAmmkFp6h2Az44Ib79WYeA7M%3D&reserved=0.
@@ -96,8 +96,18 @@ The purpose of multidisciplinary design optimization (MDO) is to find a design s
 
  **to be defined**, S. Salles (CERFACS).  
 
- **to be defined**, N. Tardieu (EDF) 
+ **A digital twin of the Grand'Maison thrust bearing**, N. Tardieu (EDF) 
 
- **to be defined**, S. Hilal (EDF) 
+This work aims to explore the use of the Digital Twins technology to monitor the equipment of an hydraulic power plant. More specifically, the thrust bearings of the reversible Francis turbine of the Grand'Maison power plant are considered. 
+The mathematical description of the bearings results in a complex, multi-physical and multi-scale physical model that requires 2 physics codes that are strongly coupled. The solution time is  about one hour and it cannot be used as such in monitoring tools.
+To circumvent this difficulty, the proposed methodology  is based on the reduction of the high-fidelity physical model using the chaos polynomial technique of the openTURNS library. By using this meta-model, the physical problem can be solved instantly with a controlled precision. The digital twin defined in this way can be used in a several manner: to propagate uncertainties in the input data or to assist in decision making when a monitoring sensor exceeds a threshold. 
 
- **to be defined**, N. Bachelier (Renault)
+ **to be defined**, S. Hilal (EDF).
+
+ **Automotive Reliability Engineering with Open Turns : From Car Data to Validation Plan**, N. Bachelier (Renault).
+
+Today, car connectivity allows OEM to get big data, compliant with
+GDPR, from cars. Using OpenTURNS, best practices are deployed to make most realistic Stress – Strength computations regarding customer usage.
+From usage (maneuvers / km), using parametric or non-parametric or upper tail distribution fitting and copula for usage and mileage dependency, Stress distribution (maneuvers @ given mileage or time in service) is more realistic.
+Following Stress – Strength computations and no failures validation plan dimensionning give much more right sized tests.
+This right sizing increases customer satisfaction and car residual value.
