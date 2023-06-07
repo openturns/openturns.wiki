@@ -28,13 +28,13 @@ To register: https://site.evenium.net/7cqkcj9w/registration
    - *to be defined*, S. Salles (CERFACS)
    - *How GEMSEO uses OpenTURNS for multidisciplinary problems*, M. de Lozzo (IRT St Exupery)
    - *A digital twin of the Grand'Maison thrust bearing*, N. Tardieu (EDF)
-   - *Automotive Reliability Engineering with Open Turns : From Car Data to Validation Plano be defined*, N. Bachelier (Renault)
+   - *Automotive Reliability Engineering with Open Turns : From Car Data to Validation Plan*, N. Bachelier (Renault)
 
 15h45 - 16h15: Gourmet break with Persalys demonstration (M. Baudin)
 
 - 16h15 - 17h: Studies OpenTURNS inside (2/2)
    - *Uncertainty analysis of single- and multiple-size-class frazil ice models*, F. Souillé (EDF)
-   - *to be defined*, 
+   - *to be defined*, A. Ajenjo (EDF)
 
 
 Presentations will be made available at https://github.com/openturns/presentation#openturns-presentations
@@ -102,7 +102,7 @@ This work aims to explore the use of the Digital Twins technology to monitor the
 The mathematical description of the bearings results in a complex, multi-physical and multi-scale physical model that requires 2 physics codes that are strongly coupled. The solution time is  about one hour and it cannot be used as such in monitoring tools.
 To circumvent this difficulty, the proposed methodology  is based on the reduction of the high-fidelity physical model using the chaos polynomial technique of the openTURNS library. By using this meta-model, the physical problem can be solved instantly with a controlled precision. The digital twin defined in this way can be used in a several manner: to propagate uncertainties in the input data or to assist in decision making when a monitoring sensor exceeds a threshold. 
 
- **to be defined**, .
+ **to be defined**, A. Ajenjo (EDF)
 
  **Automotive Reliability Engineering with Open Turns : From Car Data to Validation Plan**, N. Bachelier (Renault).
 
