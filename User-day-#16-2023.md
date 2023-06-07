@@ -28,7 +28,7 @@ To register: https://site.evenium.net/7cqkcj9w/registration
    - *to be defined*, S. Salles (CERFACS)
    - *How GEMSEO uses OpenTURNS for multidisciplinary problems*, M. de Lozzo (IRT St Exupery)
    - *A digital twin of the Grand'Maison thrust bearing*, N. Tardieu (EDF)
-   - *Automotive Reliability Engineering with Open Turns : From Car Data to Validation Plan*, N. Bachelier (Renault)
+   - *Automotive Reliability Engineering with OpenTURNS : From Car Data to Validation Plan*, N. Bachelier (Renault)
 
 15h45 - 16h15: Gourmet break with Persalys demonstration (M. Baudin)
 
@@ -104,7 +104,7 @@ To circumvent this difficulty, the proposed methodology  is based on the reducti
 
  **to be defined**, A. Ajenjo (EDF)
 
- **Automotive Reliability Engineering with Open Turns : From Car Data to Validation Plan**, N. Bachelier (Renault).
+ **Automotive Reliability Engineering with OpenTURNS: From Car Data to Validation Plan**, N. Bachelier (Renault).
 
 Today, car connectivity allows OEM to get big data, compliant with
 GDPR, from cars. Using OpenTURNS, best practices are deployed to make most realistic Stress – Strength computations regarding customer usage.
