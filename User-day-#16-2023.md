@@ -34,7 +34,7 @@ To register: https://site.evenium.net/7cqkcj9w/registration
 
 - 16h15 - 17h: Studies OpenTURNS inside (2/2)
    - *Uncertainty analysis of single- and multiple-size-class frazil ice models*, F. Souillé (EDF)
-   - *to be defined*, A. Ajenjo (EDF)
+   - *Info-gap robustness assessment of reliability evaluations using several OpenTURNS features*, A. Ajenjo (EDF)
 
 
 Presentations will be made available at https://github.com/openturns/presentation#openturns-presentations
@@ -102,7 +102,10 @@ This work aims to explore the use of the Digital Twins technology to monitor the
 The mathematical description of the bearings results in a complex, multi-physical and multi-scale physical model that requires 2 physics codes that are strongly coupled. The solution time is  about one hour and it cannot be used as such in monitoring tools.
 To circumvent this difficulty, the proposed methodology  is based on the reduction of the high-fidelity physical model using the chaos polynomial technique of the openTURNS library. By using this meta-model, the physical problem can be solved instantly with a controlled precision. The digital twin defined in this way can be used in a several manner: to propagate uncertainties in the input data or to assist in decision making when a monitoring sensor exceeds a threshold. 
 
- **to be defined**, A. Ajenjo (EDF)
+ **Info-gap robustness assessment of reliability evaluations using several OpenTURNS features**, A. Ajenjo (EDF)
+
+Power generation facilities such as nuclear and hydroelectric power plants are typical examples of complex industrial systems for which high safety standards must be met. These safety assessments generally rely on the use of computer models that simulate the real behavior of the studied system under specific operational conditions. However, this framework faces various sources of uncertainty that are commonly separated into aleatory uncertainty (due to natural variability of physical phenomena) and epistemic uncertainty (due to lack of knowledge). Techniques considering the propagation of aleatory uncertainty enable to evaluate risk-oriented quantities of interest such as low failure probabilities or high-order quantiles on which safety-related decisions are justified. However, these evaluations incorporate assumptions as, in practice, information is limited especially when considering complex systems and rare events.
+Therefore, one may be interest in the notion of robustness to these underlying assumptions. The info-gap framework quantifies this broad notion by evaluating the highest level of epistemic uncertainty for which the system still guarantees an acceptable performance. In this work, it is applied to two real industrial cases, namely the reliability assessment of penstocks and the risk assessment of a nuclear accident related to a loss-of-coolant scenario. The methodological layers involved, summed up as aleatory and epistemic uncertainty representation, reliability quantity estimation and successive optimization problems, are tackled with the help of the OpenTURNS library.
 
  **Automotive Reliability Engineering with OpenTURNS: From Car Data to Validation Plan**, N. Bachelier (Renault).
 
