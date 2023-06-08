@@ -25,7 +25,7 @@ To register: https://site.evenium.net/7cqkcj9w/registration
 
 - 13h30 - 15h45: Studies OpenTURNS inside (1/2)
    - *Efficient estimation of multiple expectations with the same sample by adaptive importance sampling and control variates*, J. Demange-Chryst (ONERA),
-   - *to be defined*, S. Salles (CERFACS)
+   - *Using OpenTURNS for probabilistic modeling in the case of dependent inputs. Application to a study of the impact of climate on aviation*, S. Salles (CERFACS)
    - *How GEMSEO uses OpenTURNS for multidisciplinary problems*, M. de Lozzo (IRT St Exupery)
    - *A digital twin of the Grand'Maison thrust bearing*, N. Tardieu (EDF)
    - *Automotive Reliability Engineering with OpenTURNS : From Car Data to Validation Plan*, N. Bachelier (Renault)
@@ -94,7 +94,9 @@ The oteclm module is an OpenTURNS module allowing to deploy the method and to ta
  
 The purpose of multidisciplinary design optimization (MDO) is to find a design solution that achieves a compromise between coupled disciplines, e.g. aerodynamics, structure, acoustics, economics and ecology. The literature proposes many ways to formulate an MDO problem whose pros and cons are case-dependent. The open source Python library GEMSEO automates the creation of the MDO process and its reconfiguration when changing the formulation. Then, to solve and analyze an MDO problem, GEMSEO proposes optimizers, designs of experiments, visualizations, coupling algorithms and surrogate models. Most capabilities use specialized libraries and can be easily extended with public and private plugins. Lastly, GEMSEO offers features for uncertainty management that rely strongly on OpenTURNS, e.g. uncertainty quantification and propagation, sensitivity analysis, polynomial chaos expansion, robust MDO. After a general introduction of the library, we will present how GEMSEO uses OpenTURNS for multidisciplinary problems under uncertainty.
 
- **to be defined**, S. Salles (CERFACS).  
+ **Using OpenTURNS for probabilistic modeling in the case of dependent inputs. Application to a study of the impact of climate on aviation**, S. Salles (CERFACS).  
+
+This PhD project aims at quantifying the impact of global warming on aircraft ground operations and more specifically, how future atmospheric conditions will affect performance at take-off according to different socio-economic scenarios. For that purpose, atmospheric variables resulting from global circulation climate models simulations, are used as inputs to an in-house aircraft performance model that produces performance variables as outputs. Due to the complexity of climate models, these atmospheric variables are subjected to large uncertainties. It is therefore important to quantify them properly through probabilistic modeling. Once quantified, uncertainties are propagated through the aircraft model to uncertainties on performance outputs. Sensitivity analysis is then used to identify and classify the major sources of uncertainties in the output. Because there is dependency between atmospheric variables, their joint distribution is estimated with fitting methods inherited from the copula theory. Sobol indices and Shapley effects are then computed with OpenTURNS and the otshapley library. This presentation will present how OpenTURNS was used to build the input joint distribution, the sensitivity analysis results and how the fitting method influences these results. 
 
  **A digital twin of the Grand'Maison thrust bearing**, N. Tardieu (EDF) 
 
