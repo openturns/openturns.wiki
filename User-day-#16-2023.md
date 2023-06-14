@@ -24,11 +24,11 @@ To register: https://site.evenium.net/7cqkcj9w/registration
 12h-13h30: Lunch with Persalys demonstration (M. Baudin)
 
 - 13h30 - 15h45: Studies OpenTURNS inside (1/2)
+   - *Automotive Reliability Engineering with OpenTURNS : From Car Data to Validation Plan*, N. Bachelier (Renault)
    - *Efficient estimation of multiple expectations with the same sample by adaptive importance sampling and control variates*, J. Demange-Chryst (ONERA),
    - *Using OpenTURNS for probabilistic modeling in the case of dependent inputs. Application to a study of the impact of climate on aviation*, S. Salles (CERFACS)
    - *How GEMSEO uses OpenTURNS for multidisciplinary problems*, M. de Lozzo (IRT St Exupery)
    - *A digital twin of the Grand'Maison thrust bearing*, N. Tardieu (EDF)
-   - *Automotive Reliability Engineering with OpenTURNS : From Car Data to Validation Plan*, N. Bachelier (Renault)
 
 15h45 - 16h15: Gourmet break with Persalys demonstration (M. Baudin)
 
