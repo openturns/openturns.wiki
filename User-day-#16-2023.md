@@ -18,7 +18,7 @@ To register: https://site.evenium.net/7cqkcj9w/registration
 - 10h-11h: *Surrogate-based adaptive techniques for reliability analysis – Challenges, benefits and limitations*, JM. Bourinet (SIGMA Clermont)
 - 11h-12h: 
    - *New features in OpenTURNS*, J. Schueller (PhiMECA), A. Dutfoy (EDF)
-   - *New features in Persalys*, J. Schueller (PhiMECA)
+   - *New features in Persalys*, G. Garcia (PhiMECA)
    - *oteclm:  OpenTURNS module for the Extended Common Load Method*, V. Rychkov, A. Dutfoy (EDF)
 
 12h-13h30: Lunch with Persalys demonstration (M. Baudin)
