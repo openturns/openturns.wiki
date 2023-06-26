@@ -34,7 +34,7 @@ https://openturns.discourse.group/t/journee-utilisateurs-openturns/201
    - *The plugin otagrum: learning non-parametric Copula Bayesian Networks*, M. Lasserre
 
 
-Presentations will be made available at https://github.com/openturns/presentation#openturns-presentations
+Presentations are available at https://github.com/openturns/presentation#openturns-presentations
 
 **Abstracts**:
 
