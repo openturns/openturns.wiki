@@ -37,7 +37,7 @@ To register: https://site.evenium.net/7cqkcj9w/registration
    - *Info-gap robustness assessment of reliability evaluations using several OpenTURNS features*, A. Ajenjo (EDF)
 
 
-Presentations will be made available at https://github.com/openturns/presentation#openturns-presentations
+Presentations are available at https://github.com/openturns/presentation#openturns-presentations
 
 **Abstracts**:
 
