@@ -53,7 +53,7 @@ Other modules
 - `otak <https://github.com/m-balesdent/otak>`_ : Active learning Kriging methods for reliability analysis.
 - `otsmt <https://github.com/m-balesdent/otsmt>`_ : Surrogate models from SMT into OpenTURNS PythonFunctions.
 - `otkerneldesign <https://github.com/efekhari27/otkerneldesign>`_ : Kernel Herding-based designs of experiments.
-- `otchaoskriging >https://github.com/jschueller/otchaoskriging>`_: Chaos/Kriging metamodels
+- `otchaoskriging <https://github.com/jschueller/otchaoskriging>`_ : Chaos/Kriging metamodels (experimental)
 
 Installation
 ------------
