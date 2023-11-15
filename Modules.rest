@@ -10,7 +10,6 @@ Modules
 - `otpmml <https://github.com/openturns/otpmml>`_ : manages PMML files for meta-modeling exchanges
 - `otpod <http://openturns.github.io/otpod/master/>`_: A module to build Probability of Detection for Non Destructive Testing
 - `otrobopt <http://openturns.github.io/otrobopt/master/>`_: robust optimization
-- `otsubsetinverse <http://openturns.github.io/otsubsetinverse/master/>`_: inverse subset simulation
 - `otsvm <http://openturns.github.io/otsvm/master/>`_ : Support Vector regression and classification with `libsvm <http://www.csie.ntu.edu.tw/~cjlin/libsvm/>`_
 - `otwrapy <http://openturns.github.io/otwrapy/master/>`_ : Python wrapper tools
 
