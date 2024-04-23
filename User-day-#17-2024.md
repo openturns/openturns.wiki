@@ -16,7 +16,7 @@ To register: https://evenium.events/2nkxcpc3/
 - 11h-12h: 
    - New Features of OpenTURNS 1.22 and 1.23: J. Schueller (Phimeca)
    - New Features on extreme values modelling: A. Dutfoy (EDF)
-   - New feautures of Persalys
+   - New features of Persalys
 
 12h-13h30: Lunch with Persalys demonstration (M. Baudin)
 
