@@ -4,7 +4,6 @@
 
 **2024**:
 * [[User day #17 2024]]
-* [[UQ Training Sept 2024]]
 
 
 ## Past events
