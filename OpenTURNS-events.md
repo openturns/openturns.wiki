@@ -2,14 +2,15 @@
 
 ## Upcoming events
 
-**2023**:
-* [[UQ Training Sept oct 2023]]
-* [[User day #16 2023]]
+**2024**:
+* [[User day #17 2024]]
 
 
 ## Past events
 
-## Upcoming events
+**2023**:
+* [[UQ Training Sept oct 2023]]
+* [[User day #16 2023]]
 
 **2022**:
 * [[PRACE Training May 2022]]
