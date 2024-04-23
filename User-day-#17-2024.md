@@ -4,8 +4,6 @@ EDF Lab Saclay is located in Boulevard Gaspard Monge, Palaiseau. See here to loc
 
 The slides will be in english and we will speak english if necessary.
 
-Here is the Discourse announce: to be completed
-
 To register: https://evenium.events/2nkxcpc3/
 
 
