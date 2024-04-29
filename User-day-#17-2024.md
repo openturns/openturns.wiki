@@ -21,7 +21,7 @@ To register: https://evenium.events/2nkxcpc3/
 12h-13h30: Lunch with Persalys demonstration (M. Baudin)
 
 - 13h30 - 15h45: Studies OpenTURNS inside (1/2)
-   - to be defined
+   - *Use of OpenTURNS for Uncertainty Treatment in Hydro-Sediment Modelling*, F. Ben SAID (EDEF R\&D)
    - to be defined
    - to be defined
    - to be defined
@@ -38,4 +38,8 @@ Presentations will be available at https://github.com/openturns/presentation#ope
 
 **Abstracts**:
 
-**to be defined**, Author (Structure)
+**Use of OpenTURNS for Uncertainty Treatment in Hydro-Sediment Modelling**, F. Ben SAID (EDf R\&D)
+
+Hydro-sediment modelling is impacted by uncertainties from diverse sources. A key approach to understanding these uncertainties is sensitivity analysis, notably through Sobol’ indices, which help identify influential factors among model variables. However, traditional methods of estimating Sobol indices, such as the Saltelli (Monte Carlo) approach, can be computationally expensive. 
+
+In my thesis work, I employ the Polynomial Chaos method (PCE) as a cost-efficient alternative for model approximation, addressing the computational challenges of sensitivity analysis. Despite the advantages of PCE, it encounters difficulties in accurately modelling discontinuous dynamics. To address this challenge, I developed a method to identify points of discontinuity within the model and proposed an adaptation of the Polynomial Chaos Expansion (PCE) method to handle these scenarios effectively. This adaptation enables the computation of Sobol indices efficiently using the PCE method even in the presence of discontinuities. Throughout my study, I exclusively rely on the OpenTURNS library, which offers robust tools and functionalities for uncertainty quantification and sensitivity analysis.
