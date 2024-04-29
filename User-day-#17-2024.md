@@ -22,7 +22,7 @@ To register: https://evenium.events/2nkxcpc3/
 
 - 13h30 - 15h45: Studies OpenTURNS inside (1/2)
    - *Use of OpenTURNS for Uncertainty Treatment in Hydro-Sediment Modelling*, F. Ben SAID (EDEF R\&D)
-   - to be defined
+   - *Automotive Reliability Engineering with OpenTURNS : the Phimeca product for Renault : StaRe (STAtistical REliability)*, G. Garcia (Phimeca), N. Bachelier (Renault)
    - to be defined
    - to be defined
    - to be defined
@@ -43,3 +43,10 @@ Presentations will be available at https://github.com/openturns/presentation#ope
 Hydro-sediment modelling is impacted by uncertainties from diverse sources. A key approach to understanding these uncertainties is sensitivity analysis, notably through Sobol’ indices, which help identify influential factors among model variables. However, traditional methods of estimating Sobol indices, such as the Saltelli (Monte Carlo) approach, can be computationally expensive. 
 
 In my thesis work, I employ the Polynomial Chaos method (PCE) as a cost-efficient alternative for model approximation, addressing the computational challenges of sensitivity analysis. Despite the advantages of PCE, it encounters difficulties in accurately modelling discontinuous dynamics. To address this challenge, I developed a method to identify points of discontinuity within the model and proposed an adaptation of the Polynomial Chaos Expansion (PCE) method to handle these scenarios effectively. This adaptation enables the computation of Sobol indices efficiently using the PCE method even in the presence of discontinuities. Throughout my study, I exclusively rely on the OpenTURNS library, which offers robust tools and functionalities for uncertainty quantification and sensitivity analysis.
+
+**Automotive Reliability Engineering with OpenTURNS : the Phimeca product for Renault : StaRe (STAtistical REliability)**, G. Garcia (Phimeca), N. Bachelier (Renault)
+
+Following 2023 presentation, best practices are now deployed to make most realistic Stress – Strength computations regarding customer usage. From usage (maneuvers / km), using parametric or non-parametric or upper tail distribution and usage-mileage dependency fitting, Stress distribution (maneuvers @ given mileage or time in service) is more realistic.
+
+Following Stress – Strength computations and no failures validation plan dimensioning give much more right sized tests. In 2024, Phimeca delivered the Python module StaRe, based on OpenTURNS. Major OpenTURNS-based module components will be described.
+
