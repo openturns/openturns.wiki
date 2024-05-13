@@ -30,7 +30,7 @@ To register: https://evenium.events/2nkxcpc3/
 15h45 - 16h15: Gourmet break with Persalys demonstration (M. Baudin)
 
 - 16h15 - 17h: Studies OpenTURNS inside (2/2)
-   - to be defined
+   - *otsliced*: S.Girard, V. Pibernus, J. Schueller (Phimeca)
    - to be defined
 
 
