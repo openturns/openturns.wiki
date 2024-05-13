@@ -16,16 +16,16 @@ To register: https://evenium.events/2nkxcpc3/
 - 11h-12h: 
    - New Features of OpenTURNS 1.22 and 1.23: J. Schueller (Phimeca)
    - New Features on extreme values modelling: A. Dutfoy (EDF)
-   - New features of Persalys
+   - New features of Persalys: G. Garcia (Phimeca)
 
 12h-13h30: Lunch with Persalys demonstration (M. Baudin)
 
 - 13h30 - 15h45: Studies OpenTURNS inside (1/2)
-   - *Use of OpenTURNS for Uncertainty Treatment in Hydro-Sediment Modelling*, F. Ben SAID (EDEF R\&D)
-   - *Automotive Reliability Engineering with OpenTURNS : the Phimeca product for Renault : StaRe (STAtistical REliability)*, G. Garcia (Phimeca), N. Bachelier (Renault)
-   - to be defined
-   - to be defined
-   - to be defined
+   - *Use of OpenTURNS for Uncertainty Treatment in Hydro-Sediment Modelling*: F. Ben SAID (EDF R\&D)
+   - *Automotive Reliability Engineering with OpenTURNS : the Phimeca product for Renault : StaRe (STAtistical REliability)*: G. Garcia (Phimeca), N. Bachelier (Renault)
+   - *to be defined*: Th. Gricourt (ONERA)
+   - *otkerneldesign: an OpenTURNS module for Kernel Herding-based designs of experiments*: E. Fekhari (EDF R\&D)
+   - *to be defined*: Airbus
 
 15h45 - 16h15: Gourmet break with Persalys demonstration (M. Baudin)
 
