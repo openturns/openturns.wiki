@@ -30,7 +30,7 @@ To register: https://evenium.events/2nkxcpc3/
 15h45 - 16h15: Gourmet break with Persalys demonstration (M. Baudin)
 
 - 16h15 - 17h: Studies OpenTURNS inside (2/2)
-   - *otsliced*: S.Girard, V. Pibernus, J. Schueller (Phimeca)
+   - *OtFMI: standard container for exchange of dynamic simulation models*: S.Girard (Phimeca)
    - to be defined
 
 
@@ -49,4 +49,15 @@ In my thesis work, I employ the Polynomial Chaos method (PCE) as a cost-efficien
 Following 2023 presentation, best practices are now deployed to make most realistic Stress – Strength computations regarding customer usage. From usage (maneuvers / km), using parametric or non-parametric or upper tail distribution and usage-mileage dependency fitting, Stress distribution (maneuvers @ given mileage or time in service) is more realistic.
 
 Following Stress – Strength computations and no failures validation plan dimensioning give much more right sized tests. In 2024, Phimeca delivered the Python module StaRe, based on OpenTURNS. Major OpenTURNS-based module components will be described.
+
+*OtFMI: standard container for exchange of dynamic simulation models*, S.Girard (Phimeca)
+
+The OtFMI (https://github.com/openturns/otfmi) module provides to OpenTURNS users a seamless interface for using models in the Functional Mockup Unit (FMU) exchange format.
+
+An FMU is a container specified by the Functional Mockup Interface (FMI, https://fmi-standard.org/) akin to the wrappers familiar to the OpenTURNS’ community. Initiated by the Modelica Association community, the FMI standard is actively developed by a dedicated team and supported for import and/or export by more than 200 tools (https://fmi-standard.org/tools/). It has become the de facto leading standard to exchange dynamic simulation models, beyond the sole Modelica based models.
+
+Recent developments by the OpenTURNS team (Phimeca and EDF) added features to OtFMI for exporting OpenTURNS functions as FMU, as well as direct inclusion of arbitrary Python function in Modelica models.
+
+We will give an overview of the FMI–Python ecosystem and illustrate the potential of OtFMI through typical use cases.**
+
 
