@@ -14,11 +14,11 @@ To register: https://evenium.events/2nkxcpc3/
 - 9h30-10h: *Introduction*, Y. Deleris (Airbus Research Manager)
 - 10h-11h: *Statistical Modelling of Extreme Values*, St. Girard (INRIA Alpes)
 - 11h-12h: 
-   - New Features of OpenTURNS 1.22 and 1.23: J. Schueller (Phimeca)
+   - New Features of OpenTURNS 1.22 and 1.23 and of Persalys: J. Schueller, G. Garcia (Phimeca)
    - New Features on extreme values modelling: A. Dutfoy (EDF)
-   - New features of Persalys: G. Garcia (Phimeca)
+   - Focus on the calibration capabilities of OpenTURNS : M. Baudin (Phimeca)
 
-12h-13h30: Lunch with Persalys demonstration (M. Baudin)
+12h-13h30: Lunch with Persalys demonstration (G. Garcia)
 
 - 13h30 - 15h45: Studies OpenTURNS inside (1/2)
    - *Use of OpenTURNS for Uncertainty Treatment in Hydro-Sediment Modelling*: F. Ben SAID (EDF R\&D)
@@ -27,7 +27,7 @@ To register: https://evenium.events/2nkxcpc3/
    - *otkerneldesign: an OpenTURNS module for Kernel Herding-based designs of experiments*: E. Fekhari (EDF R\&D)
    - *to be defined*: Airbus
 
-15h45 - 16h15: Gourmet break with Persalys demonstration (M. Baudin)
+15h45 - 16h15: Gourmet break
 
 - 16h15 - 17h: Studies OpenTURNS inside (2/2)
    - *OtFMI: standard container for exchange of dynamic simulation models*: S.Girard (Phimeca)
