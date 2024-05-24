@@ -24,8 +24,8 @@ To register: https://evenium.events/2nkxcpc3/
    - *Use of OpenTURNS for Uncertainty Treatment in Hydro-Sediment Modelling*: F. Ben SAID (EDF R\&D)
    - *Automotive Reliability Engineering with OpenTURNS : the Phimeca product for Renault : StaRe (STAtistical REliability)*: G. Garcia (Phimeca), N. Bachelier (Renault)
    - *to be defined*: Th. Gricourt (ONERA)
-   - *otkerneldesign: an OpenTURNS module for Kernel Herding-based designs of experiments*: E. Fekhari (EDF R\&D)
-   - *to be defined*: Airbus
+   - *otkerneldesign: an OpenTURNS module for kernel-based design of experiments*: E. Fekhari (EDF R\&D)
+   - *Constraint Design of Experiments & Adaptive Sampling*: E. Curtius (Airbus)
 
 15h45 - 16h15: Gourmet break
 
@@ -50,7 +50,7 @@ Following 2023 presentation, best practices are now deployed to make most realis
 
 Following Stress – Strength computations and no failures validation plan dimensioning give much more right sized tests. In 2024, Phimeca delivered the Python module StaRe, based on OpenTURNS. Major OpenTURNS-based module components will be described.
 
-*OtFMI: standard container for exchange of dynamic simulation models*, S.Girard (Phimeca)
+**OtFMI: standard container for exchange of dynamic simulation models**, S.Girard (Phimeca)
 
 The OtFMI (https://github.com/openturns/otfmi) module provides to OpenTURNS users a seamless interface for using models in the Functional Mockup Unit (FMU) exchange format.
 
@@ -60,4 +60,10 @@ Recent developments by the OpenTURNS team (Phimeca and EDF) added features to Ot
 
 We will give an overview of the FMI–Python ecosystem and illustrate the potential of OtFMI through typical use cases.**
 
+**otkerneldesign: an OpenTURNS module for kernel-based design of experiments**, E. Fekhari (EDF R\&D)
 
+The construction of numerical designs of experiments is an essential part of uncertainty quantification, both used to build space-filling learning sets for surrogate models and to propagate uncertainties efficiently. Kernel-based sampling techniques have emerged in the machine learning community as a flexible and powerful alternative to the historical design of experiments methods natively implemented in OpenTURNS (e.g., Monte Carlo, quasi-Monte Carlo, or Latin hypercube sampling). For example, the so-called "kernel herding" algorithm relies on a dissimilarity measure (called "maximum mean discrepancy") to iteratively build a sample according to a target distribution or a target dataset. The Python module named "otkerneldesign" proposes a greedy implementation of this algorithm, using core OpenTURNS objects such as its covariance models. In this talk, we will first introduce the methodology of kernel herding and then present the otkerneldesign module and its documentation.
+
+**Constraint Design of Experiments & Adaptive Sampling**: E. Curtius (Airbus)
+
+How to reduce the overall number of calculations necessary to describe a high dimensional design space by using Constraint Design of Experiments & Adaptive Sampling.
