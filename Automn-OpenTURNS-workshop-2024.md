@@ -13,6 +13,7 @@ The goal of the Automn OpenTURNS Workshop is to fix existing issues. The goal of
 - [Distribution.getMarginal() may work based on names](https://github.com/openturns/openturns/issues/2660)
 - [A conversion to and from Sample and Matrix](https://github.com/openturns/openturns/issues/2485)
 - [SRC indices do not have confidence bounds](https://github.com/openturns/openturns/issues/1056)
+- [MarginalTransformationFunction ](https://github.com/openturns/openturns/issues/1059)
 
 ### Doc improvements
 
