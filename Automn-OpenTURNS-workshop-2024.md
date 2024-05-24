@@ -5,6 +5,7 @@ The goal of the Automn OpenTURNS Workshop is to fix existing issues. The goal of
 ## Michaël
 
 - [There is no example of OpenTURNSPythonFunction](https://github.com/openturns/openturns/issues/1780)
+- [The pretty-print of a dimension 1-dimension Distribution does not show its parameters](https://github.com/openturns/openturns/issues/2664)
 
 ## To be defined
 
