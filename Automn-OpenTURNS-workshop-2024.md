@@ -8,4 +8,7 @@ The goal of the Automn OpenTURNS Workshop is to fix existing issues. The goal of
 
 ## To be defined
 
+### Improvements
+
 - [Distribution.getMarginal() may work based on names](https://github.com/openturns/openturns/issues/2660)
+- [A conversion to and from Sample and Matrix](https://github.com/openturns/openturns/issues/2485)
