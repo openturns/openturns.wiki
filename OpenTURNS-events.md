@@ -4,7 +4,7 @@
 
 **2024**:
 * [[User day #17 2024]]
-
+* [[Automn OpenTURNS workshop 2024]]
 
 ## Past events
 
