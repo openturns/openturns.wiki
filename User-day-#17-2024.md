@@ -23,7 +23,7 @@ To register: https://evenium.events/2nkxcpc3/
 - 13h30 - 15h45: Studies OpenTURNS inside (1/2)
    - *Use of OpenTURNS for Uncertainty Treatment in Hydro-Sediment Modelling*: F. Ben SAID (EDF R\&D)
    - *Automotive Reliability Engineering with OpenTURNS : the Phimeca product for Renault : StaRe (STAtistical REliability)*: G. Garcia (Phimeca), N. Bachelier (Renault)
-   - *to be defined*: Th. Gricourt (ONERA)
+   - *Surrogate Modeling of High-Fidelity Radar Cross Section Simulation Using OpenTURNS PCE*: Th. Gricourt (ONERA)
    - *otkerneldesign: an OpenTURNS module for kernel-based design of experiments*: E. Fekhari (EDF R\&D)
    - *Constraint Design of Experiments & Adaptive Sampling*: E. Curtius (Airbus)
 
@@ -49,6 +49,11 @@ In my thesis work, I employ the Polynomial Chaos method (PCE) as a cost-efficien
 Following 2023 presentation, best practices are now deployed to make most realistic Stress – Strength computations regarding customer usage. From usage (maneuvers / km), using parametric or non-parametric or upper tail distribution and usage-mileage dependency fitting, Stress distribution (maneuvers @ given mileage or time in service) is more realistic.
 
 Following Stress – Strength computations and no failures validation plan dimensioning give much more right sized tests. In 2024, Phimeca delivered the Python module StaRe, based on OpenTURNS. Major OpenTURNS-based module components will be described.
+
+**Surrogate Modeling of High-Fidelity Radar Cross Section Simulation Using OpenTURNS PCE**, Th. Gricourt (ONERA)
+
+When a radar wave illuminates an object, it reflects back; the energy that is reflected can be quantified by the quantitity known as the Radar Cross Section (RCS). Due to the geometry of irradiated objects, such as airplanes, this RCS can vary significantly depending on angle at which the object is seen by the radar. In a scenario where an airplane is approaching head-on within ±10° along the roll and pitch axes, the RCS cannot be approximated to a single value over this range. Therefore, a study on uncertainty propagation is necessary. To conduct this study, Polynomial Chaos Expansion (PCE) from the OpenTURNS library was utilized to accurately predict the RCS values based on angles calculated using a high-fidelity code: Maxwell3D.
+
 
 **OtFMI: standard container for exchange of dynamic simulation models**, S.Girard (Phimeca)
 
