@@ -9,6 +9,10 @@ The goal of the Automn OpenTURNS Workshop is to fix existing issues. The goal of
 - [A conversion to and from Sample and Matrix](https://github.com/openturns/openturns/issues/2485)
 - [There is no method to compute the outer product of two Points](https://github.com/openturns/openturns/issues/2663)
 
+## Team closes obsolete issues
+This team closes issues which are not activate anymore.
+TODO: who?
+
 ## To be defined
 
 ### API Improvements
