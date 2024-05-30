@@ -22,15 +22,16 @@ To register: https://evenium.events/2nkxcpc3/
 12h-13h30: Lunch with Persalys demonstration (G. Garcia)
 
 - 13h30 - 15h45: Studies OpenTURNS inside (1/2)
+   - *Sensitivity Analyses of a Multi-Physics Long-Term Clogging Model For Steam Generators*: V. Chabridon (EDF)
    - *Use of OpenTURNS for Uncertainty Treatment in Hydro-Sediment Modelling*: F. Ben SAID (EDF R\&D)
    - *Automotive Reliability Engineering with OpenTURNS : the Phimeca product for Renault : StaRe (STAtistical REliability)*: G. Garcia (Phimeca), N. Bachelier (Renault)
-   - *Surrogate Modeling of High-Fidelity Radar Cross Section Simulation Using OpenTURNS PCE*: Th. Gricourt (ONERA)
    - *otkerneldesign: an OpenTURNS module for kernel-based design of experiments*: E. Fekhari (EDF R\&D)
    - *Constraint Design of Experiments & Adaptive Sampling*: E. Curtius (Airbus)
 
 15h45 - 16h15: Gourmet break
 
 - 16h15 - 17h: Studies OpenTURNS inside (2/2)
+   - *Surrogate Modeling of High-Fidelity Radar Cross Section Simulation Using OpenTURNS PCE*: T. Gricourt (ONERA)
    - *OtFMI: standard container for exchange of dynamic simulation models*: S.Girard (Phimeca)
    - to be defined
 
@@ -73,3 +74,7 @@ The construction of numerical designs of experiments is an essential part of unc
 **Constraint Design of Experiments & Adaptive Sampling**: E. Curtius (Airbus)
 
 How to reduce the overall number of calculations necessary to describe a high dimensional design space by using Constraint Design of Experiments & Adaptive Sampling.
+
+**Sensitivity Analyses of a Multi-Physics Long-Term Clogging Model For Steam Generators**: V. Chabridon (EDF)
+
+Long-term operation of nuclear steam generators can result in the occurrence of clogging, a deposition phenomenon that may increase the risk of mechanical and vibration loadings on tube bundles and internal structures as well as potentially affecting their response to hypothetical accidental transients. To manage and prevent this issue, a robust maintenance program that requires a fine understanding of the underlying physics is essential. This study focuses on the utilization of a clogging simulation code developed by EDF R&D.
