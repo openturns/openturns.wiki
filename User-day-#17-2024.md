@@ -26,7 +26,7 @@ To register: https://evenium.events/2nkxcpc3/
    - *Use of OpenTURNS for Uncertainty Treatment in Hydro-Sediment Modelling*: F. Ben SAID (EDF R\&D)
    - *Automotive Reliability Engineering with OpenTURNS : the Phimeca product for Renault : StaRe (STAtistical REliability)*: G. Garcia (Phimeca), N. Bachelier (Renault)
    - *otkerneldesign: an OpenTURNS module for kernel-based design of experiments*: E. Fekhari (EDF R\&D)
-   - *Constraint Design of Experiments & Adaptive Sampling*: E. Curtius (Airbus)
+   - *Constraint Design of Experiments & Adaptive Sampling*: Y. Curtius (Airbus)
 
 15h45 - 16h15: Gourmet break
 
