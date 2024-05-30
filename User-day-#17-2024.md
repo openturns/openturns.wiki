@@ -12,7 +12,7 @@ To register: https://evenium.events/2nkxcpc3/
 8h30-9h30: Breakfast
 
 - 9h30-10h: *Introduction*, Y. Deleris (Airbus Research Manager)
-- 10h-11h: *Statistical Modelling of Extreme Values*, St. Girard (INRIA Alpes)
+- 10h-11h: *Statistical Modelling of Extreme Values*, S. Girard (INRIA Alpes)
 - 11h-12h: 
    - New Features of OpenTURNS 1.22 and 1.23 and of Persalys: J. Schueller, G. Garcia (Phimeca)
    - New Features on extreme values modelling: A. Dutfoy (EDF)
