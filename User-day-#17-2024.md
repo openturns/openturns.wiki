@@ -65,7 +65,7 @@ An FMU is a container specified by the Functional Mockup Interface (FMI, https:/
 
 Recent developments by the OpenTURNS team (Phimeca and EDF) added features to OtFMI for exporting OpenTURNS functions as FMU, as well as direct inclusion of arbitrary Python function in Modelica models.
 
-We will give an overview of the FMI–Python ecosystem and illustrate the potential of OtFMI through typical use cases.**
+We will give an overview of the FMI–Python ecosystem and illustrate the potential of OtFMI through typical use cases.
 
 **otkerneldesign: an OpenTURNS module for kernel-based design of experiments**, E. Fekhari (EDF R\&D)
 
