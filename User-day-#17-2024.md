@@ -14,7 +14,8 @@ To register: https://evenium.events/2nkxcpc3/
 - 9h30-10h: *Introduction*, Y. Deleris (Airbus Research Manager)
 - 10h-11h: *Statistical Modelling of Extreme Values*, S. Girard (INRIA Alpes)
 - 11h-12h: 
-   - New Features of OpenTURNS 1.22 and 1.23 and of Persalys: J. Schueller, G. Garcia (Phimeca)
+   - New Features of OpenTURNS 1.22 and 1.23 and of Persalys: J. Schueller, G. Garcia (Phimeca).
+   - Sampling under constraints: R. Lebrun (Airbus)
    - New Features on extreme values modelling: A. Dutfoy (EDF)
    - Focus on the calibration capabilities of OpenTURNS : M. Baudin (Phimeca)
 
