@@ -21,6 +21,7 @@ TODO: who?
 - [A conversion to and from Sample and Matrix](https://github.com/openturns/openturns/issues/2485)
 - [SRC indices do not have confidence bounds](https://github.com/openturns/openturns/issues/1056)
 - [MarginalTransformationFunction ](https://github.com/openturns/openturns/issues/1059)
+- [Constant chaos](https://github.com/openturns/openturns/issues/2495) (Julien S.?)
 
 ### Doc improvements
 
