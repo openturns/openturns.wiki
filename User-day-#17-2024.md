@@ -17,7 +17,7 @@ To register: https://evenium.events/2nkxcpc3/
    - New Features of OpenTURNS 1.22 and 1.23 and of Persalys: J. Schueller, G. Garcia (Phimeca).
    - Sampling under constraints: R. Lebrun (Airbus)
    - New Features on extreme values modelling: A. Dutfoy (EDF)
-   - Focus on the calibration capabilities of OpenTURNS : M. Baudin (Phimeca)
+   - Focus on the calibration capabilities of OpenTURNS : M. Baudin (EDF)
 
 12h-13h30: Lunch with Persalys demonstration (G. Garcia)
 
@@ -26,14 +26,13 @@ To register: https://evenium.events/2nkxcpc3/
    - *Use of OpenTURNS for Uncertainty Treatment in Hydro-Sediment Modelling*: F. Ben SAID (EDF R\&D)
    - *Automotive Reliability Engineering with OpenTURNS : the Phimeca product for Renault : StaRe (STAtistical REliability)*: G. Garcia (Phimeca), N. Bachelier (Renault)
    - *otkerneldesign: an OpenTURNS module for kernel-based design of experiments*: E. Fekhari (EDF R\&D)
-   - *Constraint Design of Experiments & Adaptive Sampling*: Y. Curtius (Airbus)
+   - *Constraint Design of Experiments & Adaptive Sampling*: I. Curtius (Airbus)
 
 15h45 - 16h15: Gourmet break
 
 - 16h15 - 17h: Studies OpenTURNS inside (2/2)
    - *Surrogate Modeling of High-Fidelity Radar Cross Section Simulation Using OpenTURNS PCE*: T. Gricourt (ONERA)
    - *OtFMI: standard container for exchange of dynamic simulation models*: S.Girard (Phimeca)
-   - to be defined
 
 
 Presentations will be available at https://github.com/openturns/presentation#openturns-presentations
