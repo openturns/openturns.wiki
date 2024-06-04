@@ -53,6 +53,7 @@ Other modules
 - `otsmt <https://github.com/m-balesdent/otsmt>`_ : Surrogate models from SMT into OpenTURNS PythonFunctions.
 - `otkerneldesign <https://github.com/efekhari27/otkerneldesign>`_ : Kernel Herding-based designs of experiments.
 - `otchaoskriging <https://github.com/jschueller/otchaoskriging>`_ : Chaos/Kriging metamodels (experimental)
+- `otsliced <https://github.com/openturns/otsliced>`_ : SIR method (experimental)
 
 Installation
 ------------
