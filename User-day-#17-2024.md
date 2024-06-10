@@ -25,14 +25,15 @@ To register: https://evenium.events/2nkxcpc3/
    - *Sensitivity Analyses of a Multi-Physics Long-Term Clogging Model For Steam Generators*: V. Chabridon (EDF)
    - *Use of OpenTURNS for Uncertainty Treatment in Hydro-Sediment Modelling*: F. Ben SAID (EDF R\&D)
    - *Automotive Reliability Engineering with OpenTURNS : the Phimeca product for Renault : StaRe (STAtistical REliability)*: G. Garcia (Phimeca), N. Bachelier (Renault)
-   - *otkerneldesign: an OpenTURNS module for kernel-based design of experiments*: E. Fekhari (EDF R\&D)
+   - *OtFMI: standard container for exchange of dynamic simulation models*: S.Girard (Phimeca)
    - *Constraint Design of Experiments & Adaptive Sampling*: I. Curtius (Airbus)
 
 15h45 - 16h15: Gourmet break
 
 - 16h15 - 17h: Studies OpenTURNS inside (2/2)
    - *Surrogate Modeling of High-Fidelity Radar Cross Section Simulation Using OpenTURNS PCE*: T. Gricourt (ONERA)
-   - *OtFMI: standard container for exchange of dynamic simulation models*: S.Girard (Phimeca)
+   - *otkerneldesign: an OpenTURNS module for kernel-based design of experiments*: E. Fekhari (EDF R\&D)
+   - *Benchmark of integrated solutions for uncertainty quantification*: B. Kerleguer (CEA)
 
 
 Presentations will be available at https://github.com/openturns/presentation#openturns-presentations
@@ -77,3 +78,13 @@ How to reduce the overall number of calculations necessary to describe a high di
 **Sensitivity Analyses of a Multi-Physics Long-Term Clogging Model For Steam Generators**: V. Chabridon (EDF)
 
 Long-term operation of nuclear steam generators can result in the occurrence of clogging, a deposition phenomenon that may increase the risk of mechanical and vibration loadings on tube bundles and internal structures as well as potentially affecting their response to hypothetical accidental transients. To manage and prevent this issue, a robust maintenance program that requires a fine understanding of the underlying physics is essential. This study focuses on the utilization of a clogging simulation code developed by EDF R&D. This numerical tool employs specific physical models to simulate the kinetics of clogging and generates time dependent clogging rate profiles for particular steam generators. However, certain parameters in this code are subject to uncertainties. To address these uncertainties, Monte Carlo simulations are conducted to assess the distribution of the clogging rate. Subsequently, polynomial chaos expansions are used in order to build a metamodel while time-dependent Sobol’ indices are computed to understand the impact of the random input parameters throughout the whole operating time. Comparisons are made with a previous published study and additional Hilbert-Schmidt independence criterion sensitivity indices are computed. Key input-output dependencies are exhibited in the different chemical conditionings and new behavior patterns in high-pH regimes are uncovered by the sensitivity analysis. These findings contribute to a better understanding of the clogging phenomenon while opening future lines of modeling research and helping in robustifying maintenance planning.
+
+**Benchmark of integrated solutions for uncertainty quantification**: B. Kerleguer (CEA)
+
+The need for uncertainty quantification in simulation code is already
+well established among openTURNS users. However, there are now a wide
+variety of tools available for carrying out these studies. The question
+of the ‘best’ tool therefore arises. The aim of this presentation is to
+take a look at these tools, in particular those with advanced HCI.
+Various elements of the ABCD method will be covered. The focus will be
+on physical problems or problems related to physical problems.
