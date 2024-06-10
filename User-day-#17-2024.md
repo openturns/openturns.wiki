@@ -30,7 +30,7 @@ To register: https://evenium.events/2nkxcpc3/
 
 15h45 - 16h15: Gourmet break
 
-- 16h15 - 17h: Studies OpenTURNS inside (2/2)
+- 16h15 - 17h25: Studies OpenTURNS inside (2/2)
    - *Surrogate Modeling of High-Fidelity Radar Cross Section Simulation Using OpenTURNS PCE*: T. Gricourt (ONERA)
    - *otkerneldesign: an OpenTURNS module for kernel-based design of experiments*: E. Fekhari (EDF R\&D)
    - *Benchmark of integrated solutions for uncertainty quantification*: B. Kerleguer (CEA)
