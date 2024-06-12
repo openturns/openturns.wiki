@@ -2,26 +2,30 @@
 Modules
 =======
 
-- `otagrum <http://openturns.github.io/otagrum/master/>`_ : create a distribution from a Bayesian Network using `aGrUM <http://agrum.gitlab.io/>`_
-- `otfftw <https://github.com/openturns/otfftw>`_ : Fast Fourier Transform algorithm (e.g. for stochastic processes) using `FFTW <http://www.fftw.org/>`_
-- `otfmi <http://openturns.github.io/otfmi/master/>`_ : FMI models manipulation using `PyFMI <https://pypi.python.org/pypi/PyFMI>`_
-- `otmixmod <https://openturns.github.io/otmixmod/master/>`_ : build mixtures of a multivariate Normal distribution from a sample
-- `otmorris <http://openturns.github.io/otmorris/master/>`_ : Morris screening method module
-- `otpmml <https://github.com/openturns/otpmml>`_ : manages PMML files for meta-modeling exchanges
+- `otagrum <http://openturns.github.io/otagrum/master/>`_: create a distribution from a Bayesian Network using `aGrUM <http://agrum.gitlab.io/>`_
+- `otfftw <https://github.com/openturns/otfftw>`_: Fast Fourier Transform algorithm (e.g. for stochastic processes) using `FFTW <http://www.fftw.org/>`_
+- `otfmi <http://openturns.github.io/otfmi/master/>`_: FMI models manipulation using `PyFMI <https://pypi.python.org/pypi/PyFMI>`_
+- `otmixmod <https://openturns.github.io/otmixmod/master/>`_: build mixtures of a multivariate Normal distribution from a sample
+- `otmorris <http://openturns.github.io/otmorris/master/>`_: Morris screening method module
+- `otpmml <https://github.com/openturns/otpmml>`_: manages PMML files for meta-modeling exchanges
 - `otpod <http://openturns.github.io/otpod/master/>`_: A module to build Probability of Detection for Non Destructive Testing
 - `otrobopt <http://openturns.github.io/otrobopt/master/>`_: robust optimization
-- `otsvm <http://openturns.github.io/otsvm/master/>`_ : Support Vector regression and classification with `libsvm <http://www.csie.ntu.edu.tw/~cjlin/libsvm/>`_
-- `otwrapy <http://openturns.github.io/otwrapy/master/>`_ : Python wrapper tools
+- `otsvm <http://openturns.github.io/otsvm/master/>`_: Support Vector regression and classification with `libsvm <http://www.csie.ntu.edu.tw/~cjlin/libsvm/>`_
+- `otwrapy <http://openturns.github.io/otwrapy/master/>`_: Python wrapper tools
 
 Installation
 ------------
 - From an existing conda installation, refer to https://openturns.github.io/openturns/latest/install.html#conda::
 
-    conda install otrobopt
+```bash
+conda install otrobopt
+```
 
 - From pip (except osx, otagrum)::
 
-    pip install otmixmod
+```bash
+pip install otmixmod
+```
 
 - From `otconda <https://github.com/openturns/otconda>`_
 
@@ -32,37 +36,39 @@ Installation
 
 2. Launch installation, for example the robopt module::
 
-    git clone https://github.com/openturns/otrobopt.git
-    cd otrobopt
-    cmake -DCMAKE_INSTALL_PREFIX=~/.local .
-    make install
+```bash
+git clone https://github.com/openturns/otrobopt.git
+cd otrobopt
+cmake -DCMAKE_INSTALL_PREFIX=~/.local .
+make install
+```
 
 Other modules
 =============
-- `otbenchmark <https://github.com/mbaudin47/otbenchmark>`_ : benchmark problems for reliability and sensitivity analysis
+- `otbenchmark <https://github.com/mbaudin47/otbenchmark>`_: benchmark problems for reliability and sensitivity analysis
 - `othdrplot <https://github.com/mbaudin47/othdrplot>`_: high density region algorithm for functional outlier detection
 - `otsurrogate <https://github.com/mbaudin47/otsurrogate>`_: surrogate metamodels
 - `otsklearn <https://github.com/openturns/otsklearn>`_: metamodels with the scikit-learn estimator API (fit/predict)
 - `ottensap <https://github.com/openturns/ottensap>`_: reuse tensor metamodels from tensap as ot.Function
 - `otusecases <https://github.com/mbaudin47/otusecases>`_: use cases suitable for OpenTURNS (functions and datasets)
 - `otmarkov <https://github.com/mbaudin47/otmarkov>`_: simulates Markov chains (experimental)
-- `otsensitivity <https://github.com/tupui/otsensitivity/>`_ : sensitivity analysis with density based measures
-- `otshapley <https://github.com/josephmure/otshapley/>`_ : compute Shapley effects (fork of `shapley-effects <https://gitlab.com/CEMRACS17/shapley-effects/>`_ which is compatible with python 3.9+)
-- `batman <https://gitlab.com/cerfacs/batman>`_ : Statistical analysis for expensive computer codes made easy.
-- `otak <https://github.com/m-balesdent/otak>`_ : Active learning Kriging methods for reliability analysis.
-- `otsmt <https://github.com/m-balesdent/otsmt>`_ : Surrogate models from SMT into OpenTURNS PythonFunctions.
-- `otkerneldesign <https://github.com/efekhari27/otkerneldesign>`_ : Kernel Herding-based designs of experiments.
-- `otchaoskriging <https://github.com/jschueller/otchaoskriging>`_ : Chaos/Kriging metamodels (experimental)
-- `otsliced <https://github.com/openturns/otsliced>`_ : SIR method (experimental)
+- `otsensitivity <https://github.com/tupui/otsensitivity/>`_: sensitivity analysis with density based measures
+- `otshapley <https://github.com/josephmure/otshapley/>`_: compute Shapley effects (fork of `shapley-effects <https://gitlab.com/CEMRACS17/shapley-effects/>`_ which is compatible with python 3.9+)
+- `batman <https://gitlab.com/cerfacs/batman>`_: Statistical analysis for expensive computer codes made easy.
+- `otak <https://github.com/m-balesdent/otak>`_: Active learning Kriging methods for reliability analysis.
+- `otsmt <https://github.com/m-balesdent/otsmt>`_: Surrogate models from SMT into OpenTURNS PythonFunctions.
+- `otkerneldesign <https://github.com/efekhari27/otkerneldesign>`_: Kernel Herding-based designs of experiments.
+- `otchaoskriging <https://github.com/jschueller/otchaoskriging>`_: Chaos/Kriging metamodels (experimental)
+- `otsliced <https://github.com/openturns/otsliced>`_: SIR method (experimental)
 
 Installation
 ------------
 
 Some of these modules are available on pypi:
 
-```
-    pip install otbenchmark
-    pip install othdrplot
+```bash
+pip install otbenchmark
+pip install othdrplot
 ```
 
 A tutorial to create a Python package with OpenTURNS Python modules is provided at:
