@@ -6,7 +6,7 @@ Modules
 - `otfftw <https://github.com/openturns/otfftw>`_ : Fast Fourier Transform algorithm (e.g. for stochastic processes) using `FFTW <http://www.fftw.org/>`_
 - `otfmi <http://openturns.github.io/otfmi/master/>`_ : FMI models manipulation using `PyFMI <https://pypi.python.org/pypi/PyFMI>`_
 - `otmixmod <https://github.com/openturns/otmixmod>`_ : build mixtures of a multivariate Normal distribution from a sample
-- `otmorris <http://openturns.github.io/otmorris/master/>`_ : Morris screening method module (`Documentation <https://openturns.github.io/otmorris/master/>`_)
+- `otmorris <http://openturns.github.io/otmorris/master/>`_ : Morris screening method module
 - `otpmml <https://github.com/openturns/otpmml>`_ : manages PMML files for meta-modeling exchanges
 - `otpod <http://openturns.github.io/otpod/master/>`_: A module to build Probability of Detection for Non Destructive Testing
 - `otrobopt <http://openturns.github.io/otrobopt/master/>`_: robust optimization
