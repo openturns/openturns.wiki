@@ -56,7 +56,7 @@ Following 2023 presentation, best practices are now deployed to make most realis
 
 The OtFMI (https://github.com/openturns/otfmi) module provides to OpenTURNS users a seamless interface for using models in the Functional Mockup Unit (FMU) exchange format. An FMU is a container specified by the Functional Mockup Interface (FMI, https://fmi-standard.org/) akin to the wrappers familiar to the OpenTURNS’ community. Initiated by the Modelica Association community, the FMI standard is actively developed by a dedicated team and supported for import and/or export by more than 200 tools (https://fmi-standard.org/tools/). It has become the de facto leading standard to exchange dynamic simulation models, beyond the sole Modelica based models. Recent developments by the OpenTURNS team (Phimeca and EDF) added features to OtFMI for exporting OpenTURNS functions as FMU, as well as direct inclusion of arbitrary Python function in Modelica models. We will give an overview of the FMI–Python ecosystem and illustrate the potential of OtFMI through typical use cases.
 
-**Constraint Design of Experiments & Adaptive Sampling**: E. Curtius (Airbus)
+**Constraint Design of Experiments & Adaptive Sampling**, E. Curtius (Airbus)
 
 How to reduce the overall number of calculations necessary to describe a high dimensional design space by using Constraint Design of Experiments & Adaptive Sampling.
 
@@ -68,6 +68,6 @@ When a radar wave illuminates an object, it reflects back; the energy that is re
 
 The construction of numerical designs of experiments is an essential part of uncertainty quantification, both used to build space-filling learning sets for surrogate models and to propagate uncertainties efficiently. Kernel-based sampling techniques have emerged in the machine learning community as a flexible and powerful alternative to the historical design of experiments methods natively implemented in OpenTURNS (e.g., Monte Carlo, quasi-Monte Carlo, or Latin hypercube sampling). For example, the so-called "kernel herding" algorithm relies on a dissimilarity measure (called "maximum mean discrepancy") to iteratively build a sample according to a target distribution or a target dataset. The Python module named "otkerneldesign" proposes a greedy implementation of this algorithm, using core OpenTURNS objects such as its covariance models. In this talk, we will first introduce the methodology of kernel herding and then present the otkerneldesign module and its documentation.
 
-**Benchmark of integrated solutions for uncertainty quantification**: B. Kerleguer (CEA)
+**Benchmark of integrated solutions for uncertainty quantification**, B. Kerleguer (CEA)
 
 The need for uncertainty quantification in simulation code is already well established among openTURNS users. However, there are now a wide variety of tools available for carrying out these studies. The question of the ‘best’ tool therefore arises. The aim of this presentation is to take a look at these tools, in particular those with advanced HCI. Various elements of the ABCD method will be covered. The focus will be on physical problems or problems related to physical problems.
