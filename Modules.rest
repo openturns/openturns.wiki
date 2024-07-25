@@ -12,6 +12,7 @@ Modules
 - `otrobopt <http://openturns.github.io/otrobopt/master/>`_: robust optimization
 - `otsvm <http://openturns.github.io/otsvm/master/>`_: Support Vector regression and classification with `libsvm <http://www.csie.ntu.edu.tw/~cjlin/libsvm/>`_
 - `otwrapy <http://openturns.github.io/otwrapy/master/>`_: Python wrapper tools
+- `otbenchmark <https://github.com/mbaudin47/otbenchmark>`_: benchmark problems for reliability and sensitivity analysis
 
 Installation
 ------------
@@ -45,7 +46,6 @@ make install
 
 Other modules
 =============
-- `otbenchmark <https://github.com/mbaudin47/otbenchmark>`_: benchmark problems for reliability and sensitivity analysis
 - `othdrplot <https://github.com/mbaudin47/othdrplot>`_: high density region algorithm for functional outlier detection
 - `otsurrogate <https://github.com/mbaudin47/otsurrogate>`_: surrogate metamodels
 - `otsklearn <https://github.com/openturns/otsklearn>`_: metamodels with the scikit-learn estimator API (fit/predict)
