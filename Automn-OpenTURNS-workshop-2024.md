@@ -10,8 +10,10 @@ The goal of the Automn OpenTURNS Workshop is to fix existing issues. The goal of
 - [There is no method to compute the outer product of two Points](https://github.com/openturns/openturns/issues/2663)
 
 ## Team closes obsolete issues
-This team closes issues which are not activate anymore.
-TODO: who?
+This team closes issues which are not active anymore.
+- https://github.com/openturns/openturns/issues/2626
+- https://github.com/openturns/openturns/issues/2454
+- https://github.com/openturns/openturns/issues/2453
 
 ## To be defined
 
