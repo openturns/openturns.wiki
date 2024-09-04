@@ -11,9 +11,11 @@ The goal of the Automn OpenTURNS Workshop is to fix existing issues. The goal of
 
 ## Team closes obsolete issues
 This team closes issues which are not active anymore.
-- https://github.com/openturns/openturns/issues/2626
-- https://github.com/openturns/openturns/issues/2454
-- https://github.com/openturns/openturns/issues/2453
+- https://github.com/openturns/openturns/issues/2626 : to be discussed at the next meeting
+- https://github.com/openturns/openturns/issues/2454 : fixed
+- https://github.com/openturns/openturns/issues/2453 : fixed
+- https://github.com/openturns/openturns/issues/1102 : fixed
+- https://github.com/openturns/openturns/issues/1218 : closed
 
 ## To be defined
 
