@@ -2,11 +2,14 @@
 
 ## Upcoming events
 
+**2025**:
+* [[User day #18 2025]]
+
+## Past events
+
 **2024**:
 * [[User day #17 2024]]
 * [[Automn OpenTURNS workshop 2024]]
-
-## Past events
 
 **2023**:
 * [[UQ Training Sept oct 2023]]
