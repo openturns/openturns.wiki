@@ -25,7 +25,7 @@ To register: https://evenium.events/tbjxctcg
 
 - 13h30 - 15h45: Studies OpenTURNS inside (1/2)
    - *Essentially exact Bayesian estimation of the Gutenberg-Richter model - Application to the Elsinore fault*: P. Arroucau, G. Daniel (EDF TEGG), A. Dutfoy (EDf R\&D)
-   - *Uncertainty Cat*: M. Legkovskis
+   - *Uncertainty Cat*: M. Legkovskis (University of Warwick). UncertaintyCat is an interactive application designed to make Uncertainty Quantification (UQ) accessible to everyone! Whether you're an engineer, data scientist, or researcher, UncertaintyCat simplifies complex UQ techniques, providing AI-driven insights and a user-friendly interface.
    - to be defined
    - to be defined
    - to be defined
