@@ -14,7 +14,7 @@ To register: https://evenium.events/tbjxctcg
 8h30-9h30: Breakfast
 
 - 9h30-10h: *Introduction*, Th. Yalamas (Phimeca Chief Officer)
-- 10h-11h: *Sequential Monte Carlo*, N. Chopin (ENSAE)
+- 10h-11h: *Sequential Monte Carlo methods*, N. Chopin (ENSAE)
 - 11h-12h: 
    - New Features of OpenTURNS 1.24 and 1.25 and of Persalys: J. Schueller (Phimeca).
    - New Features on conditional modelling: A. Dutfoy (EDF)
