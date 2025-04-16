@@ -6,40 +6,47 @@ The slides will be in english and we will speak english if necessary.
 
 
 
-To register: https://evenium.events/2nkxcpc3/
+To register: https://evenium.events/tbjxctcg
 
 
 **Program**:
 
 8h30-9h30: Breakfast
 
-- 9h30-10h: *Introduction*, Y. Deleris (Airbus Research Manager)
-- 10h-11h: *Statistical Modelling of Extreme Values*, S. Girard (INRIA Alpes)
+- 9h30-10h: *Introduction*, Th. Yalamas (Phimeca Chief Officer)
+- 10h-11h: *Sequential Monte Carlo*, N. Chopin (ENSAE)
 - 11h-12h: 
-   - New Features of OpenTURNS 1.22 and 1.23 and of Persalys: J. Schueller, G. Garcia (Phimeca).
-   - Sampling under constraints: R. Lebrun (Airbus)
-   - New Features on extreme values modelling: A. Dutfoy (EDF)
-   - Focus on the calibration capabilities of OpenTURNS : M. Baudin (EDF)
+   - New Features of OpenTURNS 1.24 and 1.25 and of Persalys: J. Schueller (Phimeca).
+   - New Features on conditional modelling: A. Dutfoy (EDF)
+   - to be defined
+   - Focus on : to be completed
 
-12h-13h30: Lunch with Persalys demonstration (G. Garcia)
+12h-13h30: Lunch with Persalys demonstration (to be defined)
 
 - 13h30 - 15h45: Studies OpenTURNS inside (1/2)
-   - *Sensitivity Analyses of a Multi-Physics Long-Term Clogging Model For Steam Generators*: V. Chabridon (EDF R\&D)
-   - *Use of OpenTURNS for Uncertainty Treatment in Hydro-Sediment Modelling*: F. Ben SAID (EDF R\&D)
-   - *Automotive Reliability Engineering with OpenTURNS : the Phimeca product for Renault : StaRe (STAtistical REliability)*: G. Garcia (Phimeca), N. Bachelier (Renault)
-   - *OtFMI: standard container for exchange of dynamic simulation models*: S.Girard (Phimeca)
-   - *Constraint Design of Experiments & Adaptive Sampling*: I. Curtius (Airbus)
+   - *Essentially exact Bayesian estimation of the Gutenberg-Richter model - Application to the Elsinore fault*: P. Arroucau, G. Daniel (EDF TEGG), A. Dutfoy (EDf R\&D)
+   - *Uncertainty Cat*: M. Legkovskis
+   - to be defined
+   - to be defined
+   - to be defined
 
 15h45 - 16h15: Gourmet break
 
 - 16h15 - 17h25: Studies OpenTURNS inside (2/2)
-   - *Surrogate Modeling of High-Fidelity Radar Cross Section Simulation Using OpenTURNS PCE*: T. Gricourt (ONERA)
-   - *otkerneldesign: an OpenTURNS module for kernel-based design of experiments*: E. Fekhari (EDF R\&D)
-   - *Benchmark of integrated solutions for uncertainty quantification*: B. Kerleguer (CEA)
+   - to be defined
+   - to be defined
+   - to be defined
 
 
 Presentations will be available at https://github.com/openturns/presentation#openturns-presentations
 
 **Abstracts**:
 
-**Sensitivity Analyses of a Multi-Physics Long-Term Clogging Model For Steam Generators**: V. Chabridon (EDF R\&D)
+**Essentially exact Bayesian estimation of the Gutenberg-Richter model - Application to the Elsinore fault**: P. Arroucau, G. Daniel (EDF TEGG), A. Dutfoy (EDf R\&D)
+
+Probabilistic Seismic Hazard Assessment (PSHA) studies estimate the probability of earthquake-induced ground motion exceeding a specified threshold, based on an earthquake occurrence law and a magnitude distribution law for the region under consideration. These laws can be fitted to data collected in a seismic catalog: these fits are purely statistical and incorporate no physical information. 
+
+More and more PSHA studies are focusing on a particular site and fitting seismic recurrence models caused by a particular fault. It is possible to incorporate geological knowledge related to the fault concerned into the estimation of recurrence models: the average slip rate of the fault and the rate of release of seismic energy.
+We adopt a Bayesian approach that takes into account prior information on geological parameters, provided by the expert. The Bayesian approach readjusts the prior laws by taking into account information from the seismic catalog data. We calculate the normalization constant of the posterior laws, thus avoiding the use of MCMC-type algorithms whose parameterization is tricky.
+
+We apply the approach to the Elsinore fault (USA). The results are compared with those obtained by maximizing the likelihood of a model on seismic catalog data without additional information on seismic parameters.
