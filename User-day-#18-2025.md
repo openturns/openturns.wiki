@@ -18,14 +18,14 @@ To register: https://evenium.events/tbjxctcg
 - 11h-12h: 
    - New Features of OpenTURNS 1.24 and 1.25 and of Persalys: J. Schueller (Phimeca).
    - New Features on conditional modelling: A. Dutfoy (EDF)
-   - to be defined
-   - Focus on : to be completed
+   - New API for Gaussian Process Approximation: S. Haddad (Airbus)
+   - Focus on : *Adaptive Simulation Methods for Reliability*: L. Brevault \& M. Balesdent (ONERA)
 
 12h-13h30: Lunch with Persalys demonstration (to be defined)
 
 - 13h30 - 15h45: Studies OpenTURNS inside (1/2)
    - *Essentially exact Bayesian estimation of the Gutenberg-Richter model - Application to the Elsinore fault*: P. Arroucau, G. Daniel (EDF TEGG), A. Dutfoy (EDF R\&D)
-   - *Uncertainty Cat*: M. Legkovskis (University of Warwick). UncertaintyCat is an interactive application designed to make Uncertainty Quantification (UQ) accessible to everyone! Whether you're an engineer, data scientist, or researcher, UncertaintyCat simplifies complex UQ techniques, providing AI-driven insights and a user-friendly interface.
+   - *Uncertainty Cat*: M. Legkovskis (University of Warwick).
    - to be defined
    - to be defined
    - to be defined
@@ -33,7 +33,7 @@ To register: https://evenium.events/tbjxctcg
 15h45 - 16h15: Gourmet break
 
 - 16h15 - 17h25: Studies OpenTURNS inside (2/2)
-   - to be defined
+   - *Parameters Uncertainty for Metocean Analysis: linear regression model between wave height observations and model*: G. Mehlman (EDF Renewables - EDF UK)
    - to be defined
    - to be defined
 
@@ -42,7 +42,11 @@ Presentations will be available at https://github.com/openturns/presentation#ope
 
 **Abstracts**:
 
-**Essentially exact Bayesian estimation of the Gutenberg-Richter model - Application to the Elsinore fault**: P. Arroucau, G. Daniel (EDF TEGG), A. Dutfoy (EDf R\&D)
+**Uncertainty Cat**: M. Legkovskis (University of Warwick). 
+
+UncertaintyCat is an interactive application designed to make Uncertainty Quantification (UQ) accessible to everyone! Whether you're an engineer, data scientist, or researcher, UncertaintyCat simplifies complex UQ techniques, providing AI-driven insights and a user-friendly interface.
+
+**Essentially exact Bayesian estimation of the Gutenberg-Richter model - Application to the Elsinore fault**: P. Arroucau, G. Daniel (EDF TEGG), A. Dutfoy (EDF R\&D)
 
 Probabilistic Seismic Hazard Assessment (PSHA) studies estimate the probability of earthquake-induced ground motion exceeding a specified threshold, based on an earthquake occurrence law and a magnitude distribution law for the region under consideration. These laws can be fitted to data collected in a seismic catalog: these fits are purely statistical and incorporate no physical information. 
 
