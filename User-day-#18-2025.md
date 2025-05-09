@@ -24,19 +24,18 @@ To register: https://evenium.events/tbjxctcg
 12h-13h30: Lunch with Persalys demonstration (to be defined)
 
 - 13h30 - 15h45: Studies OpenTURNS inside (1/2)
-   - *Essentially exact Bayesian estimation of the Gutenberg-Richter model - Application to the Elsinore fault*: P. Arroucau, G. Daniel (EDF TEGG), A. Dutfoy (EDF R\&D)
    - *Uncertainty Cat*: M. Legkovskis (University of Warwick).
+   - *Essentially exact Bayesian estimation of the Gutenberg-Richter model - Application to the Elsinore fault*: P. Arroucau, G. Daniel (EDF TEGG), A. Dutfoy (EDF R\&D)
    - to be defined
    - to be defined
-   - to be defined
+   - *oticscream*: J. Mure (EDf R\&D), V. Chabridon (EDF R\&D)
 
 15h45 - 16h15: Gourmet break
 
 - 16h15 - 17h25: Studies OpenTURNS inside (2/2)
-   - *Parameters Uncertainty for Metocean Analysis: linear regression model between wave height observations and model*: G. Mehlman (EDF Renewables - EDF UK)
+   - *Parameters Uncertainty for Metocean Analysis - Wave height time series analysis: calibration with respect buoys observations and extreme value analysis*: G. Mehlman (EDF Renewables - EDF UK)
+   - *otbenchmark: a framework to create use-cases associated with reference values*: M. Baudin (EDF)
    - to be defined
-   - to be defined
-
 
 Presentations will be available at https://github.com/openturns/presentation#openturns-presentations
 
@@ -54,3 +53,16 @@ More and more PSHA studies are focusing on a particular site and fitting seismic
 We adopt a Bayesian approach that takes into account prior information on geological parameters, provided by the expert. The Bayesian approach readjusts the prior laws by taking into account information from the seismic catalog data. We calculate the normalization constant of the posterior laws, thus avoiding the use of MCMC-type algorithms whose parameterization is tricky.
 
 We apply the approach to the Elsinore fault (USA). The results are compared with those obtained by maximizing the likelihood of a model on seismic catalog data without additional information on seismic parameters.
+
+**Parameters Uncertainty for Metocean Analysis - Wave height time series analysis: calibration with respect buoys observations and extreme value analysis**: G. Mehlman (EDF Renewables - EDF UK)
+
+Wave height is a key parameter for site assessment and design of the future asset we intend to build. Several datasets are available to gather the timeseries required for the study of normal and extreme conditions. In-situ buoy measurements are the most trusted sources of data but are limited in space and time. Reanalysis datasets are then used to have a longer period at different locations after a calibration with the buoy data. The project aims at quantifying the uncertainty on the final wave height used for normal conditions, by looking at the propagation of the sensors error and the uncertainty in the Linear Model used for calibration. The results are then used to estimate the uncertainty on the return period for the extreme events analysis. OpenTURNS is used to first assess the uncertainty on the Linear Model and then to perform the extreme events analysis. 
+
+**otbenchmark: a framework to create use-cases associated with reference values**: M. Baudin (EDF)
+
+The goal of this project is to provide benchmark classes for OpenTURNS. It provides a framework to create use-cases which are associated with reference values. Such a benchmark problem may be used in order to check that a given algorithm works as expected and to measure its performance in terms of accuracy and speed.
+
+Two categories of benchmark classes are currently provided:
+
+- reliability problems, i.e. estimating the probability that the output of a function is less than a threshold,
+- sensitivity problems, i.e. estimating sensitivity indices, for example Sobol' indices.
