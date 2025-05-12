@@ -14,7 +14,7 @@ To register: https://evenium.events/tbjxctcg
 8h30-9h30: Breakfast
 
 - 9h30-10h: *Introduction*, Th. Yalamas (Phimeca Chief Officer)
-- 10h-11h: *Sequential Monte Carlo methods*, N. Chopin (ENSAE)
+- 10h-11h: *The Surprisingly Overlooked Efficiency of Sequential Monte Carlo (and how to make it even more efficient)*, N. Chopin (ENSAE)
 - 11h-12h: 
    - New Features of OpenTURNS 1.24 and 1.25 and of Persalys: J. Schueller (Phimeca).
    - New Features on conditional modelling: A. Dutfoy (EDF)
@@ -40,6 +40,12 @@ To register: https://evenium.events/tbjxctcg
 Presentations will be available at https://github.com/openturns/presentation#openturns-presentations
 
 **Abstracts**:
+
+**The Surprisingly Overlooked Efficiency of SMC (and how to make it even more efficient)**: N. Chopin (ENSAE)
+
+This talk will present an overview of SMC samplers, which are algorithms to sample recursively from a sequence of distribution, and approximate their normalising constants. As I shall explain, they are also useful when one wishes to sample from a single target distribution. 
+I will also cover recent advances in SMC samplers, such as waste-free SMC (based on joint work with Hai-Dang Dau), and their connection to mirror gradient descent. I will also present briefly particles, a python package that may be used to implement SMC samplers.
+
 
 **Uncertainty Cat**: M. Legkovskis (University of Warwick). 
 
