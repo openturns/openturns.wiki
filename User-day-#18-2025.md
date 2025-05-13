@@ -26,7 +26,7 @@ To register: https://evenium.events/tbjxctcg
 - 13h30 - 15h45: Studies OpenTURNS inside (1/2)
    - *Uncertainty Cat*: M. Legkovskis (University of Warwick).
    - *Essentially exact Bayesian estimation of the Gutenberg-Richter model - Application to the Elsinore fault*: P. Arroucau, G. Daniel (EDF TEGG), A. Dutfoy (EDF R\&D)
-   - to be defined
+   - *Active learning and optimization under uncertainty using OpenTURNSto be defined*: Matthias De Lozzo, Clément Laboulfie (IRT Saint Exupéry)
    - to be defined
    - *oticscream*: J. Mure (EDf R\&D), V. Chabridon (EDF R\&D)
 
@@ -45,6 +45,10 @@ Presentations will be available at https://github.com/openturns/presentation#ope
 
 This talk will present an overview of SMC samplers, which are algorithms to sample recursively from a sequence of distribution, and approximate their normalising constants. As I shall explain, they are also useful when one wishes to sample from a single target distribution. 
 I will also cover recent advances in SMC samplers, such as waste-free SMC (based on joint work with Hai-Dang Dau), and their connection to mirror gradient descent. I will also present briefly particles, a python package that may be used to implement SMC samplers.
+
+**Active learning and optimization under uncertainty using OpenTURNSto be defined**: Matthias De Lozzo, Clément Laboulfie (IRT Saint Exupéry)
+
+GEMSEO is an open source Python library to automate multidisciplinary processes, starting with multidisciplinary design optimization (MDO) ones. It relies on specialized libraries, such as OpenTURNS for design of experiments, machine learning and uncertainty quantification. Recently, it has been enhanced with optimization under uncertainty and active learning capabilities. To do this, GEMSEO uses OpenTURNS features in an advanced way, such as polynomial chaos expansion, Gaussian process regression and iterative estimation of statistics. In this presentation, we briefly recall what GEMSEO is, describe the new features and illustrate the latter on two use cases. The first one is an academic MDO problem consisting in maximizing the range of an aircraft under constraints and uncertainties, while the second one consists in estimating the 10% quantile of a material's strength for fail safe structures. We end the presentation with the use of surrogate-based control variates, which has enabled us to estimate sampling statistics more accurately, including sensitivity indices.
 
 
 **Uncertainty Cat**: M. Legkovskis (University of Warwick). 
