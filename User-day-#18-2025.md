@@ -18,6 +18,7 @@ To register: https://evenium.events/tbjxctcg
 - 11h-12h: 
    - New Features of OpenTURNS 1.24 and 1.25 and of Persalys: J. Schueller (Phimeca).
    - New Features on conditional modelling: A. Dutfoy (EDF)
+   - New Features on Quantile estimation: M. Baudin (EDF)
    - New API for Gaussian Process Approximation: S. Haddad (Airbus)
    - Focus on : *Adaptive Simulation Methods for Reliability*: L. Brevault \& M. Balesdent (ONERA)
 
@@ -27,14 +28,14 @@ To register: https://evenium.events/tbjxctcg
    - *Uncertainty Cat*: M. Legkovskis (University of Warwick).
    - *Essentially exact Bayesian estimation of the Gutenberg-Richter model - Application to the Elsinore fault*: P. Arroucau, G. Daniel (EDF TEGG), A. Dutfoy (EDF R\&D)
    - *Active learning and optimization under uncertainty using OpenTURNS*: Matthias De Lozzo, Clément Laboulfie (IRT Saint Exupéry)
-   - to be defined
-   - *oticscream*: J. Mure (EDf R\&D), V. Chabridon (EDF R\&D)
+   - *oticscream*: J. Mure (EDF R\&D), V. Chabridon (EDF R\&D)
+   - *Adaptation to flood hazard assessment of the ICSCREAM methodology for the screening, metamodeling and penalizing of uncertain factors*: M. Keller, F. Delcoigne, C. Goeury (EDF R&D)
 
 15h45 - 16h15: Gourmet break
 
 - 16h15 - 17h25: Studies OpenTURNS inside (2/2)
    - *Parameters Uncertainty for Metocean Analysis - Wave height time series analysis: calibration with respect buoys observations and extreme value analysis*: G. Mehlman (EDF Renewables - EDF UK)
-   - *otbenchmark: a framework to create use-cases associated with reference values*: M. Baudin (EDF)
+   - to be defined: 
    - to be defined
 
 Presentations will be available at https://github.com/openturns/presentation#openturns-presentations
@@ -68,11 +69,8 @@ We apply the approach to the Elsinore fault (USA). The results are compared with
 
 Wave height is a key parameter for site assessment and design of the future asset we intend to build. Several datasets are available to gather the timeseries required for the study of normal and extreme conditions. In-situ buoy measurements are the most trusted sources of data but are limited in space and time. Reanalysis datasets are then used to have a longer period at different locations after a calibration with the buoy data. The project aims at quantifying the uncertainty on the final wave height used for normal conditions, by looking at the propagation of the sensors error and the uncertainty in the Linear Model used for calibration. The results are then used to estimate the uncertainty on the return period for the extreme events analysis. OpenTURNS is used to first assess the uncertainty on the Linear Model and then to perform the extreme events analysis. 
 
-**otbenchmark: a framework to create use-cases associated with reference values**: M. Baudin (EDF)
+**Adaptation to flood hazard assessment of the ICSCREAM methodology for the screening, metamodeling and penalizing of uncertain factors**: M. Keller, F. Delcoigne, C. Geiury (EDF R&D) 
 
-The goal of this project is to provide benchmark classes for OpenTURNS. It provides a framework to create use-cases which are associated with reference values. Such a benchmark problem may be used in order to check that a given algorithm works as expected and to measure its performance in terms of accuracy and speed.
+This work aims to develop generic and operational methods for flood risk assessment and its relationship to human systems and activities. Specifically, we deal with the probabilistic quantification of flooding risk , which is crucial for power plants. Indeed, EDF must comply with constraints, which imply demonstrating the resilience of its power plants with respect to penalizing scenarios, and the definition of such scenarios.
 
-Two categories of benchmark classes are currently provided:
-
-- reliability problems, i.e. estimating the probability that the output of a function is less than a threshold,
-- sensitivity problems, i.e. estimating sensitivity indices, for example Sobol' indices.
+To address these challenges, a R&D task force was formed with the experts in charge of maintaining and developing the open-source openTELEMAC  hydro-informatic system for use in the field of free-surface flows, on the one hand, and those involved with the development of UQ methodologies for industrial risk assessment, and their implementation in Open TURNS, on the other hand. Our first action was to test and adapt the ICSCREAM methodology, initially developed for the definition of penalizing scenarios in thermohydraulic assessment, to the context of hydraulic flooding risk, in comparison with the current methodology. We summarize our findings in this talk."
