@@ -34,7 +34,7 @@ To register: https://evenium.events/tbjxctcg
 15h45 - 16h15: Gourmet break
 
 - 16h15 - 17h25: Studies OpenTURNS inside (2/2)
-   - *Parameters Uncertainty for Metocean Analysis - Wave height time series analysis: calibration with respect buoys observations and extreme value analysis*: G. Mehlman (EDF Renewables - EDF UK)
+   - *Parameters Uncertainty for Metocean Analysis - Wave height time series analysis: calibration with respect to buoys observations and extreme value analysis*: G. Mehlman (EDF Renewables - EDF UK)
    - to be defined: 
    - to be defined
 
@@ -65,7 +65,7 @@ We adopt a Bayesian approach that takes into account prior information on geolog
 
 We apply the approach to the Elsinore fault (USA). The results are compared with those obtained by maximizing the likelihood of a model on seismic catalog data without additional information on seismic parameters.
 
-**Parameters Uncertainty for Metocean Analysis - Wave height time series analysis: calibration with respect buoys observations and extreme value analysis**: G. Mehlman (EDF Renewables - EDF UK)
+**Parameters Uncertainty for Metocean Analysis - Wave height time series analysis: calibration with respect tobuoys observations and extreme value analysis**: G. Mehlman (EDF Renewables - EDF UK)
 
 Wave height is a key parameter for site assessment and design of the future asset we intend to build. Several datasets are available to gather the timeseries required for the study of normal and extreme conditions. In-situ buoy measurements are the most trusted sources of data but are limited in space and time. Reanalysis datasets are then used to have a longer period at different locations after a calibration with the buoy data. The project aims at quantifying the uncertainty on the final wave height used for normal conditions, by looking at the propagation of the sensors error and the uncertainty in the Linear Model used for calibration. The results are then used to estimate the uncertainty on the return period for the extreme events analysis. OpenTURNS is used to first assess the uncertainty on the Linear Model and then to perform the extreme events analysis. 
 
