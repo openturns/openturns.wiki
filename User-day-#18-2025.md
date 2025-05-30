@@ -35,7 +35,7 @@ To register: https://evenium.events/tbjxctcg
 
 - 16h15 - 17h25: Studies OpenTURNS inside (2/2)
    - *Parameters Uncertainty for Metocean Analysis - Wave height time series analysis: calibration with respect to buoys observations and extreme value analysis*: G. Mehlman (EDF Renewables - EDF UK)
-   - Presenttaion from PhiMeca - SAFRAN 
+   - Presentation from PhiMeca - SAFRAN 
    - to be defined
 
 Presentations will be available at https://github.com/openturns/presentation#openturns-presentations
