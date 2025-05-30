@@ -28,7 +28,7 @@ To register: https://evenium.events/tbjxctcg
    - *Uncertainty Cat*: M. Legkovskis (University of Warwick).
    - *Essentially exact Bayesian estimation of the Gutenberg-Richter model - Application to the Elsinore fault*: P. Arroucau, G. Daniel (EDF TEGG), A. Dutfoy (EDF R\&D)
    - *Active learning and optimization under uncertainty using OpenTURNS*: Matthias De Lozzo, Clément Laboulfie (IRT Saint Exupéry)
-   - *oticscream*: J. Mure (EDF R\&D), V. Chabridon (EDF R\&D)
+   - *OpenTURNS module ICSCREAM: Identification of penalizing Configurations using SCREening And Metamodel*: J. Mure, V. Chabridon (EDF R\&D)
    - *Adaptation to flood hazard assessment of the ICSCREAM methodology for the screening, metamodeling and penalizing of uncertain factors*: M. Keller, F. Delcoigne, C. Goeury (EDF R&D)
 
 15h45 - 16h15: Gourmet break
@@ -68,6 +68,26 @@ We apply the approach to the Elsinore fault (USA). The results are compared with
 **Parameters Uncertainty for Metocean Analysis - Wave height time series analysis: calibration with respect tobuoys observations and extreme value analysis**: G. Mehlman (EDF Renewables - EDF UK)
 
 Wave height is a key parameter for site assessment and design of the future asset we intend to build. Several datasets are available to gather the timeseries required for the study of normal and extreme conditions. In-situ buoy measurements are the most trusted sources of data but are limited in space and time. Reanalysis datasets are then used to have a longer period at different locations after a calibration with the buoy data. The project aims at quantifying the uncertainty on the final wave height used for normal conditions, by looking at the propagation of the sensors error and the uncertainty in the Linear Model used for calibration. The results are then used to estimate the uncertainty on the return period for the extreme events analysis. OpenTURNS is used to first assess the uncertainty on the Linear Model and then to perform the extreme events analysis. 
+
+**OpenTURNS module ICSCREAM: Identification of penalizing Configurations using SCREening And Metamodel**: J. Mure, V. Chabridon (EDF R\&D)
+
+In the framework of risk assessment in nuclear accident analysis, best-estimate computer
+codes, associated to a probabilistic modeling of the uncertain input variables, are used
+to estimate safety margins. A first step is often to identify the critical configurations (or
+penalizing, in the sense of a prescribed safety margin) of several input parameters (called
+“scenario inputs”), under the uncertainty on the other input parameters. However, the
+large CPUtime cost of most of the codes involves to develop highly efficient strategies.
+To achieve it with a very large number of inputs and from a small-size sample of simula-
+tions, a specific and original methodology, called ICSCREAM (Identification of penalizing
+Configurations using SCREening And Metamodel), has been proposed. The screening
+of influential inputs is based on an advanced global sensitivity analysis indices, namely
+the Hilbert-Schmidt Independence Criterion. Then, a Gaussian process metamodel is
+sequentially built and used to estimate, within a Bayesian framework, the conditional
+probabilities of exceeding a high-level threshold, according to the scenario inputs. The
+efficiency of this methodology is illustrated on a high-dimensional (hundred inputs) use
+case simulating an accident of primary coolant loss in a pressurized water reactor. The
+study focuses on the peak cladding temperature (PCT) and critical configurations are
+defined by exceeding the 90%-quantile of PCT.
 
 **Adaptation to flood hazard assessment of the ICSCREAM methodology for the screening, metamodeling and penalizing of uncertain factors**: M. Keller, F. Delcoigne, C. Geiury (EDF R&D) 
 
