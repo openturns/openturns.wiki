@@ -35,7 +35,7 @@ To register: https://evenium.events/tbjxctcg
 
 - 16h15 - 17h25: Studies OpenTURNS inside (2/2)
    - *Parameters Uncertainty for Metocean Analysis - Wave height time series analysis: calibration with respect to buoys observations and extreme value analysis*: G. Mehlman (EDF Renewables - EDF UK)
-   - Presentation from PhiMeca - SAFRAN 
+   - *Study of uncertainty propagation and sensitivity analysis in the simulation chain of an additive manufacturing process*: O. Braydi (PHIMECA) 
    - to be defined
 
 Presentations will be available at https://github.com/openturns/presentation#openturns-presentations
@@ -93,4 +93,10 @@ defined by exceeding the 90%-quantile of PCT.
 
 This work aims to develop generic and operational methods for flood risk assessment and its relationship to human systems and activities. Specifically, we deal with the probabilistic quantification of flooding risk , which is crucial for power plants. Indeed, EDF must comply with constraints, which imply demonstrating the resilience of its power plants with respect to penalizing scenarios, and the definition of such scenarios.
 
-To address these challenges, a R&D task force was formed with the experts in charge of maintaining and developing the open-source openTELEMAC  hydro-informatic system for use in the field of free-surface flows, on the one hand, and those involved with the development of UQ methodologies for industrial risk assessment, and their implementation in Open TURNS, on the other hand. Our first action was to test and adapt the ICSCREAM methodology, initially developed for the definition of penalizing scenarios in thermohydraulic assessment, to the context of hydraulic flooding risk, in comparison with the current methodology. We summarize our findings in this talk."
+To address these challenges, a R&D task force was formed with the experts in charge of maintaining and developing the open-source openTELEMAC  hydro-informatic system for use in the field of free-surface flows, on the one hand, and those involved with the development of UQ methodologies for industrial risk assessment, and their implementation in Open TURNS, on the other hand. Our first action was to test and adapt the ICSCREAM methodology, initially developed for the definition of penalizing scenarios in thermohydraulic assessment, to the context of hydraulic flooding risk, in comparison with the current methodology. We summarize our findings in this talk.
+
+**Study of uncertainty propagation and sensitivity analysis in the simulation chain of an additive manufacturing process**: O. Braydi (PHIMECA)
+
+Safran Additive Manufacturing Campus engaged Phimeca to develop an uncertainty propagation chain based on a hybrid simulation model for the additive manufacturing process. The objective was to identify the most influential parameters in the model and thereby gain better control over the process. The hybrid model consists of two intermediate models. The inputs of the first model are scalar values, and its outputs are correlated 3D fields. These output fields serve as the inputs for the second model, which produces scalar parameters as final outputs. Phimeca conducted the study and developed several Python scripts, mainly using the OpenTURNS library, to construct probabilistic models for the uncertain scalar input parameters, design and compute a Design of Experiments (DoE) to build and validate a Kriging metamodel that replaces the first intermediate model, and approximate the second model using a combination of Principal Component Analysis (PCA) and Polynomial Chaos Expansion (PCE) metamodeling. Finally, two sensitivity analyses were performed: a Sobol sensitivity analysis for the first model, and a Shapley sensitivity analysis for the second model, using the otshapley module.
+
+
