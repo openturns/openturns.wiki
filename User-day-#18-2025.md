@@ -89,7 +89,7 @@ case simulating an accident of primary coolant loss in a pressurized water react
 study focuses on the peak cladding temperature (PCT) and critical configurations are
 defined by exceeding the 90%-quantile of PCT.
 
-**Adaptation to flood hazard assessment of the ICSCREAM methodology for the screening, metamodeling and penalizing of uncertain factors**: M. Keller, F. Delcoigne, C. Geiury (EDF R&D) 
+**Adaptation to flood hazard assessment of the ICSCREAM methodology for the screening, metamodeling and penalizing of uncertain factors**: M. Keller, F. Delcoigne, C. Goeury (EDF R&D) 
 
 This work aims to develop generic and operational methods for flood risk assessment and its relationship to human systems and activities. Specifically, we deal with the probabilistic quantification of flooding risk , which is crucial for power plants. Indeed, EDF must comply with constraints, which imply demonstrating the resilience of its power plants with respect to penalizing scenarios, and the definition of such scenarios.
 
