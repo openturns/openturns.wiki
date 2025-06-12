@@ -26,9 +26,9 @@ To register: https://evenium.events/tbjxctcg
 
 - 13h30 - 15h45: Studies OpenTURNS inside (1/2)
    - *Uncertainty Cat*: M. Legkovskis (University of Warwick).
+   - *OpenTURNS module ICSCREAM: Identification of penalizing Configurations using SCREening And Metamodel*: J. Mure, V. Chabridon (EDF R\&D)
    - *Essentially exact Bayesian estimation of the Gutenberg-Richter model - Application to the Elsinore fault*: P. Arroucau, G. Daniel (EDF TEGG), A. Dutfoy (EDF R\&D)
    - *Active learning and optimization under uncertainty using OpenTURNS*: Matthias De Lozzo, Clément Laboulfie (IRT Saint Exupéry)
-   - *OpenTURNS module ICSCREAM: Identification of penalizing Configurations using SCREening And Metamodel*: J. Mure, V. Chabridon (EDF R\&D)
    - *Adaptation to flood hazard assessment of the ICSCREAM methodology for the screening, metamodeling and penalizing of uncertain factors*: M. Keller, F. Delcoigne, C. Goeury (EDF R&D)
 
 15h45 - 16h15: Gourmet break
@@ -36,7 +36,6 @@ To register: https://evenium.events/tbjxctcg
 - 16h15 - 17h25: Studies OpenTURNS inside (2/2)
    - *Parameters Uncertainty for Metocean Analysis - Wave height time series analysis: calibration with respect to buoys observations and extreme value analysis*: G. Mehlman (EDF Renewables - EDF UK)
    - *Study of uncertainty propagation and sensitivity analysis in the simulation chain of an additive manufacturing process*: O. Braydi (PHIMECA) 
-   - to be defined
 
 Presentations will be available at https://github.com/openturns/presentation#openturns-presentations
 
