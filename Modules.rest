@@ -60,6 +60,7 @@ Other modules
 - `otkerneldesign <https://github.com/efekhari27/otkerneldesign>`_: Kernel Herding-based designs of experiments.
 - `otchaosgpr <https://github.com/jschueller/otchaosgpr>`_: Chaos/Kriging metamodels (experimental)
 - `otsliced <https://github.com/openturns/otsliced>`_: SIR method (experimental)
+- `otmeshing <https://github.com/openturns/otmeshing>`_: meshing algorithms (experimental)
 
 Installation
 ------------
