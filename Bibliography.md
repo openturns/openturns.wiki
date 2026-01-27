@@ -8,7 +8,7 @@ Some of these papers were found on the following sources:
 
 ## 2022
 
-* Sami Hilal. Thermo-mechanical modelling of the Wire Arc Additive Manufacturing process (WAAM). Mechanics of materials. Université Paris sciences et lettres, 2022. English. NNT : 2022UPSLM021. tel-03868998. [HTML](http://hal.grenoble-em.com/ENSMP_MAT/tel-03868998v1)
+- Sami Hilal. Thermo-mechanical modelling of the Wire Arc Additive Manufacturing process (WAAM). Mechanics of materials. Université Paris sciences et lettres, 2022. English. NNT : 2022UPSLM021. tel-03868998. [HTML](http://hal.grenoble-em.com/ENSMP_MAT/tel-03868998v1)
 - Chen, R., Liang, R., Zhou, L., & Min, J. (2022, August). A Sensitivity Analysis of Condensation Phenomena for a Passive Containment Cooling System by Using Code_Saturne Coupled With OpenTURNS. In International Conference on Nuclear Engineering (Vol. 86434, p. V008T08A034). American Society of Mechanical Engineers.
 - Bryla, P., Ardillon, E., Dumas, A., & Dutfoy-Lebrun, A. (2022, October). Logiciel Persalys-Penstock pour l'estimation de la fiabilité des conduites forcées soumises à la corrosion: développements et applications. In Congrès Lambda Mu 23 «Innovations et maîtrise des risques pour un avenir durable»-23e Congrès de Maîtrise des Risques et de Sûreté de Fonctionnement.
 - Alzahrani, S. M. Estimate of the infection transmissibility of COVID-19 of Saudi Arabia outbreak: Estimation, and Simulating using Markov chain Monte Carlo.
