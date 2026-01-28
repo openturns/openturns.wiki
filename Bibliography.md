@@ -14,34 +14,29 @@ Some of these papers were found on the following sources:
 
 - Jaber, E., Chabridon, V., Remy, E., Baudin, M., Lucor, D., Mougeot, M., & Iooss, B. (2025). Sensitivity analyses of a multiphysics long-term clogging model for steam generators. _International Journal for Uncertainty Quantification_, _15_(1). [Lien](https://doi.org/10.1615/int.j.uncertaintyquantification.2024051489)
 - Lotsu, J. S., Bimpong, G. Y., & Boakye, K. (2025). A Scalable Python-Based Optimization Model for Sustainable Open-Pit Mine Production Scheduling. . https://doi.org/10.20944/preprints202508.1151.v1
-- Moins, T., Arbel, J., Dutfoy, A., & Girard, S. (2025). On the Use of a Local Rˆ to Improve MCMC Convergence Diagnostic. Bayesian Analysis. https://doi.org/10.1214/23-ba1399
 - Bennehard, Q., Carini, M., & Dergham, G. (2025). CFD-driven robust optimization of transonic aerodynamic shapes. Rapport technique. https://hal.science/hal-05465770v1
 - Mostafa, A., Elmar, P., & Klaus-Jürgen, R. (2025). *State-of-the-Art techniques for sensitivity analysis in geochemical modeling: exploring methods and tools: SANGUR : Systematic sensitivity analysis for mechanistic geochemical models using field data from crystalline rock*. Technische Universität Clausthal, Universitätsbibliothek. https://doi.org/10.21268/20251202-0
 - Ari, S., Özçoban, M., & Berilgen, M. (2025). *Zayıf Kumtaşı Biriminde Açılan Bir Şevin Deterministik ve Güvenilirlik Analizleri ile İncelenmesi*. Turkish Journal of Civil Engineering. https://doi.org/10.18400/tjce.1678764
 - Vořechovský, M. (2025). *Reliability analysis of performance functions via adaptive sequential sampling with detection of failure surfaces*. Source inconnue. https://doi.org/10.23967/icossar.2025.094
-- Iaquinta, S., Khazaie, S., Albanna, S., Fréour, S. and Jacquemin, F. (2024), Machine Learning for the Sensitivity Analysis of a Model of the Cellular Uptake of Nanoparticles for the Treatment of Cancer. Int J Numer Meth Biomed Engng, 40: e3878. https://doi.org/10.1002/cnm.3878
+- Moins, T., Arbel, J., Dutfoy, A., & Girard, S. (2025). *On the Use of a Local R² to Improve MCMC Convergence Diagnostic*. Bayesian Analysis. https://doi.org/10.1214/23-ba1399
 
 ## 2024
 
 - Girard, S. (2024). Statistical modelling of extreme values. Rapport technique. https://hal.science/hal-04612813v1
 - Moro, T., Denis, Y., Siddig, N., & Guennec, Y. (2024). *A full product/process numerical workflow based on Skin Model Shapes for tolerancing analysis of an assembly of composite parts*. Procedia CIRP. https://doi.org/10.1016/j.procir.2024.10.015
-- Iaquinta, S., Khazaie, S., Albanna, S., Fréour, S., & Jacquemin, F. (2024). *PREPRINT Machine Learning for the Sensitivity Analysis of a Model of the Cellular Uptake of Nanoparticles for the Treatment of Cancer.*. PubMed. https://doi.org/10.1002/cnm.3878
 - Cochet, S., Caillaux, A., Coster, S., Delvaux, R., Lenain, R., Pipeau, Y., Fournier, Y., Koren, C., Lafaurie, C., Calgaro, B., Patricot, C., Olita, P., Vaglio-Gaudard, C., Hourez, B., Farda, A., Senechal, D., Stutz, C., & Vezzoni, B. (2024). *The Digital Nuclear Reactor Initiative: First steps towards advanced applications*. EPJ Web of Conferences. https://doi.org/10.1051/epjconf/202430205009
 - Braun, M. (2024). *Modélisation réduite et propagation d’incertitudes pour les réseaux d’alimentation en eau potable.*. Oskar-Bordeaux (Universite de Bordeaux). http://www.theses.fr/2019BORD0050/abes
-- Iaquinta, S., Khazaie, S., Albanna, S., Fréour, S., & Jacquemin, F. (2024). *Machine Learning for the Sensitivity Analysis of a Model of the Cellular Uptake of Nanoparticles for the Treatment of Cancer*. International Journal for Numerical Methods in Biomedical Engineering. https://doi.org/10.1002/cnm.3878
+- Iaquinta, S., Khazaie, S., Albanna, S., Fréour, S. and Jacquemin, F. (2024), Machine Learning for the Sensitivity Analysis of a Model of the Cellular Uptake of Nanoparticles for the Treatment of Cancer. International Journal for Numerical Methods in Biomedical Engineering. https://doi.org/10.1002/cnm.3878
 - Zhang, L., Lin, J., Sabatini, J., Borchers, C., Weitekamp, D., Cao, M., Hollander, J., Hu, X., & Graesser, A. (2024). *Data Augmentation for Sparse Multidimensional Learning Performance Data Using Generative AI*. arXiv (Cornell University). https://doi.org/10.48550/arxiv.2409.15631
 
 ## 2023
 
 - Salles, S., Ricci, S., & Gourdain, N. (2023). Modeling the impact of atmospheric variables on the performance of an aircraft during take-off: Towards the adaptation of air traffic operations to global warming. Rapport technique. https://cnrs.hal.science/hal-04748137v1
-- Hegemann, N. & Heidenreich, S. (2023). PyThia: A Python package for Uncertainty Quantification
-based on non-intrusive polynomial chaos expansions. Journal of Open Source Software. https://doi.org/10.21105/joss.05489
+- Hegemann, N. & Heidenreich, S. (2023). *PyThia: A Python package for Uncertainty Quantificationbased on non-intrusive polynomial chaos expansions*. The Journal of Open Source Software. https://doi.org/10.21105/joss.05489
 - Dutfoy, A. (2023). Uncertainty on Estimated Magnitudes: A New Approach Based on a Poisson Point Process of Dimension 2. Pure and Applied Geophysics. https://doi.org/10.1007/s00024-022-03222-6
 - Salachoris, G., Standoli, G., Betti, M., Milani, G., & Clementi, F. (2023). *Evolutionary numerical model for cultural heritage structures via genetic algorithms: a case study in central Italy*. Bulletin of Earthquake Engineering. https://doi.org/10.1007/s10518-023-01615-z
 - Riparbelli, L., Mazzanti, P., Helfer, T., Chiara, M., Uzielli, L., Castelli, C., Santacesaria, A., Ricciardi, L., Rossi, S., Gril, J., & Fioravanti, M. (2023). *Modelling of hygro-mechanical behaviour of wooden panel paintings: model calibration and artworks characterisation*. Heritage Science. https://doi.org/10.1186/s40494-023-00958-9
 - Mentani, A., Govoni, L., Bourrier, F., & Zabatta, R. (2023). *Metamodelling of the load-displacement response of offshore piles in sand*. Computers and Geotechnics. https://doi.org/10.1016/j.compgeo.2023.105490
-- Moins, T., Arbel, J., Dutfoy, A., & Girard, S. (2023). *On the Use of a Local Rˆ to Improve MCMC Convergence Diagnostic*. Bayesian Analysis. https://doi.org/10.1214/23-ba1399
-- Hegemann, N. & Heidenreich, S. (2023). *PyThia: A Python package for Uncertainty Quantificationbased on non-intrusive polynomial chaos expansions*. The Journal of Open Source Software. https://doi.org/10.21105/joss.05489
 - Liu, L., Li, S., Yang, W., Wang, X., Luo, X., Ran, P., & Zhang, H. (2023). *Forest Canopy Water Content Monitoring Using Radiative Transfer Models and Machine Learning*. Forests. https://doi.org/10.3390/f14071418
 - Sparnaaij, M., Yuan, Y., Daamen, W., & Duives, D. (2023). *Using pedestrian modelling to inform virus transmission mitigation policies: A novel activity scheduling model to enable virus transmission risk assessment in a restaurant environment*. Physica A Statistical Mechanics and its Applications. https://doi.org/10.1016/j.physa.2023.129395
 - Wicaksono, D. & Hecht, M. (2023). *UQTestFuns: A Python3 library of uncertaintyquantification (UQ) test functions*. The Journal of Open Source Software. https://doi.org/10.21105/joss.05671
@@ -99,7 +94,6 @@ based on non-intrusive polynomial chaos expansions. Journal of Open Source Softw
 - Fekhari, E., Iooss, B., Chabridon, V., & Muré, J. (2022). Kernel-based quadrature applied to offshore wind turbine damage estimation. In MASCOT-NUM 2022.
 - Fekhari, E., Iooss, B., Chabridon, V., & Muré, J. (2022). Efficient techniques for fast uncertainty propagation in an offshore wind turbine multi-physics simulation tool. Trends in Renewable Energies Offshore, 837-846.
 - Santhanam, C., Riva, R., & Knudsen, T. (2022, May). Surrogate models for predicting stall-induced vibrations on wind turbine blades. In Journal of Physics: Conference Series (Vol. 2265, No. 3, p. 032005). IOP Publishing.
-- DUTFOY, A. (2022). Uncertainty on Estimated Magnitudes: A New Approach based on a Point Poisson Process of Dimension 2.
 - Treviso, F., Trinchero, R., Keski-Opas, P., Kelander, I., & Canavero, F. G. (2022). Sensitivity Analysis of Passive Intermodulation Due to Electrical Contacts. IEEE Transactions on Electromagnetic Compatibility, 64(3), 760-769.
 - DUTFOY, A. (2022). Estimation of the Gutenberg-Richter earthquakes hazard parameters: sensitivity to the completeness domain and to isolated seisms-Application to the Alps domain, France.
 - Morio, J., Junqua, I., Bertuol, S., & Parmantier, J. P. (2022). Optimisation of Segregation Distances between Electric Cable Bundles Embedded in a Structure. Applied Sciences, 12(4), 2132.
@@ -165,7 +159,6 @@ based on non-intrusive polynomial chaos expansions. Journal of Open Source Softw
 - Dalledonne, G., Kopmann, R., & Brudy-Zippelius, T. (2019). *Uncertainty quantification of floodplain friction in hydrodynamic models*. Hydrology and earth system sciences. https://doi.org/10.5194/hess-23-3373-2019
 - Claire-Eleuthèriane, G. & Girard, S. (2019). *Non Linear Dimension Reduction of Dynamic Model Output*. Linköping electronic conference proceedings. https://doi.org/10.3384/ecp19157189
 - Sawicka, K., Heuvelink, G., & Dennis, J. (2019). *Spatial Uncertainty Propagation Analysis with the spup R Package*. The R Journal. https://doi.org/10.32614/rj-2018-047
-- Dalledonne, G., Kopmann, R., & Brudy-Zippelius, T. (2019). *Uncertainty analysis of floodplain friction in hydrodynamic models*. Source inconnue. https://doi.org/10.5194/hess-2019-159
 - Druart, V. (2019). *Study of the effects related to the pressure on the division rupture between two areas in a nuclear plant in case of fire.*. Source inconnue. https://webthesis.biblio.polito.it/10277/
 - Loukrezis, D. (2019). *Adaptive approximations for high-dimensional uncertainty quantification in stochastic parametric electromagnetic field simulations*. TUbilio (Technical University of Darmstadt). https://doi.org/10.26083/tuprints-00008485
 - Benoumechiara, N. & Elie-Dit-Cosaque, K. (2019). *Shapley effects for sensitivity analysis with dependent inputs: bootstrap and kriging-based algorithms*. ESAIM Proceedings and Surveys. https://doi.org/10.1051/proc/201965266
@@ -216,12 +209,11 @@ based on non-intrusive polynomial chaos expansions. Journal of Open Source Softw
 - "Algorithms for Uncertainty Quantification." Tobias Neckel. Lehrstuhl Informatik V. Summer Semester 2017
 - "Uncertainty quantification for Energy Savings Performance Contracting: Application to an office building". Energy and Buildings, Volume 152, 1 October 2017, Pages 61-72. Ghjuvan Antone Faggianelli, Laurent Mora, Rania Merheb
 - "The graphical user interface of OpenTURNS, a UQ software in simulation." Michaël Baudin, Anne Dutfoy, Anthony Geay, Anne-Laure Popelin, Aurélie Ladier, Julien Schueller, Thierry Yalamas (2017). UNCECOMP 2017 - Proceedings of the 2nd International Conference on Uncertainty Quantification in Computational Sciences and Engineering. 2017-January, pp. 238-257 
-- "OpenTURNS: An industrial software for uncertainty quantification in simulation". Baudin, M., Dutfoy, A., Looss, B., Popelin, A.-L. 2017. Handbook of Uncertainty Quantification. pp. 2001-2038. In: Ghanem R., Higdon D., Owhadi H. (eds) Handbook of Uncertainty Quantification. Springer, Cham. https://doi.org/10.1007/978-3-319-12385-1_64
+- Baudin M., Dutfoy A., Iooss B., Popelin A.-L. (2017) OpenTURNS: An Industrial Software for Uncertainty Quantification in Simulation. In: Ghanem R., Higdon D., Owhadi H. (eds) Handbook of Uncertainty Quantification. Springer, Cham. https://doi.org/10.1007/978-3-319-12385-1_64
 - "The OpenTURNS uncertainty quantification Python module." M. Baudin, J.Schueller. EuroSciPy 2017. [HTML](https://www.euroscipy.org/2017/descriptions/19782.html)
 - Spraul, C., Arnal, V., Cartraud, P., & Berhault, C. (2017). *Parameter Calibration in Dynamic Simulations of Power Cables in Shallow Water to Improve Fatigue Damage Estimation*. Source inconnue. https://doi.org/10.1115/omae2017-61821
 - Dawson, K. (2017). *Advanced thermal hydraulic simulations for human reliability assessment of nuclear power plants*. DSpace@MIT (Massachusetts Institute of Technology). http://hdl.handle.net/1721.1/112392
 - Favier, P., David, B., Eckert, N., Ousset, I., & Naaïm, M. (2017). *Assessing fragility of a reinforced concrete element to snowavalanches using a non-linear mass-spring model*. Source inconnue. https://doi.org/10.5194/nhess-2017-347
-- Mouyeaux, A. (2017). *Analyse par éléments finis stochastiques de la fiabilité des barrages en remblai vis-à-vis du risque de glissement*. Munich Personal RePEc Archive (Ludwig Maximilian University of Munich). http://www.theses.fr/2017CLFAC002/document
 
 ## 2016
 
@@ -241,7 +233,6 @@ https://www.e3s-conferences.org/articles/e3sconf/abs/2016/02/e3sconf_flood2016_0
 ## 2015
 
 - Kassem, F. (2015). Reliability of reinforced concrete structures : Case of slabs subjected to impact. Rapport technique. https://theses.hal.science/tel-01339833v1
-- Baudin M., Dutfoy A., Iooss B., Popelin A.-L. (2017) OpenTURNS: An Industrial Software for Uncertainty Quantification in Simulation. In: Ghanem R., Higdon D., Owhadi H. (eds) Handbook of Uncertainty Quantification. Springer, Cham. https://doi.org/10.1007/978-3-319-12385-1_64
 - "OpenTURNS a 10 ans : Phimeca dresse un bilan lors d’une journée spéciale le 24 septembre 2015 à Chatou (78). Par Thomas Fauveau | Le 23/09/2015 à 12:00" [HTML](http://lejournaldeleco.fr/openturns-a-10-ans-phimeca-dresse-un-bilan-lors-dune-journee-speciale-le-24-septembre-2015-a-chatou-78/)
 - "Une réelle maîtrise des incertitudes de modélisation. Réalisation de nombreuses campagnes de mesure sur divers types de bâtiment pour qualifier les modèles.". http://www.solamen.fr/inno.html
 - "Uncertainty analyses involve the propagation of uncertainty in model parameters and model structure to obtain confidence statements for the estimate of risk and to identify the model components of dominant importance.". http://risk-engineering.org/sensitivity-analysis/
