@@ -6,6 +6,17 @@ Some of these papers were found on the following sources:
 * https://scholar.google.fr/scholar?hl=fr&as_sdt=0%2C5&q=openturns&btnG=
 * https://rd.springer.com/search?query=openturns
 
+## 2025
+
+- Jaber, E., Chabridon, V., Remy, E., Baudin, M., Lucor, D., Mougeot, M., & Iooss, B. (2025). SENSITIVITY ANALYSES OF A MULTIPHYSICS LONG-TERM CLOGGING MODEL FOR STEAM GENERATORS. International Journal for Uncertainty Quantification. https://doi.org/10.1615/int.j.uncertaintyquantification.2024051489
+- Lotsu, J. S., Bimpong, G. Y., & Boakye, K. (2025). A Scalable Python-Based Optimization Model for Sustainable Open-Pit Mine Production Scheduling. . https://doi.org/10.20944/preprints202508.1151.v1
+- Moins, T., Arbel, J., Dutfoy, A., & Girard, S. (2025). On the Use of a Local Rˆ to Improve MCMC Convergence Diagnostic. Bayesian Analysis. https://doi.org/10.1214/23-ba1399
+
+## 2023
+- Hegemann, N. & Heidenreich, S. (2023). PyThia: A Python package for Uncertainty Quantification
+based on non-intrusive polynomial chaos expansions. Journal of Open Source Software. https://doi.org/10.21105/joss.05489
+- Dutfoy, A. (2023). Uncertainty on Estimated Magnitudes: A New Approach Based on a Poisson Point Process of Dimension 2. Pure and Applied Geophysics. https://doi.org/10.1007/s00024-022-03222-6
+
 ## 2022
 
 - Sami Hilal. Thermo-mechanical modelling of the Wire Arc Additive Manufacturing process (WAAM). Mechanics of materials. Université Paris sciences et lettres, 2022. English. NNT : 2022UPSLM021. tel-03868998. [HTML](http://hal.grenoble-em.com/ENSMP_MAT/tel-03868998v1)
