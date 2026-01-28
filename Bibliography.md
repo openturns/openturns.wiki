@@ -8,6 +8,7 @@ Some of these papers were found on the following sources:
 - https://hal.science/search/index?q=openturns
 - https://www.google.com/search?udm=36&q=openturns
 - https://www.semanticscholar.org/search?q=openturns&sort=relevance
+- https://www.sciencedirect.com/search?qs=openturns
 
 ## 2025
 
