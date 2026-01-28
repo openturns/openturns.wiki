@@ -138,6 +138,7 @@ https://www.e3s-conferences.org/articles/e3sconf/abs/2016/02/e3sconf_flood2016_0
 
 ## 2014
 
+* Popelin, A. & Dutfoy, A. (2014). Open TURNS, an Open Source Uncertainty Engineering Software. International Conference on Supercomputing. [DOI](https://doi.org/10.1051/SNAMC/201405408)
 * "Probabilistic approaches to compute uncertainty intervals and sensitivity factors of ultrasonic simulations of a weld inspection." Ultrasonics, Volume 54, Issue 4, April 2014, Pages 1037-1046. F. Rupin, G. Blatman, S. Lacaze, T. Fouquet, B. Chassignole
 * "Probabilistic safety analysis for urgent situations following the accidental release of a pollutant in the atmosphere". Atmospheric Environment, Volume 96, October 2014, Pages 1-10. P. Armand, F. Brocheton, D. Poulet, F. Vendel, T. Yalamas
 * "Automating building energy system modeling and analysis: An approach based on SysML and model transformations". Automation in Construction, Volume 41, May 2014, Pages 119-138. Sean Hay Kim
