@@ -8,7 +8,7 @@ Some of these papers were found on the following sources:
 
 ## 2025
 
-Jaber, E., Chabridon, V., Remy, E., Baudin, M., Lucor, D., Mougeot, M., & Iooss, B. (2025). Sensitivity analyses of a multiphysics long-term clogging model for steam generators. _International Journal for Uncertainty Quantification_, _15_(1). [Lien](https://doi.org/10.1615/int.j.uncertaintyquantification.2024051489)
+* Jaber, E., Chabridon, V., Remy, E., Baudin, M., Lucor, D., Mougeot, M., & Iooss, B. (2025). Sensitivity analyses of a multiphysics long-term clogging model for steam generators. _International Journal for Uncertainty Quantification_, _15_(1). [Lien](https://doi.org/10.1615/int.j.uncertaintyquantification.2024051489)
 - Lotsu, J. S., Bimpong, G. Y., & Boakye, K. (2025). A Scalable Python-Based Optimization Model for Sustainable Open-Pit Mine Production Scheduling. . https://doi.org/10.20944/preprints202508.1151.v1
 - Moins, T., Arbel, J., Dutfoy, A., & Girard, S. (2025). On the Use of a Local Rˆ to Improve MCMC Convergence Diagnostic. Bayesian Analysis. https://doi.org/10.1214/23-ba1399
 
