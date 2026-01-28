@@ -167,14 +167,15 @@ https://www.e3s-conferences.org/articles/e3sconf/abs/2016/02/e3sconf_flood2016_0
 ## 2013
 
 * Sensitivity analyses on the definition of wind driven natural ventilation potential. August 2013. Conference: IBPSA. Xavier Faure, François Demouge. [PDF](https://www.aivc.org/sites/default/files/p_1021.pdf)
+- Anne-Laure Popelin, Alexandre Balmont, Jean Angles, Jean-Christophe Clement. Analyse de sensibilité en Simulation Numérique du Soudage. CFM 2013 - 21ème Congrès Français de Mécanique, Aug 2013, Bordeaux, France. ⟨hal-03441167⟩
 
 ## 2009
 
-* Dutfoy, A., Dutka-Malen, I., Pasanisi, A., Lebrun, R., Mangeant, F., Gupta, J. S., Pendola, M., Yalamas, T. (2009). OpenTURNS, an Open Source initiative to Treat Uncertainties, Risks' N Statistics in a structured industrial approach. In 41èmes Journées de Statistique, SFdS, Bordeaux.
+- Dutfoy, A., Dutka-Malen, I., Pasanisi, A., Lebrun, R., Mangeant, F., Gupta, J. S., Pendola, M., Yalamas, T. (2009). OpenTURNS, an Open Source initiative to Treat Uncertainties, Risks' N Statistics in a structured industrial approach. In 41èmes Journées de Statistique, SFdS, Bordeaux.
 [HAL](https://hal.inria.fr/inria-00386719/)
-* Dutka-Malen, I., Lebrun, R., Saassouh, B., & Sudret, B. (2009). Implementation of a polynomial chaos toolbox in OpenTURNS with test-case application. In Conference: Proc. 10th Int. Conf. Struct. Safety and Reliability (ICOSSAR’2009), Osaka, Japan.
+- Dutka-Malen, I., Lebrun, R., Saassouh, B., & Sudret, B. (2009). Implementation of a polynomial chaos toolbox in OpenTURNS with test-case application. In Conference: Proc. 10th Int. Conf. Struct. Safety and Reliability (ICOSSAR’2009), Osaka, Japan.
 [PDF](https://www.researchgate.net/profile/Bruno-Sudret/publication/281921809_Implementation_of_a_polynominal_chaos_toolbox_in_Open_TURNS/links/57b58d8a08ae19a365fc20de/Implementation-of-a-polynominal-chaos-toolbox-in-Open-TURNS.pdf)
-* Thierry Yalamas, Maurice Pendola, Bruno Sudret. Traitement des incertitudes à l’aide du logiciel Phimeca soft. 9e Colloque national en calcul des structures, CSMA, May 2009, Giens, France. hal-01413167. [HTML](https://hal.science/hal-01413167/)
+- Thierry Yalamas, Maurice Pendola, Bruno Sudret. Traitement des incertitudes à l’aide du logiciel Phimeca soft. 9e Colloque national en calcul des structures, CSMA, May 2009, Giens, France. hal-01413167. [HTML](https://hal.science/hal-01413167/)
 - Gaël Varoquaux. Python comme langage scientifique. Linux Magazine France, 2009, Explorer les richesses du langage Python, 40. hal-00776672. [HTML](https://hal.inria.fr/hal-00776672/)
 - De Rocquigny, E. (2009). Structural reliability under monotony: Properties of FORM, simulation or response surface methods and a new class of Monotonous Reliability Methods (MRM). Structural Safety, 31(5), 363-374. [HTML](https://www.sciencedirect.com/science/article/abs/pii/S0167473009000162)
 - Rocquigny, E. D. (2009). Quantifying uncertainty in an industrial approach: an emerging consensus in an old epistemological debate. SAPI EN. S. Surveys and Perspectives Integrating Environment and Society, (2.1). [HTML](https://journals.openedition.org/sapiens/782)
