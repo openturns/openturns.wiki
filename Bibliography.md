@@ -5,6 +5,9 @@ In this page, we present a list of research and engineering papers which mention
 Some of these papers were found on the following sources:
 - https://scholar.google.fr/scholar?hl=fr&as_sdt=0%2C5&q=openturns&btnG=
 - https://rd.springer.com/search?query=openturns
+- https://hal.science/search/index?q=openturns
+- https://www.google.com/search?udm=36&q=openturns
+- https://www.semanticscholar.org/search?q=openturns&sort=relevance
 
 ## 2025
 
