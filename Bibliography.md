@@ -15,7 +15,7 @@ Some of these papers were found on the following sources:
 - Jaber, E., Chabridon, V., Remy, E., Baudin, M., Lucor, D., Mougeot, M., & Iooss, B. (2025). Sensitivity analyses of a multiphysics long-term clogging model for steam generators. _International Journal for Uncertainty Quantification_, _15_(1). [Lien](https://doi.org/10.1615/int.j.uncertaintyquantification.2024051489)
 - Lotsu, J. S., Bimpong, G. Y., & Boakye, K. (2025). A Scalable Python-Based Optimization Model for Sustainable Open-Pit Mine Production Scheduling. . https://doi.org/10.20944/preprints202508.1151.v1
 - Moins, T., Arbel, J., Dutfoy, A., & Girard, S. (2025). On the Use of a Local Rˆ to Improve MCMC Convergence Diagnostic. Bayesian Analysis. https://doi.org/10.1214/23-ba1399
-- Bennehard, Q., Carini, M., & Dergham, G. (2025). CFD-driven robust optimization of transonic aerodynamic shapes. Rapport technique.https://hal.science/hal-05465770v1
+- Bennehard, Q., Carini, M., & Dergham, G. (2025). CFD-driven robust optimization of transonic aerodynamic shapes. Rapport technique. https://hal.science/hal-05465770v1
 - Mostafa, A., Elmar, P., & Klaus-Jürgen, R. (2025). *State-of-the-Art techniques for sensitivity analysis in geochemical modeling: exploring methods and tools: SANGUR : Systematic sensitivity analysis for mechanistic geochemical models using field data from crystalline rock*. Technische Universität Clausthal, Universitätsbibliothek. https://doi.org/10.21268/20251202-0
 - Ari, S., Özçoban, M., & Berilgen, M. (2025). *Zayıf Kumtaşı Biriminde Açılan Bir Şevin Deterministik ve Güvenilirlik Analizleri ile İncelenmesi*. Turkish Journal of Civil Engineering. https://doi.org/10.18400/tjce.1678764
 - Vořechovský, M. (2025). *Reliability analysis of performance functions via adaptive sequential sampling with detection of failure surfaces*. Source inconnue. https://doi.org/10.23967/icossar.2025.094
@@ -23,7 +23,7 @@ Some of these papers were found on the following sources:
 
 ## 2024
 
-- Girard, S. (2024). Statistical modelling of extreme values. Rapport technique.https://hal.science/hal-04612813v1
+- Girard, S. (2024). Statistical modelling of extreme values. Rapport technique. https://hal.science/hal-04612813v1
 - Moro, T., Denis, Y., Siddig, N., & Guennec, Y. (2024). *A full product/process numerical workflow based on Skin Model Shapes for tolerancing analysis of an assembly of composite parts*. Procedia CIRP. https://doi.org/10.1016/j.procir.2024.10.015
 - Iaquinta, S., Khazaie, S., Albanna, S., Fréour, S., & Jacquemin, F. (2024). *PREPRINT Machine Learning for the Sensitivity Analysis of a Model of the Cellular Uptake of Nanoparticles for the Treatment of Cancer.*. PubMed. https://doi.org/10.1002/cnm.3878
 - Cochet, S., Caillaux, A., Coster, S., Delvaux, R., Lenain, R., Pipeau, Y., Fournier, Y., Koren, C., Lafaurie, C., Calgaro, B., Patricot, C., Olita, P., Vaglio-Gaudard, C., Hourez, B., Farda, A., Senechal, D., Stutz, C., & Vezzoni, B. (2024). *The Digital Nuclear Reactor Initiative: First steps towards advanced applications*. EPJ Web of Conferences. https://doi.org/10.1051/epjconf/202430205009
@@ -33,7 +33,7 @@ Some of these papers were found on the following sources:
 
 ## 2023
 
-- Salles, S., Ricci, S., & Gourdain, N. (2023). Modeling the impact of atmospheric variables on the performance of an aircraft during take-off: Towards the adaptation of air traffic operations to global warming. Rapport technique.https://cnrs.hal.science/hal-04748137v1
+- Salles, S., Ricci, S., & Gourdain, N. (2023). Modeling the impact of atmospheric variables on the performance of an aircraft during take-off: Towards the adaptation of air traffic operations to global warming. Rapport technique. https://cnrs.hal.science/hal-04748137v1
 - Hegemann, N. & Heidenreich, S. (2023). PyThia: A Python package for Uncertainty Quantification
 based on non-intrusive polynomial chaos expansions. Journal of Open Source Software. https://doi.org/10.21105/joss.05489
 - Dutfoy, A. (2023). Uncertainty on Estimated Magnitudes: A New Approach Based on a Poisson Point Process of Dimension 2. Pure and Applied Geophysics. https://doi.org/10.1007/s00024-022-03222-6
@@ -130,7 +130,7 @@ based on non-intrusive polynomial chaos expansions. Journal of Open Source Softw
 - Torres-Matallana, J. (2021). *Temporal uncertainty propagation analysis : A contribution towards sustainable urban water management*. Source inconnue. https://doi.org/10.18174/545460
 - Marijnissen, R. (2021). *Shared-use of flood defences*. Source inconnue. https://doi.org/10.18174/549897
 - Veiga, S.D., Gamboa, F., Iooss, B., & Prieur, C. (2021). *Basics and Trends in Sensitivity Analysis: Theory and Practice in R*. SIAM. https://play.google.com/store/books/details?id=Qs1KEAAAQBAJ
-- Henry, C., Dupré, A., & Bossy, M. (2021). Sensitivity analysis and uncertainty in CFD simulations of multiphase flow. Rapport technique.https://inria.hal.science/hal-03469388v1
+- Henry, C., Dupré, A., & Bossy, M. (2021). Sensitivity analysis and uncertainty in CFD simulations of multiphase flow. Rapport technique. https://inria.hal.science/hal-03469388v1
 - "Numerical issues in maximum likelihood parameter estimation for Gaussian process regression." Subhasish Basak, Sébastien Petit, Julien Bect, Emmanuel Vazquez. [HTML](https://deepai.org/publication/numerical-issues-in-maximum-likelihood-parameter-estimation-for-gaussian-process-regression)
 - Michaël Baudin, Régis Lebrun. Linear Algebra Of Linear And Nonlinear Bayesian Calibration. UNCECOMP 2021. 4th ECCOMAS Thematic Conference on Uncertainty Quantification in Computational Sciences and Engineering. M. Papadrakakis, V. Papadopoulos, G. Stefanou (eds.). Streamed from Athens, Greece, 27—30 June 2021. https://doi.org/10.7712/120221.8042.19074 [Link](https://www.researchgate.net/profile/Regis-Lebrun/publication/354519306_LINEAR_ALGEBRA_OF_LINEAR_AND_NONLINEAR_BAYESIAN_CALIBRATION/links/618973de07be5f31b7590e49/LINEAR-ALGEBRA-OF-LINEAR-AND-NONLINEAR-BAYESIAN-CALIBRATION.pdf)
 - Elias Fekhari, Michaël Baudin, Vincent Chabridon, Youssef Jebroun. Otbenchmark: An Open Source Python Package For Benchmarking And Validating Uncertainty Quantification Algorithms. UNCECOMP 2021. 4th ECCOMAS Thematic Conference on Uncertainty Quantification in Computational Sciences and Engineering. M. Papadrakakis, V. Papadopoulos, G. Stefanou (eds.). Streamed from Athens, Greece, 27—30 June 2021
@@ -170,7 +170,7 @@ based on non-intrusive polynomial chaos expansions. Journal of Open Source Softw
 - Loukrezis, D. (2019). *Adaptive approximations for high-dimensional uncertainty quantification in stochastic parametric electromagnetic field simulations*. TUbilio (Technical University of Darmstadt). https://doi.org/10.26083/tuprints-00008485
 - Benoumechiara, N. & Elie-Dit-Cosaque, K. (2019). *Shapley effects for sensitivity analysis with dependent inputs: bootstrap and kriging-based algorithms*. ESAIM Proceedings and Surveys. https://doi.org/10.1051/proc/201965266
 - Trucchia, A. (2019). *Front propagation in random media.*. BIRD (Basque Center for Applied Mathematics). http://hdl.handle.net/20.500.11824/1036
-- Garroussi, S.E., Ricci, S., Lozzo, M.D., Roy, P., Mirouze, I., Goutal, N., Boyaval, S., Lucor, D., & Laborie, V. (2019). Contribution and on-going research on sensitivity analysis and surrogate models at CERFACS with an application in 2D hydrodynamics. Rapport technique.https://cnrs.hal.science/hal-04730634v1
+- Garroussi, S.E., Ricci, S., Lozzo, M.D., Roy, P., Mirouze, I., Goutal, N., Boyaval, S., Lucor, D., & Laborie, V. (2019). Contribution and on-going research on sensitivity analysis and surrogate models at CERFACS with an application in 2D hydrodynamics. Rapport technique. https://cnrs.hal.science/hal-04730634v1
 - Groen D. et al. (2019) Introducing VECMAtk - Verification, Validation and Uncertainty Quantification for Multiscale and HPC Simulations. In: Rodrigues J. et al. (eds) Computational Science – ICCS 2019. ICCS 2019. Lecture Notes in Computer Science, vol 11539. Springer, Cham. [DOI](https://doi.org/10.1007/978-3-030-22747-0_36)
 - Hirsch C., Wunsch D. (2019) Project Summary and Outlook. In: Hirsch C., Wunsch D., Szumbarski J., Łaniewski-Wołłk Ł., Pons-Prats J. (eds) Uncertainty Management for Robust Industrial Design in Aeronautics. Notes on Numerical Fluid Mechanics and Multidisciplinary Design, vol 140. Springer, Cham. [DOI](https://doi.org/10.1007/978-3-319-77767-2_54)
 - Bouvier, J., Bontemps, S., & Mora, L. (2018). *Uncertainty and sensitivity analyses applied to a dynamic simulation of the carbon dioxide concentration in a detached house*. International journal of energy and environmental engineering. https://doi.org/10.1007/s40095-018-0291-7
@@ -212,7 +212,7 @@ based on non-intrusive polynomial chaos expansions. Journal of Open Source Softw
 
 ## 2017
 
-- Mouyeaux, A. (2017). Analyse par éléments finis stochastiques de la fiabilité des barrages en remblai vis-à-vis du risque de glissement. Rapport technique.https://theses.hal.science/tel-01610079v1
+- Mouyeaux, A. (2017). Analyse par éléments finis stochastiques de la fiabilité des barrages en remblai vis-à-vis du risque de glissement. Rapport technique. https://theses.hal.science/tel-01610079v1
 - "Algorithms for Uncertainty Quantification." Tobias Neckel. Lehrstuhl Informatik V. Summer Semester 2017
 - "Uncertainty quantification for Energy Savings Performance Contracting: Application to an office building". Energy and Buildings, Volume 152, 1 October 2017, Pages 61-72. Ghjuvan Antone Faggianelli, Laurent Mora, Rania Merheb
 - "The graphical user interface of OpenTURNS, a UQ software in simulation." Michaël Baudin, Anne Dutfoy, Anthony Geay, Anne-Laure Popelin, Aurélie Ladier, Julien Schueller, Thierry Yalamas (2017). UNCECOMP 2017 - Proceedings of the 2nd International Conference on Uncertainty Quantification in Computational Sciences and Engineering. 2017-January, pp. 238-257 
@@ -225,8 +225,8 @@ based on non-intrusive polynomial chaos expansions. Journal of Open Source Softw
 
 ## 2016
 
-- Mouradi, R., Audouin, Y., Goeury, C., Claude, N., Tassi, P., & Abderrezzak, K.E.K. (2016). Sensitivity analysis and uncertainty quantification in 2D morphodynamic models using a newly implemented API for TELEMAC2D/SISYPHE. Rapport technique.https://hal.science/hal-01474512v1
-- Mouyeaux, A., Carvajal, C., Bressolette, P., Bacconnet, C., Breul, P., & Peyras, L. (2016). Développement d’un modèle de variabilité spatiale des pressions interstitielles au sein d’un ouvrage hydraulique en remblai. Rapport technique.https://hal.inrae.fr/hal-02605379v1
+- Mouradi, R., Audouin, Y., Goeury, C., Claude, N., Tassi, P., & Abderrezzak, K.E.K. (2016). Sensitivity analysis and uncertainty quantification in 2D morphodynamic models using a newly implemented API for TELEMAC2D/SISYPHE. Rapport technique. https://hal.science/hal-01474512v1
+- Mouyeaux, A., Carvajal, C., Bressolette, P., Bacconnet, C., Breul, P., & Peyras, L. (2016). Développement d’un modèle de variabilité spatiale des pressions interstitielles au sein d’un ouvrage hydraulique en remblai. Rapport technique. https://hal.inrae.fr/hal-02605379v1
 - "A GUI platform for uncertainty quantification of complex dynamical models". Environmental Modelling & Software, Volume 76, February 2016, Pages 1-12
 Chen Wang, Qingyun Duan, Charles H. Tong, Zhenhua Di, Wei Gong
 - "Uncertainty assessment of a dike with an anchored sheet pile wall using FEM". Aikaterini  Rippi, Jonathan  Nuttall, Ana  Teixeira, Timo  Schweckendiek. E3S Web Conf. 7 03020 (2016). DOI: 10.1051/e3sconf/20160703020
@@ -240,7 +240,7 @@ https://www.e3s-conferences.org/articles/e3sconf/abs/2016/02/e3sconf_flood2016_0
 
 ## 2015
 
-- Kassem, F. (2015). Reliability of reinforced concrete structures : Case of slabs subjected to impact. Rapport technique.https://theses.hal.science/tel-01339833v1
+- Kassem, F. (2015). Reliability of reinforced concrete structures : Case of slabs subjected to impact. Rapport technique. https://theses.hal.science/tel-01339833v1
 - Baudin M., Dutfoy A., Iooss B., Popelin A.-L. (2017) OpenTURNS: An Industrial Software for Uncertainty Quantification in Simulation. In: Ghanem R., Higdon D., Owhadi H. (eds) Handbook of Uncertainty Quantification. Springer, Cham. https://doi.org/10.1007/978-3-319-12385-1_64
 - "OpenTURNS a 10 ans : Phimeca dresse un bilan lors d’une journée spéciale le 24 septembre 2015 à Chatou (78). Par Thomas Fauveau | Le 23/09/2015 à 12:00" [HTML](http://lejournaldeleco.fr/openturns-a-10-ans-phimeca-dresse-un-bilan-lors-dune-journee-speciale-le-24-septembre-2015-a-chatou-78/)
 - "Une réelle maîtrise des incertitudes de modélisation. Réalisation de nombreuses campagnes de mesure sur divers types de bâtiment pour qualifier les modèles.". http://www.solamen.fr/inno.html
@@ -257,7 +257,7 @@ https://www.e3s-conferences.org/articles/e3sconf/abs/2016/02/e3sconf_flood2016_0
 
 ## 2014
 
-- Riche, R.L. (2014). the kriging approach to optimization. Rapport technique.https://hal-emse.ccsd.cnrs.fr/emse-01084400v1
+- Riche, R.L. (2014). the kriging approach to optimization. Rapport technique. https://hal-emse.ccsd.cnrs.fr/emse-01084400v1
 - Popelin, A. & Dutfoy, A. (2014). Open TURNS, an Open Source Uncertainty Engineering Software. International Conference on Supercomputing. [DOI](https://doi.org/10.1051/SNAMC/201405408)
 - "Probabilistic approaches to compute uncertainty intervals and sensitivity factors of ultrasonic simulations of a weld inspection." Ultrasonics, Volume 54, Issue 4, April 2014, Pages 1037-1046. F. Rupin, G. Blatman, S. Lacaze, T. Fouquet, B. Chassignole
 - "Probabilistic safety analysis for urgent situations following the accidental release of a pollutant in the atmosphere". Atmospheric Environment, Volume 96, October 2014, Pages 1-10. P. Armand, F. Brocheton, D. Poulet, F. Vendel, T. Yalamas
@@ -277,8 +277,12 @@ https://www.e3s-conferences.org/articles/e3sconf/abs/2016/02/e3sconf_flood2016_0
 ## 2013
 
 - Popelin, A., Balmont, A., Angles, J., & Clement, J. (2013). Analyse de sensibilité en Simulation Numérique du Soudage. Rapport technique. CFM 2013. 21ème Congrès Français de Mécanique, Aug 2013, Bordeaux, France. https://hal.science/hal-03441167v1
-- Frih, I., Adragna, P., Montay, G., & Thomas, A. (2013). Dimensionnement mécano-fiabiliste des structures soudées en acier à hautes propriétés mécaniques. Rapport technique.https://hal.science/hal-03440686v1
+- Frih, I., Adragna, P., Montay, G., & Thomas, A. (2013). Dimensionnement mécano-fiabiliste des structures soudées en acier à hautes propriétés mécaniques. Rapport technique. https://hal.science/hal-03440686v1
 - Sensitivity analyses on the definition of wind driven natural ventilation potential. August 2013. Conference: IBPSA. Xavier Faure, François Demouge. [PDF](https://www.aivc.org/sites/default/files/p_1021.pdf)
+
+## 2012
+
+- Pasanisi, A. & Dutfoy, A. (2012). An Industrial Viewpoint on Uncertainty Quantification in Simulation: Stakes, Methods, Tools, Examples. IFIP Advances in Information and Communication Technology. https://doi.org/10.1007/978-3-642-32677-6_3
 
 ## 2011
 
@@ -287,10 +291,9 @@ https://www.e3s-conferences.org/articles/e3sconf/abs/2016/02/e3sconf_flood2016_0
 
 ## 2009
 
-- Dutfoy, A., Dutka-Malen, I., Pasanisi, A., Lebrun, R., Mangeant, F., Gupta, J.S., Pendola, M., & Yalamas, T. (2009). OpenTURNS, an Open Source initiative to Treat Uncertainties, Risks'N Statistics in a structured industrial approach. Rapport technique.https://inria.hal.science/inria-00386719v1
-- Dutka-Malen, I., Lebrun, R., Saassouh, B., & Sudret, B. (2009). Implementation of a polynomial chaos toolbox in OpenTURNS and applicaations to structural reliability and sensitivity analyses. Rapport technique.https://hal.science/hal-00469776v1
 - Dutfoy, A., Dutka-Malen, I., Pasanisi, A., Lebrun, R., Mangeant, F., Gupta, J. S., Pendola, M., Yalamas, T. (2009). OpenTURNS, an Open Source initiative to Treat Uncertainties, Risks' N Statistics in a structured industrial approach. In 41èmes Journées de Statistique, SFdS, Bordeaux.
-[HAL](https://hal.inria.fr/inria-00386719/)
+[HAL](https://hal.inria.fr/inria-00386719/) 
+- Dutka-Malen, I., Lebrun, R., Saassouh, B., & Sudret, B. (2009). Implementation of a polynomial chaos toolbox in OpenTURNS and applicaations to structural reliability and sensitivity analyses. Rapport technique. https://hal.science/hal-00469776v1
 - Dutka-Malen, I., Lebrun, R., Saassouh, B., & Sudret, B. (2009). Implementation of a polynomial chaos toolbox in OpenTURNS with test-case application. In Conference: Proc. 10th Int. Conf. Struct. Safety and Reliability (ICOSSAR’2009), Osaka, Japan.
 [PDF](https://www.researchgate.net/profile/Bruno-Sudret/publication/281921809_Implementation_of_a_polynominal_chaos_toolbox_in_Open_TURNS/links/57b58d8a08ae19a365fc20de/Implementation-of-a-polynominal-chaos-toolbox-in-Open-TURNS.pdf)
 - Thierry Yalamas, Maurice Pendola, Bruno Sudret. Traitement des incertitudes à l’aide du logiciel Phimeca soft. 9e Colloque national en calcul des structures, CSMA, May 2009, Giens, France. hal-01413167. [HTML](https://hal.science/hal-01413167/)
