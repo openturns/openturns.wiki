@@ -218,7 +218,7 @@ Some of these papers were found on the following sources:
 ## 2016
 
 - Mouradi, R., Audouin, Y., Goeury, C., Claude, N., Tassi, P., & Abderrezzak, K.E.K. (2016). Sensitivity analysis and uncertainty quantification in 2D morphodynamic models using a newly implemented API for TELEMAC2D/SISYPHE. Rapport technique. https://hal.science/hal-01474512v1
-- Mouyeaux, A., Carvajal, C., Bressolette, P., Bacconnet, C., Breul, P., & Peyras, L. (2016). Développement d’un modèle de variabilité spatiale des pressions interstitielles au sein d’un ouvrage hydraulique en remblai. Rapport technique. https://hal.inrae.fr/hal-02605379v1
+- Mouyeaux, A., Carvajal, C., Bressolette, P., Bacconnet, C., Breul, P., & Peyras, L. (2016). *Développement d'un modèle de variabilité spatiale des pressions interstitielles au sein d'un ouvrage hydraulique en remblai*. HAL (Le Centre pour la Communication Scientifique Directe). https://hal.inrae.fr/hal-02605379
 - "A GUI platform for uncertainty quantification of complex dynamical models". Environmental Modelling & Software, Volume 76, February 2016, Pages 1-12
 Chen Wang, Qingyun Duan, Charles H. Tong, Zhenhua Di, Wei Gong
 - "Uncertainty assessment of a dike with an anchored sheet pile wall using FEM". Aikaterini  Rippi, Jonathan  Nuttall, Ana  Teixeira, Timo  Schweckendiek. E3S Web Conf. 7 03020 (2016). DOI: 10.1051/e3sconf/20160703020
@@ -226,13 +226,12 @@ https://www.e3s-conferences.org/articles/e3sconf/abs/2016/02/e3sconf_flood2016_0
 - Rippi, A., Nuttall, J., Teixeira, A., & Schweckendiek, T. (2016). *Uncertainty assessment of a dike with an anchored sheet pile wall using FEM*. E3S Web of Conferences. https://doi.org/10.1051/e3sconf/20160703020
 - Smith, P., Hackling, M., & Hackling, M. (2016). *Supporting Teachers to Develop Substantive Discourse in Primary Science Classrooms*. The Australian journal of teacher education. https://doi.org/10.14221/ajte.2016v41n4.10
 - Cop, C. (2016). *Estudio de la caracterización mecánica del modelo de Hodge-Petruska y su ajuste en la escala de fibril para tejidos blandos*. Archivo Digital UPM (Universidad Politécnica de Madrid). https://oa.upm.es/42910/
-- Mouyeaux, A., Carvajal, C., Bressolette, P., Bacconnet, C., Breul, P., & Peyras, L. (2016). *Développement d'un modèle de variabilité spatiale des pressions interstitielles au sein d'un ouvrage hydraulique en remblai*. HAL (Le Centre pour la Communication Scientifique Directe). https://hal.inrae.fr/hal-02605379
 - Andolfatto, L., Mombelli, H., & Avellan, F. (2016). *Automated hill chart modeling procedure to estimate the performance of double regulated units*. Infoscience (Ecole Polytechnique Fédérale de Lausanne). http://infoscience.epfl.ch/record/253058
 
 
 ## 2015
 
-- Kassem, F. (2015). Reliability of reinforced concrete structures : Case of slabs subjected to impact. Rapport technique. https://theses.hal.science/tel-01339833v1
+- Kassem, F. (2015). *Reliability of reinforced concrete structures : Case of slabs subjected to impact*. HAL (Le Centre pour la Communication Scientifique Directe). https://theses.hal.science/tel-01339833
 - "OpenTURNS a 10 ans : Phimeca dresse un bilan lors d’une journée spéciale le 24 septembre 2015 à Chatou (78). Par Thomas Fauveau | Le 23/09/2015 à 12:00" [HTML](http://lejournaldeleco.fr/openturns-a-10-ans-phimeca-dresse-un-bilan-lors-dune-journee-speciale-le-24-septembre-2015-a-chatou-78/)
 - "Une réelle maîtrise des incertitudes de modélisation. Réalisation de nombreuses campagnes de mesure sur divers types de bâtiment pour qualifier les modèles.". http://www.solamen.fr/inno.html
 - "Uncertainty analyses involve the propagation of uncertainty in model parameters and model structure to obtain confidence statements for the estimate of risk and to identify the model components of dominant importance.". http://risk-engineering.org/sensitivity-analysis/
@@ -242,7 +241,6 @@ https://www.e3s-conferences.org/articles/e3sconf/abs/2016/02/e3sconf_flood2016_0
 - "Chaospy: An open source tool for designing methods of uncertainty quantification. Jonathan Feinberg, Hans Petter Langtangen". [Science Direct](http://www.sciencedirect.com/science/article/pii/S1877750315300119)
 - Rippi, A. (2015). *Structural reliability analysis of a dike with a sheet pile wall: Coupling Reliability methods with Finite Elements*. Research Repository (Delft University of Technology). http://resolver.tudelft.nl/uuid:09edf3ae-6818-4c17-bd25-8b3f3414b6b8
 - Bérot, M., Martinuzzi, P., Tran, V., Popelin, A., Steer, A., & McLachlan, N. (2015). *RISK ASSESSMENT OF AGR GRAPHITE CORES – METHODOLOGY COUPLING ASTATISTICAL ANALYSIS TOOL (OPENTURNS) TO A NONLINEAR DYNAMICSMODEL (GCOEUR) OF AN AGR CORE*. Source inconnue. https://repository.lib.ncsu.edu/handle/1840.20/33800
-- Kassem, F. (2015). *Reliability of reinforced concrete structures : Case of slabs subjected to impact*. HAL (Le Centre pour la Communication Scientifique Directe). https://theses.hal.science/tel-01339833
 - Liorni, I., Parazzini, M., Fiocchi, S., & Ravazzani, P. (2015). *Study of the Influence of the Orientation of a 50-Hz Magnetic Field on Fetal Exposure Using Polynomial Chaos Decomposition*. International Journal of Environmental Research and Public Health. https://doi.org/10.3390/ijerph120605934
 - Cho, K., Faivre, R., Richard, H., & Monod, H. (2015). *mtk: A General-Purpose and Extensible R Environment for Uncertainty and Sensitivity Analyses of Numerical Experiments*. The R Journal. https://doi.org/10.32614/rj-2015-031
 
