@@ -26,6 +26,7 @@ based on non-intrusive polynomial chaos expansions. Journal of Open Source Softw
 
 ## 2022
 
+- Lannoy, A. (2022). *La fiabilité des centrales nucléaires : Méthodes, données et applications*. ISTE Group. https://play.google.com/store/books/details?id=YwqYEAAAQBAJ
 - Bryla, P., Ardillon, E., Dumas, A., & Dutfoy-Lebrun, A. (2022, October). Logiciel Persalys-Penstock pour l'estimation de la fiabilité des conduites forcées soumises à la corrosion: développements et applications. In Congrès Lambda Mu 23 «Innovations et maîtrise des risques pour un avenir durable»-23e Congrès de Maîtrise des Risques et de Sûreté de Fonctionnement. https://hal.science/hal-03878042v1
 - Sami Hilal. Thermo-mechanical modelling of the Wire Arc Additive Manufacturing process (WAAM). Mechanics of materials. Université Paris sciences et lettres, 2022. English. NNT : 2022UPSLM021. tel-03868998. [HTML](http://hal.grenoble-em.com/ENSMP_MAT/tel-03868998v1)
 - Chen, R., Liang, R., Zhou, L., & Min, J. (2022, August). A Sensitivity Analysis of Condensation Phenomena for a Passive Containment Cooling System by Using Code_Saturne Coupled With OpenTURNS. In International Conference on Nuclear Engineering (Vol. 86434, p. V008T08A034). American Society of Mechanical Engineers.
@@ -78,6 +79,7 @@ based on non-intrusive polynomial chaos expansions. Journal of Open Source Softw
 
 ## 2021
 
+- Veiga, S.D., Gamboa, F., Iooss, B., & Prieur, C. (2021). *Basics and Trends in Sensitivity Analysis: Theory and Practice in R*. SIAM. https://play.google.com/store/books/details?id=Qs1KEAAAQBAJ
 - Henry, C., Dupré, A., & Bossy, M. (2021). Sensitivity analysis and uncertainty in CFD simulations of multiphase flow. Rapport technique.https://inria.hal.science/hal-03469388v1
 - "Numerical issues in maximum likelihood parameter estimation for Gaussian process regression." Subhasish Basak, Sébastien Petit, Julien Bect, Emmanuel Vazquez. [HTML](https://deepai.org/publication/numerical-issues-in-maximum-likelihood-parameter-estimation-for-gaussian-process-regression)
 - Michaël Baudin, Régis Lebrun. Linear Algebra Of Linear And Nonlinear Bayesian Calibration. UNCECOMP 2021. 4th ECCOMAS Thematic Conference on Uncertainty Quantification in Computational Sciences and Engineering. M. Papadrakakis, V. Papadopoulos, G. Stefanou (eds.). Streamed from Athens, Greece, 27—30 June 2021. [Link](https://www.researchgate.net/profile/Regis-Lebrun/publication/354519306_LINEAR_ALGEBRA_OF_LINEAR_AND_NONLINEAR_BAYESIAN_CALIBRATION/links/618973de07be5f31b7590e49/LINEAR-ALGEBRA-OF-LINEAR-AND-NONLINEAR-BAYESIAN-CALIBRATION.pdf)
@@ -115,6 +117,7 @@ based on non-intrusive polynomial chaos expansions. Journal of Open Source Softw
 
 ## 2018
 
+- Gourbesville, P., Cunge, J., & Caignaert, G. (2018). *Advances in Hydroinformatics : SimHydro 2017 - Choosing The Right Model in Applied Hydraulics*. Springer. https://play.google.com/store/books/details?id=NDpODwAAQBAJ
 - Mbetmi, G.F. (2018). Fiabilité résiduelle des ouvrages en béton dégradés par réaction alcali-granulat : application au barrage hydroélectrique de Song Loulou. Rapport technique.https://theses.hal.science/tel-02276756v1
 - S. Girard, T. Yalamas, M. Baudin. (2018). Statistical learning and 0D/1D modelling: application to battery ageing. October 2018. Lambda Mu 21 Conference (Reims), France. https://www.researchgate.net/publication/328940243_Statistical_learning_and_0D1D_modelling_application_to_battery_ageing
 - "A comparison of methods for uncertainty and sensitivity analysis applied to the energy performance of new commercial buildings." Energy and Buildings, Volume 166, 1 May 2018, Pages 489-504. Lisa Rivalin, Pascal Stabat, Dominique Marchio, Marcello Caciolo, Frédéric Hopquin
