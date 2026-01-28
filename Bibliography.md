@@ -127,7 +127,7 @@ https://www.e3s-conferences.org/articles/e3sconf/abs/2016/02/e3sconf_flood2016_0
 
 ## 2015
 
-* Baudin M., Dutfoy A., Iooss B., Popelin AL. (2017) OpenTURNS: An Industrial Software for Uncertainty Quantification in Simulation. In: Ghanem R., Higdon D., Owhadi H. (eds) Handbook of Uncertainty Quantification. Springer, Cham. https://doi.org/10.1007/978-3-319-12385-1_64
+* Baudin M., Dutfoy A., Iooss B., Popelin A.-L. (2017) OpenTURNS: An Industrial Software for Uncertainty Quantification in Simulation. In: Ghanem R., Higdon D., Owhadi H. (eds) Handbook of Uncertainty Quantification. Springer, Cham. https://doi.org/10.1007/978-3-319-12385-1_64
 * "OpenTURNS a 10 ans : Phimeca dresse un bilan lors d’une journée spéciale le 24 septembre 2015 à Chatou (78). Par Thomas Fauveau | Le 23/09/2015 à 12:00" [HTML](http://lejournaldeleco.fr/openturns-a-10-ans-phimeca-dresse-un-bilan-lors-dune-journee-speciale-le-24-septembre-2015-a-chatou-78/)
 * "Une réelle maîtrise des incertitudes de modélisation. Réalisation de nombreuses campagnes de mesure sur divers types de bâtiment pour qualifier les modèles.". http://www.solamen.fr/inno.html
 * "Uncertainty analyses involve the propagation of uncertainty in model parameters and model structure to obtain confidence statements for the estimate of risk and to identify the model components of dominant importance.". http://risk-engineering.org/sensitivity-analysis/
