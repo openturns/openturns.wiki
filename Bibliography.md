@@ -218,6 +218,10 @@ based on non-intrusive polynomial chaos expansions. Journal of Open Source Softw
 - "The graphical user interface of OpenTURNS, a UQ software in simulation." Michaël Baudin, Anne Dutfoy, Anthony Geay, Anne-Laure Popelin, Aurélie Ladier, Julien Schueller, Thierry Yalamas (2017). UNCECOMP 2017 - Proceedings of the 2nd International Conference on Uncertainty Quantification in Computational Sciences and Engineering. 2017-January, pp. 238-257 
 - "OpenTURNS: An industrial software for uncertainty quantification in simulation". Baudin, M., Dutfoy, A., Looss, B., Popelin, A.-L. 2017. Handbook of Uncertainty Quantification. pp. 2001-2038. In: Ghanem R., Higdon D., Owhadi H. (eds) Handbook of Uncertainty Quantification. Springer, Cham. https://doi.org/10.1007/978-3-319-12385-1_64
 - "The OpenTURNS uncertainty quantification Python module." M. Baudin, J.Schueller. EuroSciPy 2017. [HTML](https://www.euroscipy.org/2017/descriptions/19782.html)
+- Spraul, C., Arnal, V., Cartraud, P., & Berhault, C. (2017). *Parameter Calibration in Dynamic Simulations of Power Cables in Shallow Water to Improve Fatigue Damage Estimation*. Source inconnue. https://doi.org/10.1115/omae2017-61821
+- Dawson, K. (2017). *Advanced thermal hydraulic simulations for human reliability assessment of nuclear power plants*. DSpace@MIT (Massachusetts Institute of Technology). http://hdl.handle.net/1721.1/112392
+- Favier, P., David, B., Eckert, N., Ousset, I., & Naaïm, M. (2017). *Assessing fragility of a reinforced concrete element to snowavalanches using a non-linear mass-spring model*. Source inconnue. https://doi.org/10.5194/nhess-2017-347
+- Mouyeaux, A. (2017). *Analyse par éléments finis stochastiques de la fiabilité des barrages en remblai vis-à-vis du risque de glissement*. Munich Personal RePEc Archive (Ludwig Maximilian University of Munich). http://www.theses.fr/2017CLFAC002/document
 
 ## 2016
 
@@ -227,6 +231,12 @@ based on non-intrusive polynomial chaos expansions. Journal of Open Source Softw
 Chen Wang, Qingyun Duan, Charles H. Tong, Zhenhua Di, Wei Gong
 - "Uncertainty assessment of a dike with an anchored sheet pile wall using FEM". Aikaterini  Rippi, Jonathan  Nuttall, Ana  Teixeira, Timo  Schweckendiek. E3S Web Conf. 7 03020 (2016). DOI: 10.1051/e3sconf/20160703020
 https://www.e3s-conferences.org/articles/e3sconf/abs/2016/02/e3sconf_flood2016_03020/e3sconf_flood2016_03020.html
+- Rippi, A., Nuttall, J., Teixeira, A., & Schweckendiek, T. (2016). *Uncertainty assessment of a dike with an anchored sheet pile wall using FEM*. E3S Web of Conferences. https://doi.org/10.1051/e3sconf/20160703020
+- Smith, P., Hackling, M., & Hackling, M. (2016). *Supporting Teachers to Develop Substantive Discourse in Primary Science Classrooms*. The Australian journal of teacher education. https://doi.org/10.14221/ajte.2016v41n4.10
+- Cop, C. (2016). *Estudio de la caracterización mecánica del modelo de Hodge-Petruska y su ajuste en la escala de fibril para tejidos blandos*. Archivo Digital UPM (Universidad Politécnica de Madrid). https://oa.upm.es/42910/
+- Mouyeaux, A., Carvajal, C., Bressolette, P., Bacconnet, C., Breul, P., & Peyras, L. (2016). *Développement d'un modèle de variabilité spatiale des pressions interstitielles au sein d'un ouvrage hydraulique en remblai*. HAL (Le Centre pour la Communication Scientifique Directe). https://hal.inrae.fr/hal-02605379
+- Andolfatto, L., Mombelli, H., & Avellan, F. (2016). *Automated hill chart modeling procedure to estimate the performance of double regulated units*. Infoscience (Ecole Polytechnique Fédérale de Lausanne). http://infoscience.epfl.ch/record/253058
+
 
 ## 2015
 
@@ -239,6 +249,11 @@ https://www.e3s-conferences.org/articles/e3sconf/abs/2016/02/e3sconf_flood2016_0
 - "Méthode d’optimisation de systèmes constructifs bois adaptés aux bâtiments à très hautes performances énergétiques associant thermique et mécanique à des critères de faisabilité industrielle. Stéphanie Armand Decker, Philippe Galimard, Amadou Ndiaye, Alain Sempey, Thomas Garnesson, Marie Pauly, Jérôme Lopez,  Philipe Lagière, Frédéric Bos". [HTML](http://rugc15.sciencesconf.org/55112/document)
 - "Polynomial Chaos Based Uncertainty Quantification. Lecture 4: Bayesian Inference – UQ Software. Bert Debusschere". [PDF](http://www.scorec.rpi.edu/~shephard/UQ-notes/Debusschere_RPI_UQ_Lec4.pdf)
 - "Chaospy: An open source tool for designing methods of uncertainty quantification. Jonathan Feinberg, Hans Petter Langtangen". [Science Direct](http://www.sciencedirect.com/science/article/pii/S1877750315300119)
+- Rippi, A. (2015). *Structural reliability analysis of a dike with a sheet pile wall: Coupling Reliability methods with Finite Elements*. Research Repository (Delft University of Technology). http://resolver.tudelft.nl/uuid:09edf3ae-6818-4c17-bd25-8b3f3414b6b8
+- Bérot, M., Martinuzzi, P., Tran, V., Popelin, A., Steer, A., & McLachlan, N. (2015). *RISK ASSESSMENT OF AGR GRAPHITE CORES – METHODOLOGY COUPLING ASTATISTICAL ANALYSIS TOOL (OPENTURNS) TO A NONLINEAR DYNAMICSMODEL (GCOEUR) OF AN AGR CORE*. Source inconnue. https://repository.lib.ncsu.edu/handle/1840.20/33800
+- Kassem, F. (2015). *Reliability of reinforced concrete structures : Case of slabs subjected to impact*. HAL (Le Centre pour la Communication Scientifique Directe). https://theses.hal.science/tel-01339833
+- Liorni, I., Parazzini, M., Fiocchi, S., & Ravazzani, P. (2015). *Study of the Influence of the Orientation of a 50-Hz Magnetic Field on Fetal Exposure Using Polynomial Chaos Decomposition*. International Journal of Environmental Research and Public Health. https://doi.org/10.3390/ijerph120605934
+- Cho, K., Faivre, R., Richard, H., & Monod, H. (2015). *mtk: A General-Purpose and Extensible R Environment for Uncertainty and Sensitivity Analyses of Numerical Experiments*. The R Journal. https://doi.org/10.32614/rj-2015-031
 
 ## 2014
 
@@ -256,13 +271,19 @@ https://www.e3s-conferences.org/articles/e3sconf/abs/2016/02/e3sconf_flood2016_0
 - Une surface de réponse à base de polynômes de chaos pour l'analyse des incertitudes à l'échelle du bâtiment. May 2014. Conference: IBPSA France 2014At: Arras. Rania Merheb, Rania Merheb, Laurent Mora, Laurent Mora, Elena Palomo. 
 [PDF](https://www.researchgate.net/publication/327884272_Une_surface_de_reponse_a_base_de_polynomes_de_chaos_pour_l%27analyse_des_incertitudes_a_l%27echelle_du_batiment)
 - Dutfoy, A., and M. Baudin. "OpenTURNS, logiciel Open source pour le traitement des incertitudes dans un contexte industriel." Congrès Lambda Mu 19 de Maîtrise des Risques et Sûreté de Fonctionnement, Dijon, 21-23 Octobre 2014 (2014). [PDF](http://documents.irevues.inist.fr/bitstream/handle/2042/56164/lm19_com_6C-3_086_M_Baudin.pdf)
+- Costes, J., Ghidaglia, J., Muguerra, P., Nielsen, K., Riou, X., Saut, J., & Vayatis, N. (2014). *On the Simulation of Offshore Oil Facilities at the System Level.*. Linköping electronic conference proceedings. https://doi.org/10.3384/ecp14096799
+- Sudret, B. & Marelli, S. (2014). *UQLab: Une plate-forme pour la quantification des incertitudes sous Matlab: une plate-forme pour la quantification des incertitudes sous Matlab*. Repository for Publications and Research Data (ETH Zurich). https://doi.org/10.3929/ethz-a-010238106
 
 ## 2013
 
-- Popelin, A., Balmont, A., Angles, J., & Clement, J. (2013). Analyse de sensibilité en Simulation Numérique du Soudage. Rapport technique.https://hal.science/hal-03441167v1
+- Popelin, A., Balmont, A., Angles, J., & Clement, J. (2013). Analyse de sensibilité en Simulation Numérique du Soudage. Rapport technique. CFM 2013. 21ème Congrès Français de Mécanique, Aug 2013, Bordeaux, France. https://hal.science/hal-03441167v1
 - Frih, I., Adragna, P., Montay, G., & Thomas, A. (2013). Dimensionnement mécano-fiabiliste des structures soudées en acier à hautes propriétés mécaniques. Rapport technique.https://hal.science/hal-03440686v1
 - Sensitivity analyses on the definition of wind driven natural ventilation potential. August 2013. Conference: IBPSA. Xavier Faure, François Demouge. [PDF](https://www.aivc.org/sites/default/files/p_1021.pdf)
-- Anne-Laure Popelin, Alexandre Balmont, Jean Angles, Jean-Christophe Clement. Analyse de sensibilité en Simulation Numérique du Soudage. CFM 2013 - 21ème Congrès Français de Mécanique, Aug 2013, Bordeaux, France. ⟨hal-03441167⟩
+
+## 2011
+
+- Garcia, E., Haddad, S., Perraud, R., Béreux, F., & Abboud, T. (2011). *Infrastructure lightning physico-probabilistic model*. Source inconnue. http://ieeexplore.ieee.org/iel5/6064642/6078493/06078653.pdf
+- Bouskela, D., Jardin, A., Benjelloun-Touimi, Z., Aronsson, P., & Fritzson, P. (2011). *Modelling of Uncertainties with Modelica*. Linköping electronic conference proceedings. https://doi.org/10.3384/ecp11063673
 
 ## 2009
 
