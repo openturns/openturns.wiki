@@ -58,6 +58,13 @@ based on non-intrusive polynomial chaos expansions. Journal of Open Source Softw
 
 ## 2022
 
+- Sun, Y., Denimal, E., Yuan, J., & Salles, L. (2022). *Geometric design of friction ring dampers in blisks using nonlinear modal analysis and Kriging surrogate model*. Structural and Multidisciplinary Optimization. https://doi.org/10.1007/s00158-021-03093-w
+- Sala, L., Golse, N., Joosten, A., Vibert, É., & Vignon-Clémentel, I. (2022). *Sensitivity Analysis of a Mathematical Model Simulating the Post-Hepatectomy Hemodynamics Response*. Annals of Biomedical Engineering. https://doi.org/10.1007/s10439-022-03098-6
+- Valeske, B., Tschuncky, R., Leinenbach, F., Osman, A., Wei, Z., Römer, F., Koster, D., Becker, K., & Schwender, T. (2022). *Cognitive sensor systems for NDE 4.0: Technology, AI embedding, validation and qualification*. tm - Technisches Messen. https://doi.org/10.1515/teme-2021-0131
+- Parekh, J. & Verstappen, R. (2022). *QUANTIFICATION AND PROPAGATION OF MODEL-FORM UNCERTAINTIES IN RANS TURBULENCE MODELING VIA INTRUSIVE POLYNOMIAL CHAOS*. International Journal for Uncertainty Quantification. https://doi.org/10.1615/int.j.uncertaintyquantification.2022039993
+- Tamborrino, C., Interdonato, R., & Teisseire, M. (2022). *Sentinel-2 Satellite Image Time-Series Land Cover Classification with Bernstein Copula Approach*. Remote Sensing. https://doi.org/10.3390/rs14133080
+- Pizzimbone, L. (2022). *A Mixed Method Approach for the Analysis of Variable Renewable Energy Integration in Developing and Fragile States*. Source inconnue. https://doi.org/10.36227/techrxiv.14696040.v3
+- Faraci, A., Beaurepaire, P., & Gayton, N. (2022). *Review on Python Toolboxes for Kriging Surrogate Modelling*. Source inconnue. https://doi.org/10.3850/978-981-18-5183-4_r16-08-037-cd
 - Lannoy, A. (2022). *La fiabilité des centrales nucléaires : Méthodes, données et applications*. ISTE Group. https://play.google.com/store/books/details?id=YwqYEAAAQBAJ
 - Bryla, P., Ardillon, E., Dumas, A., & Dutfoy-Lebrun, A. (2022, October). Logiciel Persalys-Penstock pour l'estimation de la fiabilité des conduites forcées soumises à la corrosion: développements et applications. In Congrès Lambda Mu 23 «Innovations et maîtrise des risques pour un avenir durable»-23e Congrès de Maîtrise des Risques et de Sûreté de Fonctionnement. https://hal.science/hal-03878042v1
 - Sami Hilal. Thermo-mechanical modelling of the Wire Arc Additive Manufacturing process (WAAM). Mechanics of materials. Université Paris sciences et lettres, 2022. English. NNT : 2022UPSLM021. tel-03868998. [HTML](http://hal.grenoble-em.com/ENSMP_MAT/tel-03868998v1)
