@@ -62,6 +62,7 @@ Other modules
 - `otsliced <https://github.com/openturns/otsliced>`_: SIR method (experimental)
 - `oteclm <https://github.com/adutfoy/otECLM>`_: treatment of failure probabilities and dependencies in highly redundant systems
 - `otmeshing <https://github.com/openturns/otmeshing>`_: meshing algorithms (experimental)
+- `otvine <https://github.com/openturns/otvine>`_: vine copulas (experimental)
 
 Installation
 ------------
