@@ -14,7 +14,7 @@ To register: https://evenium.events/1g0jctgu/
 8h30-9h30: Breakfast
 
 - 9h30-10h: *Introduction*, To be defined
-- 10h-11h: *Conformal prediction* (to be completed), S. da Vega (ENSAI)
+- 10h-11h: *Brief introduction to conformal prediction, with a discussion for computer experiments*, S. da Veiga (ENSAI)
 - 11h-12h30: 
    - New Features of OpenTURNS 1.26 and 1.27 and of Persalys: J. Schueller (Phimeca).
    - New Features on to be defined
@@ -37,4 +37,5 @@ Presentations will be available at https://github.com/openturns/presentation#ope
 
 **Abstracts**:
 
-to be completed
+**Brief introduction to conformal prediction, with a discussion for computer experiments**, S. da Veiga (ENSAI).
+Conformal prediction has emerged recently as a promising and popular framework for producing confidence intervals around predictions with no assumptions on the data distribution and without relying on asymptotics on the number of observations. In this talk we will start by introducing the basics of conformal prediction, and discuss the numerous extensions that have been proposed to widen its practical applicability and computability (cross-validation, adaptivity, asymmetry, …). We will also discuss open questions related to how it can be applied or not in the field of computer experiments.
