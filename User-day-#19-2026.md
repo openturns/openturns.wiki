@@ -13,7 +13,7 @@ To register: https://evenium.events/1g0jctgu/
 
 8h30-9h30: Breakfast
 
-- 9h30-10h: *Introduction*, To be defined
+- 9h30-10h: *Introduction*, E. Decossin, EDF R&D, Information Technology Program Manager
 - 10h-11h: *Brief introduction to conformal prediction, with a discussion for computer experiments*, S. da Veiga (ENSAI)
 - 11h-12h30: 
    - New Features of OpenTURNS 1.26 and 1.27 and of Persalys: J. Schueller (Phimeca).
