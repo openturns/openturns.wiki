@@ -53,7 +53,6 @@ Other modules
 - `othdrplot <https://github.com/mbaudin47/othdrplot>`_: high density region algorithm for functional outlier detection
 - `oticscream <https://github.com/vchabri/oticscream>`_: ICSCREAM methodology
 - `otkerneldesign <https://github.com/efekhari27/otkerneldesign>`_: Kernel Herding-based designs of experiments.
-- `ottensap <https://github.com/openturns/ottensap>`_: reuse tensor metamodels from tensap as ot.Function
 - `otmarkov <https://github.com/mbaudin47/otmarkov>`_: simulates Markov chains (experimental)
 - `otmeshing <https://github.com/openturns/otmeshing>`_: meshing algorithms (experimental)
 - `otsensitivity <https://github.com/tupui/otsensitivity/>`_: sensitivity analysis with density based measures
@@ -62,6 +61,7 @@ Other modules
 - `otsurrogate <https://github.com/mbaudin47/otsurrogate>`_: surrogate metamodels
 - `otsklearn <https://github.com/openturns/otsklearn>`_: metamodels with the scikit-learn estimator API (fit/predict)
 - `otshapley <https://github.com/josephmure/otshapley/>`_: compute Shapley effects (fork of `shapley-effects <https://gitlab.com/CEMRACS17/shapley-effects/>`_ which is compatible with python 3.9+)
+- `ottensap <https://github.com/openturns/ottensap>`_: reuse tensor metamodels from tensap as ot.Function
 - `otusecases <https://github.com/mbaudin47/otusecases>`_: use cases suitable for OpenTURNS (functions and datasets)
 - `otvine <https://github.com/openturns/otvine>`_: vine copulas (experimental)
 
