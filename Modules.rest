@@ -46,6 +46,7 @@ make install
 
 Other modules
 =============
+- `batman <https://gitlab.com/cerfacs/batman>`_: Statistical analysis for expensive computer codes made easy.
 - `otak <https://github.com/m-balesdent/otak>`_: Active learning Kriging methods for reliability analysis.
 - `otchaosgpr <https://github.com/jschueller/otchaosgpr>`_: Chaos/Kriging metamodels (experimental)
 - `oteclm <https://github.com/adutfoy/otECLM>`_: treatment of failure probabilities and dependencies in highly redundant systems
@@ -55,7 +56,6 @@ Other modules
 - `ottensap <https://github.com/openturns/ottensap>`_: reuse tensor metamodels from tensap as ot.Function
 - `otmarkov <https://github.com/mbaudin47/otmarkov>`_: simulates Markov chains (experimental)
 - `otmeshing <https://github.com/openturns/otmeshing>`_: meshing algorithms (experimental)
-- `batman <https://gitlab.com/cerfacs/batman>`_: Statistical analysis for expensive computer codes made easy.
 - `otsensitivity <https://github.com/tupui/otsensitivity/>`_: sensitivity analysis with density based measures
 - `otsmt <https://github.com/m-balesdent/otsmt>`_: Surrogate models from SMT into OpenTURNS PythonFunctions.
 - `otsliced <https://github.com/openturns/otsliced>`_: SIR method (experimental)
