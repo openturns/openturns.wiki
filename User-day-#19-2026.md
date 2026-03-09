@@ -16,11 +16,10 @@ To register: https://evenium.events/1g0jctgu/
 - 9h30-10h: *Introduction*, E. Decossin, EDF R&D, Information Technology Program Manager
 - 10h-11h: *Brief introduction to conformal prediction, with a discussion for computer experiments*, S. da Veiga (ENSAI)
 - 11h-12h30: 
-   - New Features of OpenTURNS 1.26 and 1.27 and of Persalys: J. Schueller (Phimeca).
-   - New Features on to be defined
-   - Focus on : to be defined
-   - to be defined
-   - to be defined
+   - New Features of OpenTURNS 1.26 and 1.27 and of Persalys: J. Schueller (PhiMeca).
+   - Focus on: "Meshing capabilities in hidh dimension", R. Lebrun (Airbus), J. Schueller (PhiMeca)
+   - Focus on: "Optimization with OpenTURNS", M. Balesdent, L. Brevault (ONERA)
+   - Focus on: "Integration with OpenTURNS", M. Baudin (EDF)
 
 12h30-14h: Lunch with Persalys demonstration (to be defined)
 
@@ -30,6 +29,8 @@ To register: https://evenium.events/1g0jctgu/
    - to be defined
    - to be defined
    - to be defined
+   - to be defined
+
 
 16h30: Gourmet break
 
