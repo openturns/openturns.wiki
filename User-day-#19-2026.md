@@ -24,7 +24,7 @@ To register: https://evenium.events/1g0jctgu/
 
 12h30-14h: Lunch with Persalys demonstration (to be defined)
 
-- 13h30 - 15h45: Studies OpenTURNS inside (1/2)
+- 13h30 - 16h30: Studies OpenTURNS inside (1/2)
    - to be defined
    - to be defined
    - to be defined
