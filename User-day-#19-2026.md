@@ -24,7 +24,7 @@ To register: https://evenium.events/1g0jctgu/
 12h30-14h: Lunch with Persalys demonstration (to be defined)
 
 - 14h - 16h30: Studies OpenTURNS inside (1/2)
-   - to be defined
+   - *Sequential Design of Experiments using the LOLA-Voronoi Algorithm*
    - to be defined
    - to be defined
    - to be defined
@@ -40,3 +40,6 @@ Presentations will be available at https://github.com/openturns/presentation#ope
 
 **Brief introduction to conformal prediction, with a discussion for computer experiments**, S. da Veiga (ENSAI).
 Conformal prediction has emerged recently as a promising and popular framework for producing confidence intervals around predictions with no assumptions on the data distribution and without relying on asymptotics on the number of observations. In this talk we will start by introducing the basics of conformal prediction, and discuss the numerous extensions that have been proposed to widen its practical applicability and computability (cross-validation, adaptivity, asymmetry, …). We will also discuss open questions related to how it can be applied or not in the field of computer experiments.
+
+**Sequential Design of Experiments using the LOLA-Voronoi Algorithm**, 
+This presentation explores an adaptive Design of Experiments method that sequentially generates new sample points based on model responses. It explains how the algorithm uses Voronoi tessellation to mathematically identify and explore undersampled regions in the input space. Finally, it details how the method evaluates model non-linearity to efficiently concentrate sampling in highly complex areas.
