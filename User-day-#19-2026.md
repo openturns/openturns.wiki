@@ -19,13 +19,13 @@ To register: https://evenium.events/1g0jctgu/
    - New Features of OpenTURNS 1.26 and 1.27 and of Persalys: J. Schueller (PhiMeca).
    - Focus on: "Meshing capabilities in hidh dimension", R. Lebrun (Airbus), J. Schueller (PhiMeca)
    - Focus on: "Optimization with OpenTURNS", M. Balesdent, L. Brevault (ONERA)
-   - Focus on: "Integration with OpenTURNS", M. Baudin (EDF)
+   - Focus on: "Benchmarking integration features in OpenTURNS", M. Baudin, P. Borel and F. Husson (EDF)
 
 12h30-14h: Lunch with Persalys demonstration (to be defined)
 
 - 14h - 16h30: Studies OpenTURNS inside (1/2)
    - *Sequential Design of Experiments using the LOLA-Voronoi Algorithm*, M. Sahlke (Airbus)
-   - to be defined
+   - *Polynomial chaos expansion for creating a monitoring indicator for hydroelectric turbines*, M. Baudin and JC. Clément (EDF)
    - to be defined
    - to be defined
    - to be defined
@@ -41,5 +41,11 @@ Presentations will be available at https://github.com/openturns/presentation#ope
 **Brief introduction to conformal prediction, with a discussion for computer experiments**, S. da Veiga (ENSAI).
 Conformal prediction has emerged recently as a promising and popular framework for producing confidence intervals around predictions with no assumptions on the data distribution and without relying on asymptotics on the number of observations. In this talk we will start by introducing the basics of conformal prediction, and discuss the numerous extensions that have been proposed to widen its practical applicability and computability (cross-validation, adaptivity, asymmetry, …). We will also discuss open questions related to how it can be applied or not in the field of computer experiments.
 
+**Benchmarking integration features in OpenTURNS**, M. Baudin, P. Borel and F. Husson (EDF).
+This presentation provides a systematic benchmark of the multidimensional integration methods available in the OpenTURNS library. We evaluate the efficiency of various algorithms specifically for expectation estimation and polynomial chaos expansion. The analyzed methods range from classical Monte Carlo and Latin Hypercube Sampling to quasi-Monte Carlo (QMC) sequences and Smolyak quadratures. To assess their performance, we utilize a standardized collection of 16 test problems, including the Ishigami and G-Sobol' functions. The algorithms are compared based on their absolute estimation error relative to the sample size and overall sampling time. Our Borda score analysis demonstrates that QMC with the Sobol' sequence and Gauss quadrature generally provide the highest accuracy. The study also highlights practical user considerations, such as domain constraints, weighting functions, and sequence adaptation. Finally, we outline current software limitations and propose future improvements, such as integration into the otbenchmark module.
+
 **Sequential Design of Experiments using the LOLA-Voronoi Algorithm**, M. Sahlke (Airbus)
 This presentation explores an adaptive Design of Experiments method that sequentially generates new sample points based on model responses. It explains how the algorithm uses Voronoi tessellation to mathematically identify and explore undersampled regions in the input space. Finally, it details how the method evaluates model non-linearity to efficiently concentrate sampling in highly complex areas.
+
+**Polynomial chaos expansion for creating a monitoring indicator for hydroelectric turbines**, M. Baudin and JC. Clément (EDF).
+This project aims to design a monitoring indicator for hydroelectric turbines by replacing a slow physical model with a fast an accurate polynomial chaos metamodel. A probabilistic approach was used to manage uncertain parameters, requiring thousands of supercomputer simulations to build a training database while overcoming convergence failures in extreme operating regimes. Logarithmic data transformations ensured strictly positive physical outputs, and sensitivity analysis identified eccentricity and clearance as the primary drivers of maximum pressure. The study demonstrates that large Monte-Carlo sampling outperforms quadrature methods, which fail by concentrating calculations in unstable zones. Finally, propagating uncertainty through the validated metamodel establishes reliable monitoring thresholds, with conformal prediction proposed to provide statistically valid confidence intervals in future diagnostics.
