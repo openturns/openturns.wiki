@@ -39,6 +39,7 @@ Presentations will be available at https://github.com/openturns/presentation#ope
 **Abstracts**:
 
 **Brief introduction to conformal prediction, with a discussion for computer experiments**, S. da Veiga (ENSAI).
+
 Conformal prediction has emerged recently as a promising and popular framework for producing confidence intervals around predictions with no assumptions on the data distribution and without relying on asymptotics on the number of observations. In this talk we will start by introducing the basics of conformal prediction, and discuss the numerous extensions that have been proposed to widen its practical applicability and computability (cross-validation, adaptivity, asymmetry, …). We will also discuss open questions related to how it can be applied or not in the field of computer experiments.
 
 **Benchmarking integration features in OpenTURNS**, M. Baudin, P. Borel and F. Husson (EDF).
