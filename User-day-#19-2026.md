@@ -17,7 +17,7 @@ To register: https://evenium.events/1g0jctgu/
 - 10h-11h: *Brief introduction to conformal prediction, with a discussion for computer experiments*, S. da Veiga (ENSAI)
 - 11h-12h30: 
    - New Features of OpenTURNS 1.26 and 1.27 and of Persalys: J. Schueller (PhiMeca).
-   - Focus on: "Meshing capabilities in hidh dimension", R. Lebrun (Airbus), J. Schueller (PhiMeca)
+   - Focus on: "Meshing capabilities in high dimension", R. Lebrun (Airbus), J. Schueller (PhiMeca)
    - Focus on: "Optimization with OpenTURNS", M. Balesdent, L. Brevault (ONERA)
    - Focus on: "Benchmarking integration features in OpenTURNS", M. Baudin, P. Borel and F. Husson (EDF)
 
@@ -26,7 +26,7 @@ To register: https://evenium.events/1g0jctgu/
 - 14h - 16h30: Studies OpenTURNS inside (1/2)
    - *Sequential Design of Experiments using the LOLA-Voronoi Algorithm*, M. Sahlke (Airbus)
    - *Polynomial chaos expansion for creating a monitoring indicator for hydroelectric turbines*, M. Baudin and JC. Clément (EDF)
-   - *Reliability of penstock pipes: estimation of complex probabilities of failures*, A. Dumas (Phimeca), E. Ardillon (EDF)to be defined
+   - *Reliability of penstock pipes: estimation of complex probabilities of failures*, A. Dumas (Phimeca), E. Ardillon (EDF)
    - to be defined
    - to be defined
    - to be defined
