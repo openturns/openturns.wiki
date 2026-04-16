@@ -26,7 +26,7 @@ To register: https://evenium.events/1g0jctgu/
 - 14h - 16h30: Studies OpenTURNS inside (1/2)
    - *Sequential Design of Experiments using the LOLA-Voronoi Algorithm*, M. Sahlke (Airbus)
    - *Polynomial chaos expansion for creating a monitoring indicator for hydroelectric turbines*, M. Baudin and JC. Clément (EDF)
-   - *Reliability of penstock pipes: estimation of complex probabilities of failures*, A. Dumas (Phimeca), E. Ardillon (EDF)
+   - *Reliability of penstock pipes: estimation of complex probabilities of failures*, A. Dumas (Phimeca), Ph. Bryla, E. Ardillon (EDF)
    - to be defined
    - to be defined
    - to be defined
@@ -54,7 +54,7 @@ This presentation explores an adaptive Design of Experiments method that sequent
 
 This project aims to design a monitoring indicator for hydroelectric turbines by replacing a slow physical model with a fast an accurate polynomial chaos metamodel. A probabilistic approach was used to manage uncertain parameters, requiring thousands of supercomputer simulations to build a training database while overcoming convergence failures in extreme operating regimes. Logarithmic data transformations ensured strictly positive physical outputs, and sensitivity analysis identified eccentricity and clearance as the primary drivers of maximum pressure. The study demonstrates that large Monte-Carlo sampling outperforms quadrature methods, which fail by concentrating calculations in unstable zones. Finally, propagating uncertainty through the validated metamodel establishes reliable monitoring thresholds, with conformal prediction proposed to provide statistically valid confidence intervals in future diagnostics.
 
-**Reliability of penstock pipes: estimation of complex probabilities of failures**, A. Dumas (Phimeca), E. Ardillon (EDF)
+**Reliability of penstock pipes: estimation of complex probabilities of failures**, A. Dumas (Phimeca), Ph. Bryla, E. Ardillon (EDF)
 
 A probabilistic model for penstock integrity assessment has been implemented in the Persalys tool. This model takes into account uncertainties and scatter of input data concerning material characteristics and pipe wall thinning due to corrosion. Two different failure criteria have been implemented : the 1st one is a plastic collapse criterion, whereas the 2nd criterion also considers ruptures due to the presence of manufacturing planar flaws.
 Many penstock configurations can be considered, and among them, some result in probability estimates that are relatively difficult to obtain. The performance function has several failure zones (brittle and ductile failure modes), which makes the application of methods such as the subset sampling ineffective. This presentation will detail these specific calculation cases, the resulting challenges, and the correct estimation solutions using the method FORM enhanced by a guided multi-start strategy and importance sampling.
