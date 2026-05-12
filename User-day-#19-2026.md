@@ -29,7 +29,7 @@ To register: https://evenium.events/1g0jctgu/
    - *Reliability of penstock pipes: estimation of complex probabilities of failures*, A. Dumas (Phimeca), Ph. Bryla, E. Ardillon (EDF)
    - *othpc: OpenTURNS meets High-Performance Computing*, E. Fekhari (EDF)
    - *otmeshing: Meshing capabilities in high dimension*, R. Lebrun (Airbus), J. Schueller (PhiMeca)
-   - *Management uncertainties through structural test pyramid for comosite structures*, E. Donfack Siewe (to be confirmed) (Airbus, Onera)
+   - *Management uncertainties through structural test pyramid for composite structures*, E. Donfack Siewe (to be confirmed) (Airbus, Onera)
 
 
 16h30: Gourmet break
