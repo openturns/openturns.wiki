@@ -27,8 +27,8 @@ To register: https://evenium.events/1g0jctgu/
    - *Sequential Design of Experiments using the LOLA-Voronoi Algorithm*, M. Sahlke (Airbus)
    - *Polynomial chaos expansion for creating a monitoring indicator for hydroelectric turbines*, M. Baudin and JC. Clément (EDF)
    - *Reliability of penstock pipes: estimation of complex probabilities of failures*, A. Dumas (Phimeca), Ph. Bryla, E. Ardillon (EDF)
-   - *ot-HPC*, E. Fekhari
-   - *ot-meshing: Meshing capabilities in high dimension*, R. Lebrun (Airbus), J. Schueller (PhiMeca)
+   - *othpc*, E. Fekhari
+   - *otmeshing: Meshing capabilities in high dimension*, R. Lebrun (Airbus), J. Schueller (PhiMeca)
    - *Management uncertainties through structural test pyramid for comosite structures*, E. Donfack Siewe (to be confirmed)
 
 
