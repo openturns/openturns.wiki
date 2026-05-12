@@ -16,8 +16,8 @@ To register: https://evenium.events/1g0jctgu/
 - 9h30-10h: *Introduction*, E. Decossin, EDF R&D, Information Technology Program Manager
 - 10h-11h: *Brief introduction to conformal prediction, with a discussion for computer experiments*, S. da Veiga (ENSAI)
 - 11h-12h30: 
-   - New Features of OpenTURNS 1.26 and 1.27 and of Persalys: J. Schueller (PhiMeca).
-   - Focus on: "Meshing capabilities in high dimension", R. Lebrun (Airbus), J. Schueller (PhiMeca)
+   - New Features of OpenTURNS 1.26 and 1.27 and of Persalys, J. Schueller (PhiMeca).
+   - Focus on: "PCE: the Domination strategy", A. Dutfoy (EDF)
    - Focus on: "Optimization with OpenTURNS", M. Balesdent, L. Brevault (ONERA)
    - Focus on: "Benchmarking integration features in OpenTURNS", M. Baudin, P. Borel and F. Husson (EDF)
 
@@ -27,9 +27,9 @@ To register: https://evenium.events/1g0jctgu/
    - *Sequential Design of Experiments using the LOLA-Voronoi Algorithm*, M. Sahlke (Airbus)
    - *Polynomial chaos expansion for creating a monitoring indicator for hydroelectric turbines*, M. Baudin and JC. Clément (EDF)
    - *Reliability of penstock pipes: estimation of complex probabilities of failures*, A. Dumas (Phimeca), Ph. Bryla, E. Ardillon (EDF)
-   - to be defined
-   - to be defined
-   - to be defined
+   - *ot-HPC*, E. Fekhari
+   - *ot-meshing: Meshing capabilities in high dimension*, R. Lebrun (Airbus), J. Schueller (PhiMeca)
+   - *Management uncertainties through structural test pyramid for comosite structures*, E. Donfack Siewe (to be confirmed)
 
 
 16h30: Gourmet break
