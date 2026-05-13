@@ -29,7 +29,7 @@ To register: https://evenium.events/1g0jctgu/
    - *Reliability of penstock pipes: estimation of complex probabilities of failures*, A. Dumas (Phimeca), Ph. Bryla, E. Ardillon (EDF)
    - *othpc: OpenTURNS meets High-Performance Computing*, E. Fekhari (EDF)
    - *otmeshing: Meshing capabilities in high dimension*, R. Lebrun (Airbus), J. Schueller (PhiMeca)
-   - *Management uncertainties through structural test pyramid for composite structures*, E. Donfack Siewe (to be confirmed) (Airbus, Onera)
+   - *Management uncertainties through structural test pyramid for composite structures*, E. Donfack Siewe (Airbus, Onera)
 
 
 16h30: Gourmet break
@@ -59,6 +59,6 @@ This project aims to design a monitoring indicator for hydroelectric turbines by
 A probabilistic model for penstock integrity assessment has been implemented in the Persalys tool. This model takes into account uncertainties and scatter of input data concerning material characteristics and pipe wall thinning due to corrosion. Two different failure criteria have been implemented : the 1st one is a plastic collapse criterion, whereas the 2nd criterion also considers ruptures due to the presence of manufacturing planar flaws.
 Many penstock configurations can be considered, and among them, some result in probability estimates that are relatively difficult to obtain. The performance function has several failure zones (brittle and ductile failure modes), which makes the application of methods such as the subset sampling ineffective. This presentation will detail these specific calculation cases, the resulting challenges, and the correct estimation solutions using the method FORM enhanced by a guided multi-start strategy and importance sampling.
 
-**Management uncertainties through structural test pyramid for composite structures**
+**Management uncertainties through structural test pyramid for composite structures** E. Donfack Siewe (Airbus - Onera)
 
 This work develops a multiscale framework using Random Fields to capture spatial variability in composite interfaces, identifying material parameters through Bayesian calibration (ABC-KNN). It is applied to an Airbus stiffened panel to evaluate how local material heterogeneity influences debonding and buckling performance compared to traditional deterministic models.
