@@ -16,7 +16,7 @@ To register: https://evenium.events/1g0jctgu/
 - 9h30-10h: *Introduction*, E. Decossin, EDF R&D, Information Technology Program Manager
 - 10h-11h: *Brief introduction to conformal prediction, with a discussion for computer experiments*, S. da Veiga (ENSAI)
 - 11h-12h30: 
-   - New Features of OpenTURNS 1.26 and 1.27 and of Persalys, J. Schueller (PhiMeca).
+   - *New Features of OpenTURNS 1.26 and 1.27 and of Persalys*, J. Schueller (PhiMeca).
    - Focus on: *PCE: orthonormal basis or not? The OpenTURNS capabilities*, A. Dutfoy (EDF)
    - Focus on: *Optimization with OpenTURNS*, M. Balesdent, L. Brevault (ONERA)
    - Focus on: *Benchmarking integration features in OpenTURNS*, M. Baudin, P. Borel and F. Husson (EDF)
