@@ -17,9 +17,9 @@ To register: https://evenium.events/1g0jctgu/
 - 10h-11h: *Brief introduction to conformal prediction, with a discussion for computer experiments*, S. da Veiga (ENSAI)
 - 11h-12h30: 
    - New Features of OpenTURNS 1.26 and 1.27 and of Persalys, J. Schueller (PhiMeca).
-   - Focus on: "PCE: the Domination strategy", A. Dutfoy (EDF)
-   - Focus on: "Optimization with OpenTURNS", M. Balesdent, L. Brevault (ONERA)
-   - Focus on: "Benchmarking integration features in OpenTURNS", M. Baudin, P. Borel and F. Husson (EDF)
+   - Focus on: *PCE: orthonormal basis or not? The OpenTURNS capacities*, A. Dutfoy (EDF)
+   - Focus on: *Optimization with OpenTURNS*, M. Balesdent, L. Brevault (ONERA)
+   - Focus on: *Benchmarking integration features in OpenTURNS*, M. Baudin, P. Borel and F. Husson (EDF)
 
 12h30-14h: Lunch with Persalys demonstration (to be defined)
 
@@ -62,3 +62,11 @@ Many penstock configurations can be considered, and among them, some result in p
 **Management uncertainties through structural test pyramid for composite structures**, E. Donfack Siewe (Airbus - Onera)
 
 This work develops a multiscale framework using Random Fields to capture spatial variability in composite interfaces, identifying material parameters through Bayesian calibration (ABC-KNN). It is applied to an Airbus stiffened panel to evaluate how local material heterogeneity influences debonding and buckling performance compared to traditional deterministic models.
+
+**othpc: OpenTURNS meets High-Performance Computing**, E. Fekhari (EDF)
+
+othpc is a simple Python tool that facilitates the evaluation of numerical models on a SLURM-based high-performance computing (HPC) facility. The package enables the direct application of OpenTURNS' uncertainty quantification methods to computationally costly numerical models deployed on HPC (e.g., FEM or CFD models).
+
+**PCE: orthonormal basis or not? The OpenTURNS capacities**, A. Dutfoy (EDF)
+
+The PCE meta-model involves projecting a model onto a Hilbert space orthogonal to the input distribution. This method requires the selection of a projection space, a basis for that space, and a method for calculating the coefficients. OpenTURNS supports the implementation of this method and offers several strategies. In this presentation, we illustrate two strategies that use either an orthonormal or a non-orthonormal basis.
