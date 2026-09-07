@@ -2,6 +2,9 @@
 
 ## Upcoming events
 
+**2027**:
+* [[User day #20 2027]]
+
 **2026**:
 * [[User day #19 2026]]
 
