@@ -5,13 +5,13 @@
 **2027**:
 * [[User day #20 2027]]
 
+## Past events
+
 **2026**:
 * [[User day #19 2026]]
 
 **2025**:
 * [[User day #18 2025]]
-
-## Past events
 
 **2024**:
 * [[User day #17 2024]]
