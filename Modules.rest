@@ -57,7 +57,6 @@ Other modules
 - `otmeshing <https://github.com/openturns/otmeshing>`_: meshing algorithms (experimental)
 - `otsensitivity <https://github.com/tupui/otsensitivity/>`_: sensitivity analysis with density based measures
 - `otsmt <https://github.com/m-balesdent/otsmt>`_: Surrogate models from SMT into OpenTURNS PythonFunctions.
-- `otsliced <https://github.com/openturns/otsliced>`_: SIR method (experimental)
 - `otsurrogate <https://github.com/mbaudin47/otsurrogate>`_: surrogate metamodels
 - `otsklearn <https://github.com/openturns/otsklearn>`_: metamodels with the scikit-learn estimator API (fit/predict)
 - `otshapley <https://github.com/josephmure/otshapley/>`_: compute Shapley effects (fork of `shapley-effects <https://gitlab.com/CEMRACS17/shapley-effects/>`_ which is compatible with python 3.9+)
